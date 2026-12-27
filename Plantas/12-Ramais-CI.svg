@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-8.98 -3.633 28.3 22.9" role="img" aria-label="Ramais da casa" stroke-linejoin="round" stroke-linecap="round">
+<path d="M-0.15 -0.15 L11.85 -0.15 L11.85 17.35 L-0.15 17.35 Z" data-l="n" stroke="#8a9a91" stroke-width="0.016" fill="#f4f0e8" />
+<path d="M0 0 L4.5 0 L4.5 1.8 L0 1.8 Z" data-l="n" stroke="#8a9a91" stroke-width="0.016" fill="#f4f0e8" />
+<path d="M7.1 7.9 L11.7 7.9 L11.7 10.05 L7.1 10.05 Z" data-l="n" stroke="#8a9a91" stroke-width="0.016" fill="#f4f0e8" />
+<path d="M0 5.35 L4.5 5.35 L4.5 10.05 L0 10.05 Z" data-l="n" stroke="#8a9a91" stroke-width="0.016" fill="#f4f0e8" />
+<path d="M4.65 0 L6.95 0 L6.95 3.4 L4.65 3.4 Z" data-l="n" stroke="#8a9a91" stroke-width="0.016" fill="#f4f0e8" />
+<path d="M-3.85 -0.95 L-0.15 -0.95 L-0.15 10.2 L-3.85 10.2 Z" data-l="n" stroke="#8a9a91" stroke-width="0.016" fill="#f4f0e8" />
+<path d="M0 0 L4.5 0 L4.5 3.6 L0 3.6 Z" data-l="v" stroke="#277b87" stroke-width="0.03" fill="none" stroke-dasharray="0.099 0.061" />
+<path d="M7.1 6.05 L8.75 6.05 L8.75 7.6 L7.1 7.6 Z" data-l="v" stroke="#277b87" stroke-width="0.03" fill="none" stroke-dasharray="0.099 0.061" />
+<path d="M0.1 0.25 L1.45 0.25 L1.45 2.15 L0.1 2.15 Z" data-l="l" stroke="#377a79" stroke-width="0.022" fill="none" stroke-dasharray="0.099 0.061" />
+<path d="M9.375 7.9 L9.375 10.05" data-l="n" stroke="#8a9a91" stroke-width="0.016" fill="none" />
+<path d="M1.45 0.39 L4.364 0.438" data-l="hn" stroke="#ab4724" stroke-width="0.054" fill="none" />
+<circle cx="1.45" cy="0.39" r="0.085" data-l="hn" stroke="#ab4724" stroke-width="0.054" fill="#fffefa" />
+<path d="M2.7799 0.4787 L3.033 0.4161 L2.7821 0.3452 Z" data-l="hn" stroke="#ab4724" stroke-width="0.054" fill="#ab4724" />
+<path d="M3.925 0.402 L4.364 0.438" data-l="hn" stroke="#ab4724" stroke-width="0.054" fill="none" />
+<circle cx="3.925" cy="0.402" r="0.085" data-l="hn" stroke="#ab4724" stroke-width="0.054" fill="#fffefa" />
+<path d="M8.2 6.462 L7.033 6.462 L7.033 4.064" data-l="hn" stroke="#ab4724" stroke-width="0.054" fill="none" />
+<circle cx="8.2" cy="6.462" r="0.085" data-l="hn" stroke="#ab4724" stroke-width="0.054" fill="#fffefa" />
+<path d="M7.7425 6.3952 L7.4905 6.462 L7.7425 6.5288 Z" data-l="hn" stroke="#ab4724" stroke-width="0.054" fill="#ab4724" />
+<path d="M7.0998 5.389 L7.033 5.137 L6.9662 5.389 Z" data-l="hn" stroke="#ab4724" stroke-width="0.054" fill="#ab4724" />
+<path d="M4.364 0.438 L4.364 4.064 L7.033 4.064 L11.239 4.064 L11.239 8.317 L13.802 8.317" data-l="hn" stroke="#ab4724" stroke-width="0.054" fill="none" />
+<circle cx="4.364" cy="0.438" r="0.085" data-l="hn" stroke="#ab4724" stroke-width="0.054" fill="#fffefa" />
+<path d="M4.2972 2.125 L4.364 2.377 L4.4308 2.125 Z" data-l="hn" stroke="#ab4724" stroke-width="0.054" fill="#ab4724" />
+<path d="M5.5725 4.1308 L5.8245 4.064 L5.5725 3.9972 Z" data-l="hn" stroke="#ab4724" stroke-width="0.054" fill="#ab4724" />
+<path d="M9.01 4.1308 L9.262 4.064 L9.01 3.9972 Z" data-l="hn" stroke="#ab4724" stroke-width="0.054" fill="#ab4724" />
+<path d="M11.1722 6.0645 L11.239 6.3165 L11.3058 6.0645 Z" data-l="hn" stroke="#ab4724" stroke-width="0.054" fill="#ab4724" />
+<path d="M12.3945 8.3838 L12.6465 8.317 L12.3945 8.2502 Z" data-l="hn" stroke="#ab4724" stroke-width="0.054" fill="#ab4724" />
+<path d="M0.775 1.554 L2.49 1.484" data-l="hg" stroke="#00777a" stroke-width="0.046" fill="none" />
+<circle cx="0.775" cy="1.554" r="0.063" data-l="hg" stroke="#00777a" stroke-width="0.046" fill="#fffefa" />
+<path d="M1.5093 1.5909 L1.7584 1.5139 L1.5039 1.4574 Z" data-l="hg" stroke="#00777a" stroke-width="0.046" fill="#00777a" />
+<path d="M2.725 1.226 L2.49 1.484" data-l="hg" stroke="#00777a" stroke-width="0.046" fill="none" />
+<circle cx="2.725" cy="1.226" r="0.063" data-l="hg" stroke="#00777a" stroke-width="0.046" fill="#fffefa" />
+<path d="M0.999 3.306 L2.49 3.306 L2.49 1.484" data-l="hg" stroke="#00777a" stroke-width="0.046" fill="none" />
+<circle cx="0.999" cy="3.306" r="0.063" data-l="hg" stroke="#00777a" stroke-width="0.046" fill="#fffefa" />
+<path d="M1.6185 3.3728 L1.8705 3.306 L1.6185 3.2392 Z" data-l="hg" stroke="#00777a" stroke-width="0.046" fill="#00777a" />
+<path d="M2.5568 2.521 L2.49 2.269 L2.4232 2.521 Z" data-l="hg" stroke="#00777a" stroke-width="0.046" fill="#00777a" />
+<circle cx="2.49" cy="3.306" r="0.063" data-l="hg" stroke="#00777a" stroke-width="0.046" fill="#fffefa" />
+<path d="M2.49 1.484 L2.49 1.77" data-l="hg" stroke="#00777a" stroke-width="0.046" fill="none" />
+<circle cx="2.49" cy="1.484" r="0.063" data-l="hg" stroke="#00777a" stroke-width="0.046" fill="#fffefa" />
+<path d="M0.443 0.55 L2.09 1.49 L2.49 1.77" data-l="hg" stroke="#00777a" stroke-width="0.046" fill="none" />
+<circle cx="0.443" cy="0.55" r="0.063" data-l="hg" stroke="#00777a" stroke-width="0.046" fill="#fffefa" />
+<path d="M1.124 1.0155 L1.3759 1.0825 L1.1902 0.8995 Z" data-l="hg" stroke="#00777a" stroke-width="0.046" fill="#00777a" />
+<circle cx="2.09" cy="1.49" r="0.063" data-l="hg" stroke="#00777a" stroke-width="0.046" fill="#fffefa" />
+<path d="M8.438 7.284 L8.826 7.284 L10.176 7.284" data-l="hg" stroke="#00777a" stroke-width="0.046" fill="none" />
+<circle cx="8.438" cy="7.284" r="0.063" data-l="hg" stroke="#00777a" stroke-width="0.046" fill="#fffefa" />
+<path d="M9.375 7.3508 L9.627 7.284 L9.375 7.2172 Z" data-l="hg" stroke="#00777a" stroke-width="0.046" fill="#00777a" />
+<path d="M2.49 1.77 L2.49 4.408 L7.214 4.408 L10.176 4.408 L10.176 7.284 L10.176 8.91 L13.858 8.91" data-l="hg" stroke="#00777a" stroke-width="0.046" fill="none" />
+<circle cx="2.49" cy="1.77" r="0.063" data-l="hg" stroke="#00777a" stroke-width="0.046" fill="#fffefa" />
+<path d="M2.4232 2.963 L2.49 3.215 L2.5568 2.963 Z" data-l="hg" stroke="#00777a" stroke-width="0.046" fill="#00777a" />
+<path d="M4.726 4.4748 L4.978 4.408 L4.726 4.3412 Z" data-l="hg" stroke="#00777a" stroke-width="0.046" fill="#00777a" />
+<path d="M8.569 4.4748 L8.821 4.408 L8.569 4.3412 Z" data-l="hg" stroke="#00777a" stroke-width="0.046" fill="#00777a" />
+<path d="M10.1092 5.72 L10.176 5.972 L10.2428 5.72 Z" data-l="hg" stroke="#00777a" stroke-width="0.046" fill="#00777a" />
+<path d="M10.1092 7.971 L10.176 8.223 L10.2428 7.971 Z" data-l="hg" stroke="#00777a" stroke-width="0.046" fill="#00777a" />
+<path d="M11.891 8.9768 L12.143 8.91 L11.891 8.8432 Z" data-l="hg" stroke="#00777a" stroke-width="0.046" fill="#00777a" />
+<path d="M-0.492 1.4 L-1.762 1.4 L-1.762 8.71 L-2.684 10.952" data-l="hg" stroke="#00777a" stroke-width="0.046" fill="none" />
+<circle cx="-0.492" cy="1.4" r="0.063" data-l="hg" stroke="#00777a" stroke-width="0.046" fill="#fffefa" />
+<path d="M-1.001 1.3332 L-1.253 1.4 L-1.001 1.4668 Z" data-l="hg" stroke="#00777a" stroke-width="0.046" fill="#00777a" />
+<path d="M-1.8288 4.929 L-1.762 5.181 L-1.6952 4.929 Z" data-l="hg" stroke="#00777a" stroke-width="0.046" fill="#00777a" />
+<path d="M-2.2368 9.6891 L-2.2709 9.9475 L-2.1133 9.7399 Z" data-l="hg" stroke="#00777a" stroke-width="0.046" fill="#00777a" />
+<path d="M0.321 8.71 L-1.762 8.71" data-l="hg" stroke="#00777a" stroke-width="0.046" fill="none" />
+<circle cx="0.321" cy="8.71" r="0.063" data-l="hg" stroke="#00777a" stroke-width="0.046" fill="#fffefa" />
+<path d="M-0.5945 8.6432 L-0.8465 8.71 L-0.5945 8.7768 Z" data-l="hg" stroke="#00777a" stroke-width="0.046" fill="#00777a" />
+<path d="M-2.684 10.952 L-3.797 11.658 L-4.92 11.792" data-l="hg" stroke="#00777a" stroke-width="0.046" fill="none" />
+<circle cx="-2.684" cy="10.952" r="0.063" data-l="hg" stroke="#00777a" stroke-width="0.046" fill="#fffefa" />
+<path d="M-3.1699 11.1811 L-3.3469 11.3725 L-3.0983 11.2939 Z" data-l="hg" stroke="#00777a" stroke-width="0.046" fill="#00777a" />
+<path d="M-4.2413 11.6438 L-4.4836 11.7399 L-4.2255 11.7764 Z" data-l="hg" stroke="#00777a" stroke-width="0.046" fill="#00777a" />
+<path d="M-0.529 2.45 L-3.767 2.45 L-3.767 10.81 L-4.92 11.792" data-l="hg" stroke="#00777a" stroke-width="0.046" fill="none" />
+<circle cx="-0.529" cy="2.45" r="0.063" data-l="hg" stroke="#00777a" stroke-width="0.046" fill="#fffefa" />
+<path d="M-2.022 2.3832 L-2.274 2.45 L-2.022 2.5168 Z" data-l="hg" stroke="#00777a" stroke-width="0.046" fill="#00777a" />
+<path d="M-3.8338 6.504 L-3.767 6.756 L-3.7002 6.504 Z" data-l="hg" stroke="#00777a" stroke-width="0.046" fill="#00777a" />
+<path d="M-4.2909 11.1685 L-4.4394 11.3827 L-4.2043 11.2701 Z" data-l="hg" stroke="#00777a" stroke-width="0.046" fill="#00777a" />
+<circle cx="4.364" cy="0.438" r="0.063" data-l="hv" stroke="#80598e" stroke-width="0.032" fill="#fffefa" />
+<circle cx="7.033" cy="6.462" r="0.063" data-l="hv" stroke="#80598e" stroke-width="0.032" fill="#fffefa" />
+<path d="M9.41 8.96 L4.15 9.378" data-l="hs" stroke="#c48326" stroke-width="0.036" fill="none" />
+<circle cx="9.41" cy="8.96" r="0.063" data-l="hs" stroke="#c48326" stroke-width="0.036" fill="#fffefa" />
+<path d="M6.9003 9.0924 L6.6544 9.179 L6.9109 9.2256 Z" data-l="hs" stroke="#c48326" stroke-width="0.036" fill="#c48326" />
+<path d="M5.74 16.947 L4.15 9.378" data-l="hs" stroke="#c48326" stroke-width="0.036" fill="none" />
+<circle cx="5.74" cy="16.947" r="0.063" data-l="hs" stroke="#c48326" stroke-width="0.036" fill="#fffefa" />
+<path d="M5.0363 13.2721 L4.9191 13.0392 L4.9055 13.2995 Z" data-l="hs" stroke="#c48326" stroke-width="0.036" fill="#c48326" />
+<circle cx="4.15" cy="9.378" r="0.063" data-l="hs" stroke="#c48326" stroke-width="0.036" fill="#fffefa" />
+<path d="M8.75 8.317 L10.05 8.317 L11.239 8.317" data-l="hn" stroke="#ab4724" stroke-width="0.054" fill="none" />
+<circle cx="8.75" cy="8.317" r="0.085" data-l="hn" stroke="#ab4724" stroke-width="0.054" fill="#fffefa" />
+<path d="M9.274 8.3838 L9.526 8.317 L9.274 8.2502 Z" data-l="hn" stroke="#ab4724" stroke-width="0.054" fill="#ab4724" />
+<path d="M10.5185 8.3838 L10.7705 8.317 L10.5185 8.2502 Z" data-l="hn" stroke="#ab4724" stroke-width="0.054" fill="#ab4724" />
+<path d="M10.05 9.629 L10.05 8.317" data-l="hn" stroke="#ab4724" stroke-width="0.054" fill="none" />
+<circle cx="10.05" cy="9.629" r="0.085" data-l="hn" stroke="#ab4724" stroke-width="0.054" fill="#fffefa" />
+<path d="M10.1168 9.099 L10.05 8.847 L9.9832 9.099 Z" data-l="hn" stroke="#ab4724" stroke-width="0.054" fill="#ab4724" />
+<path d="M7.41 9.42 L7.76 8.91 L10.176 8.91" data-l="hg" stroke="#00777a" stroke-width="0.046" fill="none" />
+<circle cx="7.41" cy="9.42" r="0.063" data-l="hg" stroke="#00777a" stroke-width="0.046" fill="#fffefa" />
+<path d="M8.842 8.9768 L9.094 8.91 L8.842 8.8432 Z" data-l="hg" stroke="#00777a" stroke-width="0.046" fill="#00777a" />
+<path d="M7.76 8.41 L7.76 8.91" data-l="hg" stroke="#00777a" stroke-width="0.046" fill="none" />
+<circle cx="7.76" cy="8.41" r="0.063" data-l="hg" stroke="#00777a" stroke-width="0.046" fill="#fffefa" />
+<path d="M11.385 9.42 L11.0 8.91 L10.176 8.91" data-l="hg" stroke="#00777a" stroke-width="0.046" fill="none" />
+<circle cx="11.385" cy="9.42" r="0.063" data-l="hg" stroke="#00777a" stroke-width="0.046" fill="#fffefa" />
+<path d="M11.0 8.41 L11.0 8.91" data-l="hg" stroke="#00777a" stroke-width="0.046" fill="none" />
+<circle cx="11.0" cy="8.41" r="0.063" data-l="hg" stroke="#00777a" stroke-width="0.046" fill="#fffefa" />
+<circle cx="13.858" cy="8.91" r="0.264" data-l="hg" stroke="#00777a" stroke-width="0.046" fill="#fffefa" />
+<circle cx="-2.684" cy="10.952" r="0.264" data-l="hg" stroke="#00777a" stroke-width="0.046" fill="#fffefa" />
+<circle cx="-4.92" cy="11.792" r="0.264" data-l="hg" stroke="#00777a" stroke-width="0.046" fill="#fffefa" />
+<text data-l="t" transform="translate(5.804 1.63) rotate(0)" y="0.0881" paint-order="stroke" stroke="#fffefa" stroke-width="0.0526" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.263" fill="#1c3936">ESCADA</text>
+<text data-l="t" transform="translate(2.33 7.48) rotate(0)" y="0.0881" paint-order="stroke" stroke="#fffefa" stroke-width="0.0526" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.263" fill="#1c3936">COZINHA</text>
+<text data-l="t" transform="translate(2.164 10.75) rotate(0)" y="0.0881" paint-order="stroke" stroke="#fffefa" stroke-width="0.0526" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.263" fill="#1c3936">TÉRREO</text>
+<text data-l="t" transform="translate(9.42 10.71) rotate(0)" y="0.0881" paint-order="stroke" stroke="#fffefa" stroke-width="0.0526" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.263" fill="#1c3936">BANHOS C</text>
+<text data-l="t" transform="translate(2.18 -0.87) rotate(0)" y="0.0881" paint-order="stroke" stroke="#fffefa" stroke-width="0.0526" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.263" fill="#1c3936">SUÍTE I   /   Q1</text>
+<text data-l="t" transform="translate(8.343 5.822) rotate(0)" y="0.0881" paint-order="stroke" stroke="#fffefa" stroke-width="0.0526" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.263" fill="#1c3936">LAVABO</text>
+<text data-l="t" transform="translate(-2.216 5.916) rotate(0)" y="0.0881" paint-order="stroke" stroke="#fffefa" stroke-width="0.0526" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.263" fill="#1c3936">GOURMET</text>
+<text data-l="t" transform="translate(6.55 13.457) rotate(0)" y="0.0881" paint-order="stroke" stroke="#fffefa" stroke-width="0.0526" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.263" fill="#1c3936">ESPERA DO SUBSOLO</text>
+<text data-l="t" transform="translate(-2.575 10.38) rotate(0)" y="0.0881" paint-order="stroke" stroke="#fffefa" stroke-width="0.0526" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.263" fill="#1c3936">CGD</text>
+<text data-l="t" transform="translate(-5.215 12.338) rotate(0)" y="0.0881" paint-order="stroke" stroke="#fffefa" stroke-width="0.0526" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.263" fill="#1c3936">CG 03</text>
+<text data-l="t" transform="translate(14.289 7.713) rotate(0)" y="0.0881" paint-order="stroke" stroke="#fffefa" stroke-width="0.0526" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.263" fill="#1c3936">CI 01</text>
+<text data-l="t" transform="translate(14.43 9.59) rotate(0)" y="0.0881" paint-order="stroke" stroke="#fffefa" stroke-width="0.0526" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.263" fill="#1c3936">CG 01</text>
+<path d="M-4.92 11.79 L-6.611 11.79" data-l="hg" stroke="#00777a" stroke-width="0.046" fill="none" />
+<text data-l="hg" transform="translate(-7.281 11.79) rotate(0)" y="0.0888" paint-order="stroke" stroke="#fffefa" stroke-width="0.053" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.265" fill="#00777a">CB 1</text>
+<path d="M13.858 8.91 L13.858 12.252" data-l="hg" stroke="#00777a" stroke-width="0.046" fill="none" />
+<text data-l="hg" transform="translate(13.867 12.69) rotate(0)" y="0.0888" paint-order="stroke" stroke="#fffefa" stroke-width="0.053" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.265" fill="#00777a">CB 2</text>
+<path d="M13.802 8.317 L13.802 0.01" data-l="hn" stroke="#ab4724" stroke-width="0.054" fill="none" />
+<text data-l="hn" transform="translate(13.802 -0.45) rotate(0)" y="0.0888" paint-order="stroke" stroke="#fffefa" stroke-width="0.053" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.265" fill="#ab4724">TEvap</text>
+<path d="M-5.09 18.603 L-4.218 18.603" data-l="hn" stroke="#ab4724" stroke-width="0.054" fill="none" />
+<text data-l="hn" transform="translate(-2.71 18.603) rotate(0)" y="0.0804" paint-order="stroke" stroke="#fffefa" stroke-width="0.048" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.24" fill="#ab4724">VASOS</text>
+<path d="M0.6 18.603 L1.472 18.603" data-l="hg" stroke="#00777a" stroke-width="0.046" fill="none" />
+<text data-l="hg" transform="translate(2.98 18.603) rotate(0)" y="0.0804" paint-order="stroke" stroke="#fffefa" stroke-width="0.048" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.24" fill="#00777a">CINZAS</text>
+<path d="M6.29 18.603 L7.162 18.603" data-l="hv" stroke="#80598e" stroke-width="0.032" fill="none" />
+<text data-l="hv" transform="translate(8.67 18.603) rotate(0)" y="0.0804" paint-order="stroke" stroke="#fffefa" stroke-width="0.048" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.24" fill="#80598e">VENTILAÇÃO</text>
+<path d="M11.98 18.603 L12.852 18.603" data-l="hs" stroke="#c48326" stroke-width="0.036" fill="none" />
+<text data-l="hs" transform="translate(14.36 18.603) rotate(0)" y="0.0804" paint-order="stroke" stroke="#fffefa" stroke-width="0.048" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.24" fill="#c48326">ESPERA</text>
+</svg>

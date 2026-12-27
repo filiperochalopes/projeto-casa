@@ -1,0 +1,694 @@
+[
+  [
+    "01-Implantacao",
+    "Implantação",
+    "60 × 80 m     •     4.800 m²",
+    [
+      [
+        "Chegada",
+        [
+          "Portal recuado 6,18 m em relação à rua.",
+          "Três ciprestes à direita de quem entra.",
+          "Pedestres à esquerda, fora da alameda."
+        ]
+      ],
+      [
+        "Pomar e lazer",
+        [
+          "Clareira de 6,40 m de diâmetro.",
+          "Chafariz, banco de 2 m e árvore de sombra.",
+          "Gramado de brincar com traves removíveis.",
+          "Limite tracejado sem cerca física."
+        ]
+      ],
+      [
+        "Fundos",
+        [
+          "Tilápias ao lado das bananeiras, perto",
+          "do galinheiro, em tanque próprio.",
+          "O lago de banho permanece no escritório.",
+          "Verificar a implantação sanitária do conjunto."
+        ]
+      ],
+      [
+        "Orientação",
+        [
+          "Norte embaixo, em direção à rua.",
+          "Leste à esquerda e oeste à direita.",
+          "P1 e C1 indicam as reservas da ARQ 08."
+        ]
+      ]
+    ]
+  ],
+  [
+    "02-Subsolo",
+    "Subsolo",
+    "−2,95 m     •     GARAGEM E TRABALHO",
+    [
+      [
+        "Chegada",
+        [
+          "Rampa de 6,10 × 15,00 m.",
+          "Acesso frontal à garagem no subsolo.",
+          "Prateleiras abertas em alvenaria à esquerda."
+        ]
+      ],
+      [
+        "Área de trabalho",
+        [
+          "Escritório com visor para o lago.",
+          "Vão do visor de 3,60 × 1,40 m.",
+          "Oficina com bancada e depósito ao fundo."
+        ]
+      ],
+      [
+        "Infraestrutura",
+        [
+          "Arrimos laterais de 0,30 m no estudo.",
+          "Reservas enterradas fora da casa.",
+          "Ver a implantação hidráulica na ARQ 08."
+        ]
+      ],
+      [
+        "Pontos de revisão",
+        [
+          "Compatibilizar arrimo, visor, drenagem,",
+          "ventilação e impermeabilização.",
+          "A planta não dimensiona esses sistemas."
+        ]
+      ]
+    ]
+  ],
+  [
+    "03-Terreo-C",
+    "Térreo   /   Social e suíte 3",
+    "±0,00 m     •     PRINCIPAL   /   C",
+    [
+      [
+        "Acessos   /   C",
+        [
+          "Social 1 pelo salão, com exaustão EX1.",
+          "O antigo Social 2 atende só à suíte 3.",
+          "Portas de correr em faces opostas.",
+          "EX1 segue pelo forro até a fachada."
+        ]
+      ],
+      [
+        "Área íntima",
+        [
+          "Q1 com banho próprio e closet de entrada.",
+          "Q2 e Q3 com 0,93 m de passagem no closet.",
+          "Closets com reboco e interiores brancos."
+        ]
+      ],
+      [
+        "Convivência",
+        [
+          "Salão aberto à varanda e à galeria superior.",
+          "Despensa de alvenaria com reboco branco.",
+          "A faixa lateral reúne lavanderia e gourmet."
+        ]
+      ],
+      [
+        "Como comparar",
+        [
+          "Compare as folhas 03, 06 e 15.",
+          "Detalhe da suíte 3 na folha 17.",
+          "Sentidos de giro das portas são indicativos."
+        ]
+      ]
+    ]
+  ],
+  [
+    "04-Mezanino-I",
+    "Mezanino   /   Suíte I",
+    "+2,95 m     •     PRINCIPAL",
+    [
+      [
+        "Suíte I",
+        [
+          "Banheira de casal de 1,90 × 1,35 m.",
+          "Box de 0,95 × 1,35 m com uma ducha.",
+          "0,80 m até o vidro. Bica junto à janela.",
+          "Duas cubas e vaso com porta e EX2."
+        ]
+      ],
+      [
+        "Circulação",
+        [
+          "Closet de 4,50 × 2,25 m entre banho e suíte.",
+          "Passagem de 1,14 m entre frentes abertas.",
+          "Espelho à direita ao chegar da suíte."
+        ]
+      ],
+      [
+        "Lazer",
+        [
+          "Sala de vídeo com tela de 3,77 m e sofá.",
+          "Lavabo e rouparia ao lado da sala.",
+          "Sofá lateral, porta da rouparia livre."
+        ]
+      ],
+      [
+        "Como comparar",
+        [
+          "Compare ARQ 04 com ARQ 07.",
+          "Conferir estrutura, impermeabilização,",
+          "esquadria, privacidade e instalações."
+        ]
+      ]
+    ]
+  ],
+  [
+    "05-Cobertura",
+    "Cobertura",
+    "10°     •     CAIMENTO AO NORTE",
+    [
+      [
+        "Energia",
+        [
+          "51 módulos de 600 Wp representados em azul.",
+          "Potência nominal de 30,6 kWp no estudo.",
+          "A produção efetiva ainda não foi estimada."
+        ]
+      ],
+      [
+        "Água quente",
+        [
+          "Três coletores solares em ocre.",
+          "Na torre, caixa de água fria de 1.000 L",
+          "e boiler de 500 L em nível inferior."
+        ]
+      ],
+      [
+        "Captação pluvial",
+        [
+          "Calha no bordo norte junto à varanda.",
+          "O memorial usa 210 m² de área de captação.",
+          "Confirmar a superfície efetivamente ligada",
+          "aos condutores antes de dimensionar."
+        ]
+      ],
+      [
+        "Luz natural",
+        [
+          "Em verde, as faixas translúcidas e as",
+          "claraboias da suíte, conforme o modelo 3D."
+        ]
+      ]
+    ]
+  ],
+  [
+    "06-Terreo-A",
+    "Térreo   /   Social A",
+    "±0,00 m     •     ALTERNATIVA",
+    [
+      [
+        "Acessos   /   A",
+        [
+          "Dois acessos independentes pelo salão.",
+          "Cada unidade tem uma cuba, vaso e ducha.",
+          "A divisória central ocupa 0,15 m.",
+          "Mesma envoltória da solução B."
+        ]
+      ],
+      [
+        "Área íntima",
+        [
+          "Q1 com banho próprio e closet de entrada.",
+          "Q2 e Q3 com 0,93 m de passagem no closet.",
+          "Closets com reboco e interiores brancos."
+        ]
+      ],
+      [
+        "Convivência",
+        [
+          "Salão aberto à varanda e à galeria superior.",
+          "Despensa de alvenaria com reboco branco.",
+          "A faixa lateral reúne lavanderia e gourmet."
+        ]
+      ],
+      [
+        "Como comparar",
+        [
+          "Compare as folhas 03, 06 e 15.",
+          "Detalhe da suíte 3 na folha 17.",
+          "Sentidos de giro das portas são indicativos."
+        ]
+      ]
+    ]
+  ],
+  [
+    "07-Mezanino-D",
+    "Mezanino   /   Suíte D",
+    "+2,95 m     •     ALTERNATIVA",
+    [
+      [
+        "Suíte D",
+        [
+          "Duas duchas em lados opostos do box.",
+          "Abertura de 1,10 m entre os painéis de vidro.",
+          "A janela, bancada e nicho do vaso permanecem."
+        ]
+      ],
+      [
+        "Circulação",
+        [
+          "Closet de 4,50 × 2,25 m entre banho e suíte.",
+          "Passagem de 1,14 m entre frentes abertas.",
+          "Espelho à direita ao chegar da suíte."
+        ]
+      ],
+      [
+        "Lazer",
+        [
+          "Sala de vídeo com tela de 3,77 m e sofá.",
+          "Lavabo e rouparia ao lado da sala.",
+          "Sofá lateral, porta da rouparia livre."
+        ]
+      ],
+      [
+        "Como comparar",
+        [
+          "Compare ARQ 04 com ARQ 07.",
+          "Conferir estrutura, impermeabilização,",
+          "esquadria, privacidade e instalações."
+        ]
+      ]
+    ]
+  ],
+  [
+    "08-Agua",
+    "Reservas e recalque",
+    "REDES INDEPENDENTES",
+    [
+      [
+        "Azul   /   Água potável",
+        [
+          "P1 · reserva inferior proposta de 5.000 L.",
+          "B1 · recalque para a caixa de 1.000 L.",
+          "O boiler de 500 L é de água quente."
+        ]
+      ],
+      [
+        "Verde   /   Água de chuva",
+        [
+          "C1 · cisterna proposta de 20.000 L.",
+          "Ocre · coleta e tratamento a definir.",
+          "B2 · saídas separadas para reposição",
+          "do lago e das tilápias, sujeitas à análise",
+          "da água para cada finalidade."
+        ]
+      ],
+      [
+        "Premissa do memorial",
+        [
+          "210 m² × 100 mm × 0,80 = 16.800 L.",
+          "A chuva captada varia com o clima, a área",
+          "conectada e as perdas de coleta."
+        ]
+      ],
+      [
+        "Diagrama de intenção",
+        [
+          "Sem conexão entre P1 e C1. Não interligar",
+          "o lago, o tanque e o sistema sanitário.",
+          "Validar qualidade da água, retorno, vazão,",
+          "desníveis, escavação e distâncias sanitárias."
+        ]
+      ]
+    ]
+  ],
+  [
+    "09-Esgoto",
+    "Redes enterradas",
+    "VASOS E ÁGUAS CINZAS    /    C + I",
+    [
+      [
+        "Vasos sanitários",
+        [
+          "Ocre · rede exclusiva dos vasos.",
+          "O trecho externo passa por cinco caixas",
+          "de inspeção e entra na galeria do TEvap.",
+          "O corte está na folha 10."
+        ]
+      ],
+      [
+        "Águas cinzas",
+        [
+          "Verde · banho e lavatórios até o CB 2.",
+          "As pias passam pela caixa de gordura.",
+          "A lavanderia se junta depois, rumo ao CB 1.",
+          "CB 3 permanece sem alimentação proposta."
+        ]
+      ],
+      [
+        "Separação",
+        [
+          "Sem ligações ao lago, criação de peixes,",
+          "galinheiro ou reservatórios de água.",
+          "3,70 m entre bordas do TEvap e do tanque.",
+          "É uma medida da planta, sujeita a revisão."
+        ]
+      ],
+      [
+        "Antes de locar",
+        [
+          "Conferir afastamentos sanitários, declives,",
+          "solo, lençol freático, capacidade e destino",
+          "das águas cinzas com responsável técnico."
+        ]
+      ]
+    ]
+  ],
+  [
+    "10-TEvap",
+    "Fossa de evapotranspiração",
+    "TEvap    /    ESTUDO DE VOLUME",
+    [
+      [
+        "Forma proposta",
+        [
+          "Bacia externa de 8,00 × 2,40 m.",
+          "O leito tem 1,50 m abaixo do terreno.",
+          "A base chega à cota −1,784 m.",
+          "A seção representa o eixo da galeria."
+        ]
+      ],
+      [
+        "Camadas do modelo",
+        [
+          "0,40 m de solo com bananeiras.",
+          "0,30 m de areia sobre 0,30 m de brita.",
+          "0,50 m de recepção com galeria em arco.",
+          "Espessuras ilustrativas."
+        ]
+      ],
+      [
+        "Entrada",
+        [
+          "Somente esgoto dos vasos sanitários.",
+          "O ramal N05 vem da CI 05.",
+          "A câmara fica sob o material filtrante.",
+          "Ver cenas 17 e 22 no Blender."
+        ]
+      ],
+      [
+        "Estudo preliminar",
+        [
+          "Validar população, clima, solo, estanqueidade,",
+          "inspeção e solução para sobrecarga.",
+          "Conferir o local antes de definir a tecnologia."
+        ]
+      ]
+    ]
+  ],
+  [
+    "11-Acesso",
+    "Acesso à caixa superior",
+    "FUNDOS    /    TORRE TÉCNICA",
+    [
+      [
+        "Uso normal",
+        [
+          "Primeiro degrau fixo a 2,52 m do terreno.",
+          "Painel liso com chave na parte baixa.",
+          "O trecho inferior fica guardado.",
+          "Ver cenas 15 e 16."
+        ]
+      ],
+      [
+        "Acesso de serviço",
+        [
+          "O trecho ocre representa o módulo removível.",
+          "O encaixe e a base ficam fora da grelha.",
+          "O patamar tem guarda-corpo e portinhola.",
+          "A porta abre para o interior da torre."
+        ]
+      ],
+      [
+        "Torre",
+        [
+          "O patamar fica 7,74 m acima do terreno.",
+          "Caixa de 1.000 L sobre boiler de 500 L.",
+          "Examinar as cenas 20 e 21 em corte."
+        ]
+      ],
+      [
+        "Revisão obrigatória",
+        [
+          "Comparar meios de acesso, fixação, resgate,",
+          "espaço de manutenção e proteção de queda.",
+          "Estudar como retirar a tampa e o reservatório.",
+          "A proposta ainda requer projeto técnico."
+        ]
+      ]
+    ]
+  ],
+  [
+    "12-Ramais-CI",
+    "Ramais da casa",
+    "SOBREPOSIÇÃO DE PAVIMENTOS    /    C + I",
+    [
+      [
+        "Ramais   /   C + I",
+        [
+          "Social 1 e banho privativo do quarto 3.",
+          "Suíte com banho de casal e uma ducha.",
+          "Compare as folhas 03 e 04 e a cena 19."
+        ]
+      ],
+      [
+        "Leitura",
+        [
+          "Plantas de vários níveis sobrepostas.",
+          "Os cruzamentos podem ter alturas distintas.",
+          "No Blender, isole os grupos HS no Outliner.",
+          "Ver a continuação externa na folha 09."
+        ]
+      ],
+      [
+        "Destinos",
+        [
+          "Vasos seguem até a CI 01 e o TEvap.",
+          "CGD identifica a caixa de gordura.",
+          "CB 1 e CB 2 são círculos de bananeiras.",
+          "O subsolo tem espera sem destino definido."
+        ]
+      ],
+      [
+        "A compatibilizar",
+        [
+          "Dimensionar vazões, diâmetros, declividades,",
+          "desconectores, acessos e ventilação.",
+          "Resolver travessias da estrutura e recalque."
+        ]
+      ]
+    ]
+  ],
+  [
+    "13-Ramais-AD",
+    "Ramais da casa",
+    "SOBREPOSIÇÃO DE PAVIMENTOS    /    A + D",
+    [
+      [
+        "Ramais   /   A + D",
+        [
+          "Dois sanitários sociais independentes.",
+          "Suíte com box duplo e ralo comum.",
+          "Compare as folhas 06 e 07 e a cena 23."
+        ]
+      ],
+      [
+        "Leitura",
+        [
+          "Plantas de vários níveis sobrepostas.",
+          "Os cruzamentos podem ter alturas distintas.",
+          "No Blender, isole os grupos HS no Outliner.",
+          "Ver a continuação externa na folha 09."
+        ]
+      ],
+      [
+        "Destinos",
+        [
+          "Vasos seguem até a CI 01 e o TEvap.",
+          "CGD identifica a caixa de gordura.",
+          "CB 1 e CB 2 são círculos de bananeiras.",
+          "O subsolo tem espera sem destino definido."
+        ]
+      ],
+      [
+        "A compatibilizar",
+        [
+          "Dimensionar vazões, diâmetros, declividades,",
+          "desconectores, acessos e ventilação.",
+          "Resolver travessias da estrutura e recalque."
+        ]
+      ]
+    ]
+  ],
+  [
+    "14-Banho-Casal",
+    "Banho da suíte   /   dois lugares",
+    "MEZANINO    /    OPÇÃO I",
+    [
+      [
+        "Casal lado a lado",
+        [
+          "Duas costas inclinadas e dois apoios de nuca.",
+          "A banheira ocupa 1,90 × 1,35 m.",
+          "A bica fica junto à janela, fora da passagem.",
+          "Duas cubas, uma ducha, vaso com porta e EX2."
+        ]
+      ],
+      [
+        "Folgas do estudo",
+        [
+          "0,80 m entre a banheira e o vidro.",
+          "0,881 m da borda até a bancada.",
+          "O box fica com 0,95 × 1,35 m.",
+          "Comparar com a alternativa D na folha 07."
+        ]
+      ],
+      [
+        "Montagem",
+        [
+          "O casco de 1,35 m excede o vão de 0,80 m",
+          "na posição de uso. Estudar giro e entrega",
+          "antes de fechar os vãos. Reservar acesso",
+          "para sifão, motor e manutenção."
+        ]
+      ],
+      [
+        "Antes de comprar",
+        [
+          "Confirmar assentos e volume útil no catálogo.",
+          "Calcular laje, carga cheia e dois ocupantes.",
+          "Rever água quente, drenagem, instalações",
+          "elétricas, impermeabilização e vidro."
+        ]
+      ]
+    ]
+  ],
+  [
+    "15-Terreo-B",
+    "Térreo   /   Social B",
+    "±0,00 m     •     ALTERNATIVA",
+    [
+      [
+        "Acessos   /   B",
+        [
+          "Um ambiente de 4,60 × 2,15 m.",
+          "Duas cubas, ducha com banco e barras.",
+          "Porta de correr com 0,90 m livres.",
+          "Círculo de giro desenhado para conferência."
+        ]
+      ],
+      [
+        "Área íntima",
+        [
+          "Q1 com banho próprio e closet de entrada.",
+          "Q2 e Q3 com 0,93 m de passagem no closet.",
+          "Closets com reboco e interiores brancos."
+        ]
+      ],
+      [
+        "Convivência",
+        [
+          "Salão aberto à varanda e à galeria superior.",
+          "Despensa de alvenaria com reboco branco.",
+          "A faixa lateral reúne lavanderia e gourmet."
+        ]
+      ],
+      [
+        "Como comparar",
+        [
+          "Compare as folhas 03, 06 e 15.",
+          "Detalhe da suíte 3 na folha 17.",
+          "Sentidos de giro das portas são indicativos."
+        ]
+      ]
+    ]
+  ],
+  [
+    "16-Ramais-BI",
+    "Ramais da casa",
+    "SOBREPOSIÇÃO DE PAVIMENTOS    /    B + I",
+    [
+      [
+        "Ramais   /   B + I",
+        [
+          "Social único com dois lavatórios.",
+          "Suíte com banho de casal e uma ducha.",
+          "Ver folhas 15 e 04 e cena 26."
+        ]
+      ],
+      [
+        "Leitura",
+        [
+          "Plantas de vários níveis sobrepostas.",
+          "Os cruzamentos podem ter alturas distintas.",
+          "No Blender, isole os grupos HS no Outliner.",
+          "Ver a continuação externa na folha 09."
+        ]
+      ],
+      [
+        "Destinos",
+        [
+          "Vasos seguem até a CI 01 e o TEvap.",
+          "CGD identifica a caixa de gordura.",
+          "CB 1 e CB 2 são círculos de bananeiras.",
+          "O subsolo tem espera sem destino definido."
+        ]
+      ],
+      [
+        "A compatibilizar",
+        [
+          "Dimensionar vazões, diâmetros, declividades,",
+          "desconectores, acessos e ventilação.",
+          "Resolver travessias da estrutura e recalque."
+        ]
+      ]
+    ]
+  ],
+  [
+    "17-Suite-3",
+    "Suíte 3 e Social 1",
+    "TÉRREO    /    PROPOSTA C",
+    [
+      [
+        "Uso independente",
+        [
+          "O quarto 3 tem acesso privativo ao banho.",
+          "A parede do salão fecha o antigo acesso.",
+          "A janela atende à suíte 3."
+        ]
+      ],
+      [
+        "Social 1",
+        [
+          "Entrada pelo salão. A grelha EX1 fica",
+          "no teto. O duto passa sobre os dois",
+          "banheiros até a parede exterior.",
+          "Compatibilizar com estrutura e esquadrias."
+        ]
+      ],
+      [
+        "Mobiliário",
+        [
+          "Cama de solteiro com 0,90 × 1,90 m.",
+          "A mesa fica sob a janela do quarto.",
+          "Closet aberto, rebocado e pintado de branco."
+        ]
+      ],
+      [
+        "Referências",
+        [
+          "As cotas indicam os vãos na alvenaria.",
+          "Conferir as passagens após os acabamentos.",
+          "Ver folhas 03 e 12 e fotos 28, 29, 39 e 45."
+        ]
+      ]
+    ]
+  ]
+]

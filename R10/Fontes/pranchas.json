@@ -1,0 +1,322 @@
+[
+  [
+    "01-Implantacao",
+    "Implantação",
+    "60 × 80 m     •     4.800 m²",
+    [
+      [
+        "Chegada",
+        [
+          "Portal recuado 6,18 m em relação à rua.",
+          "Três ciprestes à direita de quem entra.",
+          "Pedestres à esquerda, fora da alameda."
+        ]
+      ],
+      [
+        "Pomar e lazer",
+        [
+          "Clareira de 6,40 m de diâmetro.",
+          "Chafariz, banco de 2 m e árvore de sombra.",
+          "Gramado de brincar com traves removíveis.",
+          "Limite tracejado sem cerca física."
+        ]
+      ],
+      [
+        "Fundos",
+        [
+          "Tilápias ao lado das bananeiras, perto",
+          "do galinheiro, em tanque próprio.",
+          "O lago de banho permanece no escritório.",
+          "Verificar a implantação sanitária do conjunto."
+        ]
+      ],
+      [
+        "Orientação",
+        [
+          "Norte embaixo, em direção à rua.",
+          "Leste à esquerda e oeste à direita.",
+          "P1 e C1 indicam as reservas da ARQ 08."
+        ]
+      ]
+    ]
+  ],
+  [
+    "02-Subsolo",
+    "Subsolo",
+    "−2,95 m     •     GARAGEM E TRABALHO",
+    [
+      [
+        "Chegada",
+        [
+          "Rampa de 6,10 × 15,00 m.",
+          "Acesso frontal à garagem no subsolo.",
+          "Prateleiras abertas em alvenaria à esquerda."
+        ]
+      ],
+      [
+        "Área de trabalho",
+        [
+          "Escritório com visor para o lago.",
+          "Vão do visor de 3,60 × 1,40 m.",
+          "Oficina com bancada e depósito ao fundo."
+        ]
+      ],
+      [
+        "Infraestrutura",
+        [
+          "Arrimos laterais de 0,30 m no estudo.",
+          "Reservas enterradas fora da casa.",
+          "Ver a implantação hidráulica na ARQ 08."
+        ]
+      ],
+      [
+        "Pontos de revisão",
+        [
+          "Compatibilizar arrimo, visor, drenagem,",
+          "ventilação e impermeabilização.",
+          "A planta não dimensiona esses sistemas."
+        ]
+      ]
+    ]
+  ],
+  [
+    "03-Terreo-B",
+    "Térreo   /   Social B",
+    "±0,00 m     •     PRINCIPAL",
+    [
+      [
+        "Banheiro social B",
+        [
+          "Um ambiente de 4,60 × 2,15 m.",
+          "Duas cubas, ducha com banco e barras.",
+          "Porta de correr com 0,90 m livres.",
+          "Círculo de giro desenhado para conferência."
+        ]
+      ],
+      [
+        "Área íntima",
+        [
+          "Q1 com banho próprio e closet de entrada.",
+          "Q2 e Q3 com 0,93 m de passagem no closet.",
+          "Alvenaria externa e madeira aberta interna."
+        ]
+      ],
+      [
+        "Convivência",
+        [
+          "Salão aberto à varanda e à galeria superior.",
+          "Cozinha com prateleiras de alvenaria.",
+          "A faixa lateral reúne lavanderia e gourmet."
+        ]
+      ],
+      [
+        "Como comparar",
+        [
+          "Compare ARQ 03 com ARQ 06.",
+          "O eixo das plantas permanece fixo.",
+          "Sentidos de giro das portas são indicativos."
+        ]
+      ]
+    ]
+  ],
+  [
+    "04-Mezanino-I",
+    "Mezanino   /   Suíte I",
+    "+2,95 m     •     PRINCIPAL",
+    [
+      [
+        "Suíte I",
+        [
+          "Banheira de 1,72 × 0,80 m junto à janela.",
+          "Box de 1,30 × 1,35 m com uma ducha.",
+          "0,92 m até o vidro, com misturador no piso.",
+          "Borda a 0,60 m, peitoril a 0,41 m."
+        ]
+      ],
+      [
+        "Circulação",
+        [
+          "Closet de 4,50 × 2,25 m entre banho e suíte.",
+          "Passagem de 1,14 m entre frentes abertas.",
+          "Entrada pela galeria."
+        ]
+      ],
+      [
+        "Lazer",
+        [
+          "Sala de vídeo com tela de 3,77 m e sofá.",
+          "Lavabo e rouparia ao lado da sala.",
+          "A galeria se abre para o salão."
+        ]
+      ],
+      [
+        "Como comparar",
+        [
+          "Compare ARQ 04 com ARQ 07.",
+          "Conferir estrutura, impermeabilização,",
+          "esquadria, privacidade e instalações."
+        ]
+      ]
+    ]
+  ],
+  [
+    "05-Cobertura",
+    "Cobertura",
+    "10°     •     CAIMENTO AO NORTE",
+    [
+      [
+        "Energia",
+        [
+          "51 módulos de 600 Wp representados em azul.",
+          "Potência nominal de 30,6 kWp no estudo.",
+          "A produção efetiva ainda não foi estimada."
+        ]
+      ],
+      [
+        "Água quente",
+        [
+          "Três coletores solares em ocre.",
+          "Na torre, caixa de água fria de 1.000 L",
+          "e boiler de 500 L em nível inferior."
+        ]
+      ],
+      [
+        "Captação pluvial",
+        [
+          "Calha no bordo norte junto à varanda.",
+          "O memorial usa 210 m² de área de captação.",
+          "Confirmar a superfície efetivamente ligada",
+          "aos condutores antes de dimensionar."
+        ]
+      ],
+      [
+        "Luz natural",
+        [
+          "Em verde, as faixas translúcidas e as",
+          "claraboias da suíte, conforme o modelo 3D."
+        ]
+      ]
+    ]
+  ],
+  [
+    "06-Terreo-A",
+    "Térreo   /   Social A",
+    "±0,00 m     •     ALTERNATIVA",
+    [
+      [
+        "Banheiro social A",
+        [
+          "Dois acessos independentes pelo salão.",
+          "Cada unidade tem uma cuba, vaso e ducha.",
+          "A divisória central ocupa 0,15 m.",
+          "Mesma envoltória da solução B."
+        ]
+      ],
+      [
+        "Área íntima",
+        [
+          "Q1 com banho próprio e closet de entrada.",
+          "Q2 e Q3 com 0,93 m de passagem no closet.",
+          "Alvenaria externa e madeira aberta interna."
+        ]
+      ],
+      [
+        "Convivência",
+        [
+          "Salão aberto à varanda e à galeria superior.",
+          "Cozinha com prateleiras de alvenaria.",
+          "A faixa lateral reúne lavanderia e gourmet."
+        ]
+      ],
+      [
+        "Como comparar",
+        [
+          "Compare ARQ 03 com ARQ 06.",
+          "O eixo das plantas permanece fixo.",
+          "Sentidos de giro das portas são indicativos."
+        ]
+      ]
+    ]
+  ],
+  [
+    "07-Mezanino-D",
+    "Mezanino   /   Suíte D",
+    "+2,95 m     •     ALTERNATIVA",
+    [
+      [
+        "Suíte D",
+        [
+          "Duas duchas em lados opostos do box.",
+          "Abertura de 1,10 m entre os painéis de vidro.",
+          "A janela, bancada e nicho do vaso permanecem."
+        ]
+      ],
+      [
+        "Circulação",
+        [
+          "Closet de 4,50 × 2,25 m entre banho e suíte.",
+          "Passagem de 1,14 m entre frentes abertas.",
+          "Entrada pela galeria."
+        ]
+      ],
+      [
+        "Lazer",
+        [
+          "Sala de vídeo com tela de 3,77 m e sofá.",
+          "Lavabo e rouparia ao lado da sala.",
+          "A galeria se abre para o salão."
+        ]
+      ],
+      [
+        "Como comparar",
+        [
+          "Compare ARQ 04 com ARQ 07.",
+          "Conferir estrutura, impermeabilização,",
+          "esquadria, privacidade e instalações."
+        ]
+      ]
+    ]
+  ],
+  [
+    "08-Agua",
+    "Reservas e recalque",
+    "REDES INDEPENDENTES",
+    [
+      [
+        "Azul   /   Água potável",
+        [
+          "P1 · reserva inferior proposta de 5.000 L.",
+          "B1 · recalque para a caixa de 1.000 L.",
+          "O boiler de 500 L é de água quente."
+        ]
+      ],
+      [
+        "Verde   /   Água de chuva",
+        [
+          "C1 · cisterna proposta de 20.000 L.",
+          "Ocre · coleta e tratamento a definir.",
+          "B2 · saídas separadas para reposição",
+          "do lago e das tilápias, sujeitas à análise",
+          "da água para cada finalidade."
+        ]
+      ],
+      [
+        "Premissa do memorial",
+        [
+          "210 m² × 100 mm × 0,80 = 16.800 L.",
+          "A chuva captada varia com o clima, a área",
+          "conectada e as perdas de coleta."
+        ]
+      ],
+      [
+        "Diagrama de intenção",
+        [
+          "Sem conexão entre P1 e C1. Não interligar",
+          "o lago, o tanque e o sistema sanitário.",
+          "Validar qualidade da água, retorno, vazão,",
+          "desníveis, escavação e distâncias sanitárias."
+        ]
+      ]
+    ]
+  ]
+]

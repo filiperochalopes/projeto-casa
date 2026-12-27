@@ -1,0 +1,160 @@
+"""Recria o índice de desenhos, a navegação e o memorial da pasta R11."""
+from pathlib import Path
+import json,html
+src=Path(__file__).resolve().parent
+base=src.parent
+def get(f):return json.loads((src/(f+'.json')).read_text())
+g=get('geometria');params=get('R11');sheets=get('pranchas')
+views={'F%02d'%int(n):s.replace(' | ',' · ') for n,s in g['fotos'].items()}
+views.update({'S'+k:s.replace(' | ',' · ') for k,s in sorted(g['cenas'].items()) if k not in ['01','08']})
+ai={'F07':'Casa','F17':'Banho','F14':'Cinema','F30':'Praca'}
+for k in views:assert (base/'Perspectivas'/(k+'.jpg')).is_file()
+for n in ai.values():assert (base/'Estudos'/(n+'.png')).is_file()
+def path(n):return 'Perspectivas/'+n+'.jpg'
+def bullet(a):return '\n'.join('- '+i for i in a)
+idx='\n'.join('| '+a[:2]+' | '+b+' | [DXF](CAD/'+a+'.dxf) · [SVG](Plantas/'+a+'.svg) |' for a,b,*_ in sheets)
+md="""# Casa de sítio · Bahia
+
+**R11  /  26 de dezembro de 2026  /  Estudo preliminar**
+
+Abra [Abrir-R11.html](Abrir-R11.html) na própria pasta. O índice funciona offline. A pasta contém o [modelo principal](Casa-Sitio-R11.blend), o [caderno A3](Plantas-R11.pdf) e os arquivos-fonte. Ao transferir o projeto, copie o diretório R11 inteiro.
+
+## O que mudou
+
+| Tema | Solução ativa | Opção preservada |
+|---|---|---|
+| Social do térreo | B · banheiro único de 4,60 × 2,15 m | A · duas unidades com acessos separados |
+| Banho da suíte | I · banheira de casal junto à janela e uma ducha | D · duas duchas opostas, sem banheira |
+| Entrada | Duas folhas curvas de madeira com serralheria escura, pilares de pedra e duas luminárias | Cena 09 com viga revestida de pedra |
+| Jardim | Três ciprestes à direita, clareira circular, área livre para brincar | Situação anterior no arquivo-base v9 |
+| Produção | Tilápias nos fundos, próximas das bananeiras e do galinheiro | Local anterior liberado para o gramado |
+| Água | Duas reservas inferiores e duas bombas independentes | A v9 só indicava a tampa da cisterna pluvial |
+| Navegação | Uma câmera de percurso e 38 fixas | O roteiro antigo permanece apenas no arquivo-base |
+
+## Plantas e orientação
+
+| Folha | Conteúdo | Arquivos editáveis |
+|---|---|---|
+"""+idx+"""
+
+- Terreno de 60 × 80 m, com 4.800 m². Norte na parte inferior da planta, na rua. Leste à esquerda de quem entra. A referência (0,0) é o canto interno sudeste da casa.
+- O desenho adota X crescente para oeste e Y crescente para norte, para baixo na tela. Blender usa (X, −Y, Z) em metros. DXF usa (1.000 × X, −1.000 × Y) em milímetros. As plantas em coordenadas do lote têm a mesma origem. Os detalhes de corte e elevação das folhas 10 e 11 usam eixos locais.
+- DXF ASCII R12 em escala real. Se o leitor pedir unidade, selecione milímetros. A frente mede 60.000 unidades. Cotas grafadas em metros com linhas e textos independentes, sem vínculo automático. Acentos simplificados no DXF para compatibilidade. Use o PDF em A3 a 100% para conferir a escala gráfica.
+- Os desenhos são uma reconstituição vetorial da geometria e das medidas do estudo. Esquadrias, mobiliário, símbolos, folgas e giros de portas requerem conferência. As folhas 01 e 08 usam 1:400. A folha 05 usa 1:125, a 09 usa 1:200, as folhas 10 e 11 usam 1:50 e a 14 usa 1:25. As demais usam 1:100.
+- As camadas A-PAREDES, A-PORTAS, A-VIDROS, A-MOBILIARIO, A-LOUCAS, A-AMBIENTES, A-COTAS, L-VEGETACAO, H-POTAVEL, H-PLUVIAL, H-ESGOTO, H-CINZAS, H-VENT e H-ESPERA permitem alterações separadas. Sobreponha 03 e 06 ou 04 e 07 sem mover a origem.
+
+## Ambientes e escala
+
+| Ambiente | Dimensões e decisões |
+|---|---|
+| Térreo | Corpo de 12,00 × 17,50 m com paredes externas, varanda e gourmet à parte. Piso de referência 0,00 m, terreno a −0,15 m |
+| Subsolo | −2,95 m. Rampa de 6,10 × 15,00 m, duas vagas, oficina, depósito, casa técnica e escritório com visor de 3,60 × 1,40 m para o lago |
+| Mezanino | +2,95 m. Sala de vídeo, galeria, lavabo, rouparia, suíte e vazio sobre o salão |
+| Social B | Área geométrica de 9,89 m². Duas cubas, porta de correr com 0,90 m livres, banco no banho e barras. O giro de 1,50 m representa uma intenção de layout. Acessibilidade ainda não verificada |
+| Suíte I | Envoltória de 4,50 × 3,60 m incluindo o nicho sanitário. Banheira para dois de 1,90 × 1,35 m com dois encostos. Borda a 0,61 m e peitoril a 0,41 m. Uma ducha em box de 0,95 × 1,35 m. São 0,80 m da borda ao vidro e 0,881 m até a bancada. Bica junto à janela |
+| Suíte D | Área de banho de 3,20 × 1,35 m, uma ducha de cada lado, dois painéis e vão central de 1,10 m |
+| Closets | Q1 tem cerca de 1,39 × 1,35 m diante das prateleiras. Q2 e Q3 têm 0,93 m de passagem e são os mais estreitos. A suíte tem cerca de 1,14 m entre frentes. Alvenaria com interiores abertos em madeira |
+| Despensa e garagem | Estantes abertas de alvenaria. Despensa com cerca de 4,47 × 0,58 m de prateleiras. Na garagem, prateleiras de cerca de 5,86 × 0,60 m |
+
+A banheira de casal cabe em planta, com os dois assentos lado a lado. Ver folha 14 e quadros [17](Perspectivas/F17.jpg) e [36](Perspectivas/F36.jpg). É um modelo conceitual, sem marca nem capacidade útil definidas. O casco em posição de uso é mais largo que a passagem de 0,80 m pelo closet. Conferir dimensões da peça embalada, rotação e sequência de montagem. Estudar a entrada antes de instalar os caixilhos. Validar aquecimento e demanda de água, acesso ao motor e sifão e circuitos elétricos. Não se estima o peso pelo volume externo da banheira. Antes de comprar, conferir peso cheio, suporte estrutural, acesso para montagem, escoamento, impermeabilização, limpeza, segurança do vidro e privacidade da janela. O social B concentra as louças e elimina uma divisória, sem orçamento comparativo de execução.
+
+## Terreno e materiais
+
+- Frente e laterais em blocos aparentes de concreto com pilaretes e chapim. Mureta e gradil no fundo. Entrada em V com 6,18 m entre a testada e o eixo do portão. Folhas de cumaru, ferragens escuras e pedra nos pilares. Conferir a manobra do veículo real.
+- Acesso de pedestres preservado à esquerda. Três ciprestes em X = 12,50 m e Y = 36,50, 40,50 e 44,50 m. Praça do pomar centrada em (−9,00, 36,00), com 6,40 m de diâmetro, piso de pedra, fonte de 1,76 m e banco de cumaru de 2,00 m. Uma frutífera foi deslocada para a borda e ampliada para dar sombra.
+- Área de brincar sugerida de 9 × 10 m com traves móveis. O tracejado do CAD indica a área de uso. O gramado continua aberto. Os animais no modelo são referências visuais.
+- Tilápias em tanque de 4,50 × 3,50 m no fundo. O memorial indica cerca de 9.000 L operacionais. O lago de banho junto ao escritório permanece independente. O memorial anterior estimava cerca de 30 m² de banho e 45 m² de regeneração, sem volume útil confirmado.
+- Paredes em tijolo de solo-cimento aparente, caixilhos grafite, vidro, madeira e estrutura metálica. Concreto polido nas áreas secas. Microcimento nas áreas molhadas e piso antiderrapante no box. Cobertura principal de uma água a 10°, com 51 módulos de 600 Wp (30,6 kWp nominais) e três coletores térmicos. Compatibilizar áreas, sombreamento e estrutura.
+
+## Reservas de água
+
+| Elemento | Volume nominal | Situação e uso |
+|---|---:|---|
+| Caixa superior | 1.000 L | Prevista no memorial original. Distribuição de água fria |
+| Boiler | 500 L | Previsto no memorial. Acumulação de água quente |
+| P1 | 5.000 L | Proposta de reserva inferior exclusiva para água potável. B1 recalca para a caixa superior |
+| C1 | 20.000 L | Proposta de cisterna de chuva. B2 atende dois ramais distintos de reposição condicionada do lago e do tanque |
+| Tanque de tilápias | ≈ 9.000 L | Água do cultivo. Não integra a reserva da casa |
+
+**Capacidade nominal proposta de água fria potável de 6.000 L**, somando o nível inferior e o superior. O boiler e a cisterna de chuva ficam fora dessa soma. Autonomia depende de ocupação, consumo e reposição. Com falta de energia e sem recalque, não se deve contar com toda a reserva inferior por gravidade.
+
+A estimativa herdada de 210 m² de captação, 100 mm de precipitação e rendimento de 80% resulta em **16.800 L**. Trata-se de volume potencial captado. A escolha de 20.000 L para C1 deixa 3.200 L adicionais com a cisterna inicialmente vazia nesse cenário. É uma hipótese para estudar espaço. Recalcular com chuva local, estiagem, consumo, volume disponível antes de cada evento e área realmente conectada.
+
+**Separação das redes.** P1 e C1 não compartilham bomba nem coletor de distribuição. A chuva passa por tratamento a especificar antes de armazenar e usar. Ver [Lei 14.546/2023, art. 2º, art. 49-A, §§ 1º e 3º](https://legis.senado.gov.br/norma/36946194/publicacao/36946499). Não há transferência de água ou dejetos entre o galinheiro, o TEvap, o lago e as tilápias. As saídas B2L e B2T são pontos de reposição propostos, condicionados à análise de qualidade e ao projeto de tratamento e proteção contra retorno para cada uso. B2 não substitui filtragem, recirculação nem aeração.
+
+**O que ainda falta dimensionar.** Confirmar origem da água potável, número de usuários, consumo diário, intervalo de reposição, histórico de chuva, vazões de pico, alturas manométricas, perdas, controles de nível, proteção contra trabalho a seco, extravasores e manutenção. Os trajetos e os cortes são diagramas. Conferir escavações, interferências, separação do sistema sanitário, distâncias às fundações e acesso seguro de crianças a corpos d’água com profissionais habilitados antes da obra.
+
+## Acesso à torre pelos fundos
+
+Na R10 havia uma veneziana voltada para a cobertura, sem via de manutenção representada. Na R11 a escada externa fica na fachada sul, com afastamento para vencer o poço inglês e o beiral. A caixa de 1.000 L e o boiler de 500 L permanecem na torre. A circulação interna da casa não mudou.
+
+- **Uso normal** · [Cena 15](Perspectivas/S15.jpg) com parte da vegetação omitida para leitura. O terreno está em −0,15 m. O primeiro degrau fixo fica em +2,37 m, a 2,52 m do terreno. O painel com chave cobre a parte baixa. O módulo inferior é guardado fora do alcance de crianças.
+- **Manutenção** · [Cena 20](Perspectivas/S20.jpg) com o painel omitido e o módulo inferior de encaixe na base própria, fora da grelha. É uma reserva de espaço para um conjunto a projetar. Não improvisar transição entre escadas soltas.
+- **Desembarque** · [Cena 16](Perspectivas/S16.jpg) e folha 11. Patamar vazado em +7,59 m, a 7,74 m do terreno, guarda-corpo, portinhola e porta com veneziana e fechadura. A porta abre para dentro da torre. A [cena 21](Perspectivas/S21.jpg) mostra o apoio da caixa sobre o boiler em corte.
+- **Conferências** · o topo da tampa está em +9,629 m e a face inferior do chapim em +9,85 m. Restam cerca de 22 cm verticais. Resolver retirada da tampa, limpeza e eventual troca da caixa, inclusive estudando fechamento superior removível. Conferir a circulação ao redor do boiler. O modelo não comprova segurança infantil nem acesso seguro para trabalho.
+
+Para trabalho em altura, avaliar os meios de acesso prioritários, necessidade de escada vertical, bloqueio, suporte estrutural, proteção contra quedas e resgate com profissional habilitado. Ver [NR-35, Anexo III, itens 4 e 5](https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/normas-regulamentadora/normas-regulamentadoras-vigentes/nr-35-atualizada-2025-1.pdf#page=16).
+
+## Esgoto e tratamento proposto
+
+Selecione a [cena 18](Perspectivas/S18.jpg) para ver a rede sem o solo e sem a casa. As cenas [19](Perspectivas/S19.jpg) e [23](Perspectivas/S23.jpg) permitem comparar os ramais da opção B + I e da alternativa A + D. As coleções HS ficam excluídas das vistas arquitetônicas. No Outliner da cena técnica, expanda HS e isole o setor desejado. As coordenadas estão em [redes.json](Fontes/redes.json) e os traçados em CAD nas folhas 09, 12 e 13.
+
+| Cor | Percurso no modelo | Situação |
+|---|---|---|
+| Terracota | Vasos do Q1, social, lavabo e suíte → coletor → CI 01 a CI 05 → tanque de evapotranspiração | Rede exclusiva dos vasos. Sem saída para os corpos de água |
+| Verde-azulado | Banhos, banheira de casal e lavatórios → CB 2 | Destino proposto para estudo |
+| Verde-azulado | Pias da cozinha e gourmet → caixa de gordura. Lavanderia entra depois → CB 1 | O círculo CB 3 junto ao lago fica sem ligação |
+| Violeta | Reservas de ventilação | Terminações acima da cobertura por resolver |
+| Âmbar | Oficina e garagem → reserva para poço e recalque | Espera isolada. Verificar contaminantes, separação e destino apropriado |
+
+### Corte do tanque de evapotranspiração
+
+A bacia sob as bananeiras tem 8,00 × 2,40 m externos. O modelo tem fundo e laterais impermeabilizados, galeria central em arco e acesso de inspeção representado. A entrada vem da CI 05 com eixo final em −1,313 m. Do terreno até o fundo interno, há 1,50 m de leito. A proposta ilustra 40 cm de solo, 30 cm de areia, 30 cm de brita e 50 cm de recepção. A base chega a −1,784 m. Ver [vista geral](Perspectivas/S17.jpg), [aproximação](Perspectivas/S22.jpg) e folha 10.
+
+**Posição a revisar antes da obra.** Existem só 3,70 m em planta entre as bordas externas do TEvap e do tanque das tilápias. Essa é a implantação herdada e não um afastamento aprovado. Rever localização e tecnologia com responsável técnico à luz das condições sanitárias locais, do solo, do lençol freático, das chuvas, do número de moradores e das distâncias até água, construções e divisas. O sistema não se comunica com a rede de chuva, a potável, o lago, o galinheiro ou as tilápias.
+
+Cotas e espessuras são hipóteses para visualização. Dimensionar capacidade de tratamento, contingência de sobrecarga, acessos, ventilação, diâmetros, caixas, desconectores, declividades e passagem de tubos pela estrutura do subsolo. Avaliar separadamente a viabilidade de receber as águas cinzas nos círculos de bananeiras. Referência de conceito [Sepúlveda e colaboradores, estudo de caso de Florestal, MG](https://anais.eneds.org.br/index.php/eneds/article/view/727). Não utilizar os desenhos para executar a instalação.
+
+## Como navegar no Blender
+
+A cena 01 abre no quadro 36, no detalhe da banheira. O quadro 17 mostra o banheiro inteiro. Se necessário, use o menu **View → Cameras → Active Camera** ou o zero do teclado numérico. As setas mudam o quadro. A cena 01 é um índice de tomadas independentes. A cena 08 tem apenas uma câmera com movimento contínuo dentro de cada trecho. Use a linha do tempo para parar e observar detalhes. Entre ambientes distantes há cortes, sem atravessar paredes. Nenhum vídeo foi exportado.
+
+| Cena | Conteúdo |
+|---|---|
+"""+'\n'.join('| '+k+' | '+v.replace('|','·')+' |' for k,v in sorted(g['cenas'].items()))+"""
+
+### Percurso manual · cena 08
+
+| Quadros | Ambiente |
+|---|---|
+"""+'\n'.join('| %d–%d | %s |'%tuple(v) for v in g['passeio'])+"""
+
+### Catálogo de imagens
+
+Os códigos F indicam o quadro da cena 01. Os códigos S indicam a cena correspondente. As imagens no diretório Estudos são interpretações fotográficas feitas com IA a partir de renders preliminares. Podem mudar folhagem, texturas, esquadrias e detalhes. Use CAD e Blender para medidas.
+
+| Código | Vista | Imagem |
+|---|---|---|
+"""+'\n'.join('| '+k+' | '+v+' | [Blender]('+path(k)+')'+(' · [Estudo](Estudos/'+ai[k]+'.png)' if k in ai else '')+' |' for k,v in views.items())+"""
+
+## Histórico e manutenção
+
+A cópia [R10 salva em 26/12 às 17h23](Fontes/R10/Casa-Sitio-R10.blend) mantém a banheira menor. A R11 contém a revisão para casal, o acesso externo, a bacia de evapotranspiração e os ramais sanitários. O script revisao11.py utiliza também as funções de revisao.py e Base/casa.py. Os arquivos históricos em Fontes/R10 documentam o estado anterior. Abra o guia da raiz para os links vigentes.
+
+1. [Memorial original](Fontes/Base/Memorial-original.html) e [Blender v9](Fontes/Base/Casa-Sitio-v9.blend) são a referência histórica. Decisões atualizadas neste memorial prevalecem.
+2. Faça uma cópia da pasta antes de alterar. O arquivo principal é editável no Blender 5.2.5. As cenas compartilham coleções. Para alterar só um banheiro, selecione T 14, A 01, M 10 ou D 01. Torne os dados independentes antes de modificar um elemento que também esteja em outra variante.
+3. Nos fontes, R11.json guarda as principais coordenadas e capacidades. geometria.json registra as projeções da cobertura e do pomar, o lago e o índice de câmeras. Parte dos elementos é desenhada diretamente nos scripts. Mudanças manuais no DXF ou no Blender não atualizam os demais formatos automaticamente.
+4. A partir da pasta R11, os comandos abaixo recriam a revisão usando o Blender R10 salvo localmente. O primeiro escreve em Recriacao11, sem substituir o modelo principal. O parâmetro opcional -- --fotos gera as vistas fixas com Metal. Os dois comandos Python reescrevem as plantas e o guia na cópia de trabalho. Usar Python 3.11 com ReportLab 5.1.0 e os arquivos da pasta Fontes na estrutura original.
+ 
+~~~
+/Applications/Blender.app/Contents/MacOS/Blender -b --factory-startup Fontes/R10/Casa-Sitio-R10.blend -P Fontes/revisao11.py
+python3 Fontes/plantas.py
+python3 Fontes/guia.py
+~~~
+
+Ao revisar, conferir as diferenças entre o modelo e a planta antes de publicar a próxima versão. Para incorporar a recriação, comparar e atualizar o .blend, Fontes/geometria.json, Fontes/redes.json e as perspectivas antes de regenerar as pranchas e a galeria. Os estudos fotográficos ficam separados e precisam de revisão própria.
+"""
+(base/'Projeto-R11.md').write_text(md)
+payload={'views':views,'tour':g['passeio'],'ai':ai,'sheets':sheets,'pl':[(base/'Plantas'/(x[0]+'.svg')).read_text() for x in sheets],'dxf':[(base/'CAD'/(x[0]+'.dxf')).read_text() for x in sheets]}
+(base/'Abrir-R11.html').write_text((src/'modelo.html').read_text().replace('/*PROJETO*/',json.dumps(payload,ensure_ascii=False).replace('</','<\\/')))
+
