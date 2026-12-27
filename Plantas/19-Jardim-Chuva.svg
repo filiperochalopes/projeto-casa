@@ -76,6 +76,16 @@
 <path d="M-16.1434 28.2032 L-16.1 28.5 L-15.8551 28.3267" data-l="so" stroke="#b8592e" stroke-width="0.046" fill="none" />
 <circle cx="-15.5" cy="27.1" r="0.23" data-l="so" stroke="#b8592e" stroke-width="0.046" fill="#fffefa" />
 <circle cx="-16.7" cy="29.9" r="0.23" data-l="so" stroke="#b8592e" stroke-width="0.046" fill="#fffefa" />
+<path d="M-16.55 26.6 L-18.15 29.9" data-l="rm" stroke="#68419a" stroke-width="0.052" fill="none" />
+<path d="M-16.7 29.9 L-16.7 31.4" data-l="so" stroke="#b8592e" stroke-width="0.046" fill="none" />
+<path d="M-18.15 29.9 L-18.15 31.4" data-l="rm" stroke="#68419a" stroke-width="0.052" fill="none" />
+<circle cx="-18.15" cy="29.9" r="0.605" data-l="rm" stroke="#68419a" stroke-width="0.052" fill="#eee7f6" />
+<circle cx="-16.55" cy="26.6" r="0.218" data-l="rm" stroke="#68419a" stroke-width="0.052" fill="#fffefa" />
+<text data-l="rm" transform="translate(-17.4 26.54) rotate(0)" y="0.0757" paint-order="stroke" stroke="#fffefa" stroke-width="0.0452" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.226" fill="#68419a">S2</text>
+<text data-l="rm" transform="translate(-18.15 29.91) rotate(0)" y="0.0737" paint-order="stroke" stroke="#fffefa" stroke-width="0.044" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.22" fill="#68419a">B3</text>
+<text data-l="a" transform="translate(-17.47 31.58) rotate(0)" y="0.066" paint-order="stroke" stroke="#fffefa" stroke-width="0.0394" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.197" fill="#7a4d37">Ver 21</text>
+<path d="M-19.2 29.32 L-18.88 29.32 L-18.88 29.96 L-19.2 29.96 Z" data-l="qa" stroke="#bc5036" stroke-width="0.032" fill="#eedccd" />
+<text data-l="qa" transform="translate(-19.13 30.53) rotate(0)" y="0.0636" paint-order="stroke" stroke="#fffefa" stroke-width="0.038" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.19" fill="#bc5036">Q3</text>
 <text data-l="t" transform="translate(-10.2 10.81) rotate(0)" y="0.1012" paint-order="stroke" stroke="#fffefa" stroke-width="0.0604" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.302" fill="#1c3936">01    /    EXTRAVASÃO POR GRAVIDADE</text>
 <text data-l="ov" transform="translate(-3.15 15.13) rotate(0)" y="0.0821" paint-order="stroke" stroke="#fffefa" stroke-width="0.049" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.245" fill="#057e81">Saída   −0,46</text>
 <text data-l="ov" transform="translate(-7.54 15.79) rotate(0)" y="0.0838" paint-order="stroke" stroke="#fffefa" stroke-width="0.05" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.25" fill="#057e81">E1   /   13,67 m</text>
@@ -85,20 +95,18 @@
 <text data-l="jc" transform="translate(-15.5 25.02) rotate(0)" y="0.0757" paint-order="stroke" stroke="#fffefa" stroke-width="0.0452" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.226" fill="#557838">Leito   −0,81</text>
 <text data-l="so" transform="translate(-14.28 27.09) rotate(0)" y="0.0807" paint-order="stroke" stroke="#fffefa" stroke-width="0.0482" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.241" fill="#b8592e">S1</text>
 <text data-l="so" transform="translate(-15.22 29.97) rotate(0)" y="0.0807" paint-order="stroke" stroke="#fffefa" stroke-width="0.0482" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.241" fill="#b8592e">CP2</text>
-<path d="M-16.7 30.16 L-16.7 30.89" data-l="so" stroke="#b8592e" stroke-width="0.046" fill="none" stroke-dasharray="0.099 0.061" />
-<text data-l="so" transform="translate(-16.7 31.26) rotate(0)" y="0.0804" paint-order="stroke" stroke="#fffefa" stroke-width="0.048" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.24" fill="#b8592e">Destino a validar</text>
 <path d="M-19 19.772 L-19 19.067" data-l="c" stroke="#79533e" stroke-width="0.016" fill="none" />
 <path d="M-19.069 19.269 L-18.931 19.131" data-l="c" stroke="#79533e" stroke-width="0.016" fill="none" />
 <path d="M-12 19.772 L-12 19.067" data-l="c" stroke="#79533e" stroke-width="0.016" fill="none" />
 <path d="M-12.069 19.269 L-11.931 19.131" data-l="c" stroke="#79533e" stroke-width="0.016" fill="none" />
 <path d="M-19.086 19.2 L-11.914 19.2" data-l="c" stroke="#79533e" stroke-width="0.016" fill="none" />
 <text data-l="c" transform="translate(-15.5 19.048) rotate(0)" y="0.0727" paint-order="stroke" stroke="#fffefa" stroke-width="0.0434" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.217" fill="#79533e">7,00</text>
-<path d="M-19.078 19.85 L-19.683 19.85" data-l="c" stroke="#79533e" stroke-width="0.016" fill="none" />
-<path d="M-19.481 19.781 L-19.619 19.919" data-l="c" stroke="#79533e" stroke-width="0.016" fill="none" />
-<path d="M-19.078 29.55 L-19.683 29.55" data-l="c" stroke="#79533e" stroke-width="0.016" fill="none" />
-<path d="M-19.481 29.481 L-19.619 29.619" data-l="c" stroke="#79533e" stroke-width="0.016" fill="none" />
-<path d="M-19.55 19.764 L-19.55 29.636" data-l="c" stroke="#79533e" stroke-width="0.016" fill="none" />
-<text data-l="c" transform="translate(-19.702 24.7) rotate(-90)" y="0.0727" paint-order="stroke" stroke="#fffefa" stroke-width="0.0434" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.217" fill="#79533e">9,70</text>
+<path d="M-19.078 19.85 L-19.783 19.85" data-l="c" stroke="#79533e" stroke-width="0.016" fill="none" />
+<path d="M-19.581 19.781 L-19.719 19.919" data-l="c" stroke="#79533e" stroke-width="0.016" fill="none" />
+<path d="M-19.078 29.55 L-19.783 29.55" data-l="c" stroke="#79533e" stroke-width="0.016" fill="none" />
+<path d="M-19.581 29.481 L-19.719 29.619" data-l="c" stroke="#79533e" stroke-width="0.016" fill="none" />
+<path d="M-19.65 19.764 L-19.65 29.636" data-l="c" stroke="#79533e" stroke-width="0.016" fill="none" />
+<text data-l="c" transform="translate(-19.802 24.7) rotate(-90)" y="0.0727" paint-order="stroke" stroke="#fffefa" stroke-width="0.0434" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.217" fill="#79533e">9,70</text>
 <path d="M-11.2 28.878 L-11.2 29.993" data-l="c" stroke="#79533e" stroke-width="0.016" fill="none" />
 <path d="M-11.269 29.929 L-11.131 29.791" data-l="c" stroke="#79533e" stroke-width="0.016" fill="none" />
 <path d="M-2.2 28.878 L-2.2 29.993" data-l="c" stroke="#79533e" stroke-width="0.016" fill="none" />

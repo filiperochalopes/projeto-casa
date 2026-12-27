@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2.1225 -0.5675 4.245 3.435" role="img" aria-label="Bomba de emergência" stroke-linejoin="round" stroke-linecap="round">
+<text data-l="t" transform="translate(-1.26 -0.375) rotate(0)" y="0.0144" paint-order="stroke" stroke="#fffefa" stroke-width="0.0086" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.0429" fill="#1c3936">PB3    /    POÇO DE ÁGUA PLUVIAL</text>
+<text data-l="jc" transform="translate(1.28 -0.375) rotate(0)" y="0.0125" paint-order="stroke" stroke="#fffefa" stroke-width="0.0074" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.0372" fill="#557838">ACESSO PELO POMAR</text>
+<text data-l="t" transform="translate(0 -0.146) rotate(0)" y="0.0121" paint-order="stroke" stroke="#fffefa" stroke-width="0.0072" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.0361" fill="#1c3936">TAMPA COM TRAVA</text>
+<path d="M-2.01 0.15 L-0.67 0.15 L-0.67 0.224 L-2.01 0.224 Z" data-l="p" stroke="#729071" stroke-width="0.0024" fill="#eef3e7" />
+<path d="M0.67 0.15 L2 0.15 L2 0.224 L0.67 0.224 Z" data-l="p" stroke="#729071" stroke-width="0.0024" fill="#eef3e7" />
+<path d="M-0.67 0.125 L0.67 0.125 L0.67 0.185 L-0.67 0.185 Z" data-l="w" stroke="#273433" stroke-width="0.0042" fill="#b3b4a9" />
+<circle cx="-0.58" cy="0.151" r="0.024" data-l="n" stroke="#8a9a91" stroke-width="0.0024" fill="#fffefa" />
+<circle cx="0.58" cy="0.151" r="0.024" data-l="n" stroke="#8a9a91" stroke-width="0.0024" fill="#fffefa" />
+<path d="M-0.67 0.185 L-0.585 0.185 L-0.585 2.1 L-0.67 2.1 Z" data-l="n" stroke="#8a9a91" stroke-width="0.0024" fill="#eae7dc" />
+<path d="M0.585 0.185 L0.67 0.185 L0.67 2.1 L0.585 2.1 Z" data-l="n" stroke="#8a9a91" stroke-width="0.0024" fill="#eae7dc" />
+<path d="M-0.67 2.1 L0.67 2.1 L0.67 2.21 L-0.67 2.21 Z" data-l="n" stroke="#8a9a91" stroke-width="0.0024" fill="#eae7dc" />
+<path d="M-0.585 1.13 L0.585 1.13 L0.585 2.098 L-0.585 2.098 Z" data-l="l" stroke="#377a79" stroke-width="0.0033" fill="#dceff0" />
+<path d="M-1.81 0.84 L-0.558 0.91 L-0.558 1.06 L-1.81 0.99 Z" data-l="rm" stroke="#68419a" stroke-width="0.0078" fill="#f2eefb" />
+<path d="M-1.2649 0.9732 L-1.225 0.9525 L-1.2616 0.9263" data-l="rm" stroke="#68419a" stroke-width="0.0078" fill="none" />
+<text data-l="rm" transform="translate(-1.347 0.659) rotate(0)" y="0.0118" paint-order="stroke" stroke="#fffefa" stroke-width="0.007" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.0352" fill="#68419a">S2   /   CHEGADA</text>
+<path d="M-1.86 0.61 L-1.86 0.99" data-l="n" stroke="#8a9a91" stroke-width="0.0024" fill="none" />
+<path d="M-1.76 0.61 L-1.76 0.84" data-l="n" stroke="#8a9a91" stroke-width="0.0024" fill="none" />
+<path d="M-1.92 0.61 L-1.7 0.61" data-l="w" stroke="#273433" stroke-width="0.0042" fill="none" />
+<text data-l="rm" transform="translate(-1.57 0.473) rotate(0)" y="0.0113" paint-order="stroke" stroke="#fffefa" stroke-width="0.0068" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.0338" fill="#68419a">Grelha   −0,61</text>
+<path d="M-0.39 0.91 L0.57 0.91" data-l="qa" stroke="#bc5036" stroke-width="0.0048" fill="none" stroke-dasharray="0.0148 0.0091" />
+<circle cx="-0.394" cy="0.91" r="0.035" data-l="qa" stroke="#bc5036" stroke-width="0.0048" fill="#fffefa" />
+<path d="M-0.394 0.91 L-0.836 1.17" data-l="qa" stroke="#bc5036" stroke-width="0.0048" fill="none" />
+<path d="M-0.836 1.17 L-1.26 1.17" data-l="qa" stroke="#bc5036" stroke-width="0.0048" fill="none" />
+<text data-l="qa" transform="translate(-1.53 1.17) rotate(0)" y="0.011" paint-order="stroke" stroke="#fffefa" stroke-width="0.0066" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.0328" fill="#bc5036">Alarme   −0,91</text>
+<path d="M-0.39 1.13 L0.57 1.13" data-l="rm" stroke="#68419a" stroke-width="0.0078" fill="none" stroke-dasharray="0.0148 0.0091" />
+<circle cx="-0.394" cy="1.13" r="0.035" data-l="rm" stroke="#68419a" stroke-width="0.0078" fill="#fffefa" />
+<path d="M-0.394 1.13 L-0.836 1.39" data-l="rm" stroke="#68419a" stroke-width="0.0078" fill="none" />
+<path d="M-0.836 1.39 L-1.26 1.39" data-l="rm" stroke="#68419a" stroke-width="0.0078" fill="none" />
+<text data-l="rm" transform="translate(-1.53 1.39) rotate(0)" y="0.011" paint-order="stroke" stroke="#fffefa" stroke-width="0.0066" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.0328" fill="#68419a">Liga   −1,13</text>
+<path d="M-0.39 1.47 L0.57 1.47" data-l="rm" stroke="#68419a" stroke-width="0.0078" fill="none" stroke-dasharray="0.0148 0.0091" />
+<circle cx="-0.394" cy="1.47" r="0.035" data-l="rm" stroke="#68419a" stroke-width="0.0078" fill="#fffefa" />
+<path d="M-0.394 1.47 L-0.836 1.73" data-l="rm" stroke="#68419a" stroke-width="0.0078" fill="none" />
+<path d="M-0.836 1.73 L-1.26 1.73" data-l="rm" stroke="#68419a" stroke-width="0.0078" fill="none" />
+<text data-l="rm" transform="translate(-1.53 1.73) rotate(0)" y="0.011" paint-order="stroke" stroke="#fffefa" stroke-width="0.0066" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.0328" fill="#68419a">Desliga   −1,47</text>
+<path d="M-0.395 0.32 L-0.395 1.6" data-l="m" stroke="#877966" stroke-width="0.0027" fill="none" />
+<path d="M-0.235 1.644 L-0.028 1.644 L-0.028 1.93 L-0.235 1.93 Z" data-l="w" stroke="#273433" stroke-width="0.0042" fill="#72a9a2" />
+<path d="M-0.3 1.838 L0.04 1.838 L0.04 1.956 L-0.3 1.956 Z" data-l="w" stroke="#273433" stroke-width="0.0042" fill="#518d8c" />
+<path d="M-0.24 1.956 L-0.014 1.956 L-0.014 2.045 L-0.24 2.045 Z" data-l="m" stroke="#877966" stroke-width="0.0027" fill="#dbdbca" />
+<text data-l="t" transform="translate(-0.131 1.75) rotate(0)" y="0.0141" paint-order="stroke" stroke="#fffefa" stroke-width="0.0084" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.0421" fill="#1c3936">B3</text>
+<path d="M-0.26 2.043 L-0.212 2.043 L-0.212 2.1 L-0.26 2.1 Z" data-l="m" stroke="#877966" stroke-width="0.0027" fill="#787d71" />
+<path d="M-0.034 2.043 L0.014 2.043 L0.014 2.1 L-0.034 2.1 Z" data-l="m" stroke="#877966" stroke-width="0.0027" fill="#787d71" />
+<path d="M0.04 1.864 L0.158 1.864 L0.158 0.599 L1.86 0.599 L1.86 0.662 L0.222 0.662 L0.222 1.929 L0.04 1.929 Z" data-l="rm" stroke="#68419a" stroke-width="0.0078" fill="#e3d9f5" />
+<path d="M0.2135 1.6184 L0.19 1.58 L0.1665 1.6184" data-l="rm" stroke="#68419a" stroke-width="0.0078" fill="none" />
+<path d="M1.3416 0.6535 L1.38 0.63 L1.3416 0.6065" data-l="rm" stroke="#68419a" stroke-width="0.0078" fill="none" />
+<path d="M0.107 0.78 L0.273 0.78 L0.273 0.94 L0.107 0.94 Z" data-l="rm" stroke="#68419a" stroke-width="0.0078" fill="#e5dcf5" />
+<path d="M0.274 0.86 L0.856 0.86" data-l="m" stroke="#877966" stroke-width="0.0027" fill="none" />
+<text data-l="t" transform="translate(1.39 0.86) rotate(0)" y="0.012" paint-order="stroke" stroke="#fffefa" stroke-width="0.0071" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.0357" fill="#1c3936">Registro de isolamento</text>
+<path d="M0.107 1.206 L0.273 1.206 L0.273 1.366 L0.107 1.366 Z" data-l="rm" stroke="#68419a" stroke-width="0.0078" fill="#e5dcf5" />
+<path d="M0.274 1.286 L0.856 1.286" data-l="m" stroke="#877966" stroke-width="0.0027" fill="none" />
+<text data-l="t" transform="translate(1.39 1.286) rotate(0)" y="0.012" paint-order="stroke" stroke="#fffefa" stroke-width="0.0071" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.0357" fill="#1c3936">Válvula de retenção</text>
+<path d="M0.13 1.33 L0.25 1.33 L0.19 1.23 Z" data-l="rm" stroke="#68419a" stroke-width="0.0078" fill="#9071b9" />
+<path d="M0.27 0.86 L0.39 0.86" data-l="qa" stroke="#bc5036" stroke-width="0.0048" fill="none" />
+<path d="M0.39 0.8 L0.39 0.92" data-l="qa" stroke="#bc5036" stroke-width="0.0048" fill="none" />
+<text data-l="rm" transform="translate(1.3 0.46) rotate(0)" y="0.0128" paint-order="stroke" stroke="#fffefa" stroke-width="0.0077" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.0382" fill="#68419a">RM   /   RECALQUE</text>
+<text data-l="rm" transform="translate(1.24 1.63) rotate(0)" y="0.0111" paint-order="stroke" stroke="#fffefa" stroke-width="0.0066" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.0331" fill="#68419a">Saída exclusiva até R</text>
+<text data-l="a" transform="translate(1.24 1.766) rotate(0)" y="0.0105" paint-order="stroke" stroke="#fffefa" stroke-width="0.0063" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.0313" fill="#7a4d37">Ver planta 21</text>
+<path d="M-0.585 2.2217 L-0.585 2.3739" data-l="c" stroke="#79533e" stroke-width="0.0024" fill="none" />
+<path d="M-0.5954 2.3643 L-0.5746 2.3436" data-l="c" stroke="#79533e" stroke-width="0.0024" fill="none" />
+<path d="M0.585 2.2217 L0.585 2.3739" data-l="c" stroke="#79533e" stroke-width="0.0024" fill="none" />
+<path d="M0.5746 2.3643 L0.5954 2.3436" data-l="c" stroke="#79533e" stroke-width="0.0024" fill="none" />
+<path d="M-0.5979 2.354 L0.5979 2.354" data-l="c" stroke="#79533e" stroke-width="0.0024" fill="none" />
+<text data-l="c" transform="translate(0.0 2.3312) rotate(0)" y="0.0109" paint-order="stroke" stroke="#fffefa" stroke-width="0.0065" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.0325" fill="#79533e">1,17 m   /   INTERNO</text>
+<text data-l="a" transform="translate(0 2.61) rotate(0)" y="0.0107" paint-order="stroke" stroke="#fffefa" stroke-width="0.0064" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.0318" fill="#7a4d37">Cotas relativas ao térreo    •    Tubos rebatidos no corte    •    Bomba e níveis para estudo</text>
+</svg>

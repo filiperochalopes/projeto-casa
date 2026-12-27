@@ -1,10 +1,10 @@
-"""Recria o índice de desenhos, a navegação e o memorial da pasta R14."""
+"""Recria o índice de desenhos, a navegação e o memorial da pasta R15."""
 from pathlib import Path
 import json,html
 src=Path(__file__).resolve().parent
 base=src.parent
 def get(f):return json.loads((src/(f+'.json')).read_text())
-g=get('geometria');params=get('R14');sheets=get('pranchas')
+g=get('geometria');params=get('R15');sheets=get('pranchas')
 views={'F%02d'%int(n):s.replace(' | ',' · ') for n,s in sorted(g['fotos'].items(),key=lambda row:int(row[0]))}
 views.update({'S'+k:s.replace(' | ',' · ') for k,s in sorted(g['cenas'].items()) if k not in ['01','08']})
 ai={'F07':'Casa','F17':'Banho','F14':'Cinema','F30':'Praca'}
@@ -16,22 +16,24 @@ def bullet(a):return '\n'.join('- '+i for i in a)
 idx='\n'.join('| '+a[:2]+' | '+b+' | [DXF](CAD/'+a+'.dxf) · [SVG](Plantas/'+a+'.svg) |' for a,b,*_ in sheets)
 md="""# Casa de sítio · Bahia
 
-**R14  /  27 de dezembro de 2026  /  Estudo preliminar**
+**R15  /  27 de dezembro de 2026  /  Estudo preliminar**
 
-Abra [Abrir.html](Abrir.html) na pasta do projeto. A consulta é offline. O arquivo de trabalho é [Casa-Sitio.blend](Casa-Sitio.blend) e o [caderno A3](Plantas.pdf) reúne as 20 folhas. As subpastas R10 e R11 preservam as revisões anteriores.
+Abra [Abrir.html](Abrir.html) na pasta do projeto. A consulta é offline. O arquivo de trabalho é [Casa-Sitio.blend](Casa-Sitio.blend) e o [caderno A3](Plantas.pdf) reúne as 22 folhas. As subpastas R10 e R11 preservam as revisões anteriores.
 
 ## O que mudou
 
+A [R14](https://github.com/filiperochalopes/projeto-casa/tree/14b252bb65dd456c87cf3b50c7b7745c5d04f419) preserva a versão anterior à bomba. Para localizar o conjunto, abra as folhas 21 e 22 e as cenas 29 e 30 do Blender.
+
 | Tema | Solução ativa | Opção preservada |
 |---|---|---|
-| Chuva | E1 conduz o excesso de C1 até JC1. S1 segue até CP2 | [R13](https://github.com/filiperochalopes/projeto-casa/tree/8335e657d1c23a8037b00391b4481c4b7f7fb094) antes do jardim |
+| Chuva | E1 até JC1 com via passiva por S1 e bombeamento independente por S2 | [R13](https://github.com/filiperochalopes/projeto-casa/tree/8335e657d1c23a8037b00391b4481c4b7f7fb094) antes do jardim |
 | Térreo | C · Social 1 para o salão e banho privativo no quarto 3 | A · dois sociais pelo salão. B · um social ampliado |
 | Suíte master | I · banheira de casal, duas cubas, uma ducha e vaso com porta e exaustão | D · duas duchas opostas, sem banheira |
 | Entrada | Duas folhas curvas de madeira, ferragens escuras, dois pilares de pedra e duas lanternas. Vão aberto acima do portão | Solução única |
 | Jardim | Três ciprestes à direita, clareira circular, área livre para brincar | Situação anterior no arquivo-base v9 |
 | Produção | Tilápias nos fundos, próximas das bananeiras e do galinheiro | Local anterior liberado para o gramado |
-| Água | Duas reservas inferiores e duas bombas independentes | A v9 só indicava a tampa da cisterna pluvial |
-| Navegação | 52 câmeras fixas e uma de percurso, com 34 trechos | As versões anteriores estão nas pastas de histórico |
+| Água | B1 para água potável, B2 para chuva e B3 para emergência | A v9 só indicava a tampa da cisterna pluvial |
+| Navegação | 53 câmeras fixas e uma de percurso, com 34 trechos | As versões anteriores estão nas pastas de histórico |
 
 ## Plantas e orientação
 
@@ -42,8 +44,8 @@ Abra [Abrir.html](Abrir.html) na pasta do projeto. A consulta é offline. O arqu
 - Terreno de 60 × 80 m, com 4.800 m². Norte na parte inferior da planta, na rua. Leste à esquerda de quem entra. A referência (0,0) é o canto interno sudeste da casa.
 - O desenho adota X crescente para oeste e Y crescente para norte, para baixo na tela. Blender usa (X, −Y, Z) em metros. DXF usa (1.000 × X, −1.000 × Y) em milímetros. As plantas em coordenadas do lote têm a mesma origem. Os detalhes de corte e elevação das folhas 10 e 11 usam eixos locais.
 - DXF ASCII R12 em escala real. Se o leitor pedir unidade, selecione milímetros. A frente mede 60.000 unidades. Cotas grafadas em metros com linhas e textos independentes, sem vínculo automático. Acentos simplificados no DXF para compatibilidade. Use o PDF em A3 a 100% para conferir a escala gráfica.
-- Os desenhos são uma reconstituição vetorial da geometria e das medidas do estudo. Esquadrias, mobiliário, símbolos, folgas e giros de portas requerem conferência. As folhas 01 e 08 usam 1:400. A folha 05 usa 1:125, a 09 usa 1:200, as folhas 10 e 11 usam 1:50, as folhas 14 e 18 usam 1:25 e as folhas 17 e 20 usam 1:30. As demais usam 1:100.
-- As camadas M-EXAUSTAO, A-PAREDES, A-PORTAS, A-VIDROS, A-MOBILIARIO, A-LOUCAS, A-AMBIENTES, A-COTAS, L-VEGETACAO, H-POTAVEL, H-PLUVIAL, H-EXTRAVASOR, H-EMERGENCIA, L-JARDIM-CHUVA, H-ESGOTO, H-CINZAS, H-VENT e H-ESPERA permitem alterações separadas. Sobreponha 03 e 06 ou 04 e 07 sem mover a origem.
+- Os desenhos são uma reconstituição vetorial da geometria e das medidas do estudo. Esquadrias, mobiliário, símbolos, folgas e giros de portas requerem conferência. As folhas 01 e 08 usam 1:400. A folha 05 usa 1:125, a 09 usa 1:200, as folhas 10 e 11 usam 1:50, as folhas 14 e 18 usam 1:25 e as folhas 17 e 20 usam 1:30. A 21 usa 1:200 e a 22 usa 1:15. As demais usam 1:100.
+- As camadas M-EXAUSTAO, A-PAREDES, A-PORTAS, A-VIDROS, A-MOBILIARIO, A-LOUCAS, A-AMBIENTES, A-COTAS, L-VEGETACAO, H-POTAVEL, H-PLUVIAL, H-EXTRAVASOR, H-EMERGENCIA, H-RECALQUE-B3, E-ALARME, L-JARDIM-CHUVA, H-ESGOTO, H-CINZAS, H-VENT e H-ESPERA permitem alterações separadas. Sobreponha 03 e 06 ou 04 e 07 sem mover a origem.
 
 ## Ambientes e escala
 
@@ -91,7 +93,7 @@ Referências de projeto — [ventilação natural, DOE](https://bsesc.energy.gov
 
 ## Água de chuva e extravasão
 
-- **Modelado na R14** — B2H é uma derivação fechada e tampada da rede pluvial B2 perto da horta. Ver [folha 08](Plantas.pdf#page=8) e [vista dos canteiros](Perspectivas/F49.jpg). B1 e as prumadas de distribuição seguem a lateral da escada. Reservar uma faixa técnica com inspeção e verificar passagens antes de executar a estrutura.
+- **Modelado na R15** — B2H é uma derivação fechada e tampada da rede pluvial B2 perto da horta. Ver [folha 08](Plantas.pdf#page=8) e [vista dos canteiros](Perspectivas/F49.jpg). B1 e as prumadas de distribuição seguem a lateral da escada. Reservar uma faixa técnica com inspeção e verificar passagens antes de executar a estrutura.
 - **Proposta** — na entrada de C1, prever tela de folhas, descarte da primeira água dimensionado para o telhado, retenção de sedimentos e reservatório fechado, com ventilação e extravasor telados. Filtrar antes do gotejamento para proteger os emissores. Analisar e tratar para o uso previsto. Até validar a qualidade, usar água potável nas hortaliças comestíveis. O jardim de chuva e o filtro de sedimentos não desinfetam a água.
 
 ### Quando a cisterna enche
@@ -109,13 +111,49 @@ A [planta 19](Plantas.pdf#page=19) mostra o trajeto proposto. Os [cortes 20](Pla
 
 Compare o [leito seco](Perspectivas/F51.jpg), a [lâmina até a grelha](Perspectivas/S27.jpg) e a [boca de E1](Perspectivas/F52.jpg). A água ilustrada é uma hipótese estática. O jardim foi pensado para secar entre chuvas. Seu desempenho depende do solo.
 
-**Limite do estudo.** CP2 marca o último ponto desenhado. A caixa não absorve o excedente. Sem uma saída dimensionada e desimpedida, o nível pode subir acima da grelha, represar a tubulação e transbordar pela borda. O desenho ainda não protege a casa contra esse cenário. Não executar o sistema com término em CP2.
+### Segunda via de drenagem
+
+[Planta da frente norte](Plantas.pdf#page=21) · [Corte de B3](Plantas.pdf#page=22) · [Painel no pomar](Perspectivas/F53.jpg) · [Corte 3D](Perspectivas/S29.jpg) · [Traçado 3D](Perspectivas/S30.jpg)
+
+A primeira saída funciona por gravidade. A segunda tem grelha, poço e tubo de recalque próprios. B3 é uma bomba pluvial submersível dedicada à emergência. A bomba B2 continua atendendo ao reaproveitamento da água da cisterna.
+
+| Caminho | Hipótese de funcionamento |
+|---|---|
+| S1 → CP2 → CP3 → G | A primeira grelha fica a −0,66 m. A tubulação PG cai 1% nos 29,45 m entre CP2 e G. A caixa G tem previsão de retenção contra retorno |
+| S2 → PB3 → B3 → R | Com mais 5 cm de água, a segunda grelha, a −0,61 m, alimenta o poço por tubo independente. A bomba descarrega pelo recalque RM, com válvula de retenção e registro de isolamento |
+| Q3 | Painel com comando automático por nível, indicação de falha e espaço previsto para a interface de alimentação alternativa. Painel e tampas devem ter acesso restrito e ficar protegidos de inundação |
+
+**As duas esperas ficam dentro do terreno**, a 0,65 m da divisa. A cota de fundo de G é −1,4545 m. Um prolongamento reto de 65 cm a 1% chegaria à testada a −1,461 m. É uma hipótese geométrica. Faltam as cotas da rua e do receptor. Em R o eixo do tubo pressurizado foi representado a −0,63 m. A cota da saída real depende do receptor. Não há ligação à rua nem autorização de lançamento. Essas esperas não podem ser tratadas como descargas operacionais. Nunca ligar o recalque ao esgoto, ao lago ou ao tanque dos peixes.
+
+#### Lógica de comando a especificar
+
+As cotas do poço são independentes das cotas da lâmina no jardim. Todas usam o térreo como zero.
+
+| Situação | Ação de projeto |
+|---|---|
+| S1 dá vazão | A água segue por gravidade. Com o poço vazio, B3 fica desligada |
+| Água acima de S2 e nível no poço em −1,13 m | Partida automática se a bomba estiver disponível e o receptor apto. A bomba funciona até −1,47 m. Prever proteção a seco e contra partidas excessivas |
+| Nível no poço em −0,91 m ou nível no jardim em −0,55 m | Alarme independente, local e remoto, com bateria própria. A sonda do jardim deve alertar mesmo se S2 entupir. Prever teste de alarme e diagnóstico de falha de partida |
+| Falta de energia | Reservar transferência automática para fonte auxiliar com potência de partida e autonomia calculadas. Sem essa fonte, resta apenas a gravidade, se disponível |
+| Receptor sem condição de descarga | Bloquear a partida ou parar B3, alertar e utilizar contenção de contingência no próprio lote. O sensor e o critério de liberação dependem da solução de lançamento aprovada |
+| Falha mecânica de B3 | Alertar. Se também faltar a gravidade, a água pode passar da borda. Estudar retenção adicional, caminho superficial seguro e eventual segunda bomba conforme o risco |
+
+**Risco residual.** Uma chuva intensa pode saturar simultaneamente o solo e a drenagem externa. Duas tubulações independentes não garantem dois destinos independentes. O alarme, a alimentação auxiliar e o bloqueio são requisitos propostos. A representação 3D não equivale a painel dimensionado ou automação em operação. A contenção adicional e o caminho superficial ainda dependem da topografia e devem proteger o subsolo, o gramado, os vizinhos e o sistema sanitário. Não executar o arranjo com pontas fechadas.
+
+#### Dados para o projeto executivo
+
+- Confirmar área contribuinte total, intensidade e duração da chuva local, tempo de retorno, nível máximo admitido no jardim, entrada de detritos, infiltração, comportamento do receptor em cheia e autorização municipal. Os 8 cm entre a entrada E1 e a grelha S1 caem para apenas 3 cm ao atingir S2. Rever as cotas e o risco de retorno antes de fixar os níveis.
+- Determinar vazão de pico e vazão permitida. Selecionar B3 pela curva de vazão e altura manométrica total, incluindo perdas e nível no receptor. Estudar a hipótese de S1 completamente obstruída. As seções gráficas de 150 mm por gravidade e 65 mm de recalque são provisórias. Confirmar válvulas, acesso, recobrimento, raízes e travessias.
+- Poço proposto com 1,17 m de diâmetro interno e fundo a −2,10 m. Verificar lençol, flutuação, escavação, volume entre níveis, submergência mínima, manutenção externa, remoção da bomba e travamento das tampas. Dimensionar a fonte auxiliar para a carga de partida e a duração crítica do evento. Prever instalação elétrica por profissional habilitado.
+- Ensaiar em comissionamento o ciclo completo, a obstrução de cada entrada, falta de energia, falha da bomba, alarme independente e bloqueio com receptor indisponível. Conferir telas, grelhas, registro e retenção antes do período chuvoso e após eventos intensos.
+
+Referências de estudo — [FHWA, Urban Drainage Design, HEC-22, drenagem e estações de bombeamento](https://www.fhwa.dot.gov/engineering/hydraulics/pubs/hif24006.pdf) e [ANA, Resolução 245/2025](https://www.gov.br/ana/pt-br/legislacao/resolucoes/resolucoes-regulatorias/2025/245/). Conferir o enquadramento local antes de definir a ligação.
 
 ### Balanço ilustrativo
 
 - Área de 210 m² e rendimento de 80% dão 168 L por milímetro de chuva. Com 100 mm e 10.000 L iniciais, entram 16.800 L e sobram **6.800 L** em C1 para E1.
 - A borda elíptica do jardim mede 7,00 × 9,70 m. O fundo mede 2,60 × 5,30 m. Até S1, os dois semieixos aumentam linearmente em 0,50 m. Integrando a área das elipses ao longo de 0,15 m, obtém-se **2.128 L brutos** após arredondamento. As pedras e plantas reduzem o espaço livre.
-- Com o jardim inicialmente seco e sem infiltração, restariam **4.672 L** a encaminhar. A estimativa desconsidera chuva direta sobre o jardim, escoamento do terreno, consumo e vazão durante o evento. Não dimensiona o pico nem prevê o volume real descarregado.
+- Com o jardim inicialmente seco e sem infiltração, restariam **4.672 L** acima da referência de S1. Esse saldo pode se dividir entre as vias e a acumulação temporária adicional. Não representa o volume a bombear. A estimativa desconsidera chuva direta sobre o jardim, escoamento do terreno, consumo e vazão durante o evento. Não dimensiona o pico nem prevê o volume real descarregado.
 
 ### Antes da obra
 
@@ -179,7 +217,7 @@ Cotas e espessuras são hipóteses para visualização. Dimensionar capacidade d
 
 ## Como navegar no Blender
 
-A cena 01 abre no quadro 45, na entrada do banho privativo da suíte 3. A cena 03 mostra a planta padrão. As cenas 24 e 25 são a alternativa B. Veja o banho master em F17 e F50, a escada em F41, a despensa em F47, o lago em F48 e a horta em F49. F51 e F52 mostram o jardim. As cenas 27 e 28 mostram a lâmina de referência e o corte do sistema. Se necessário, use o menu **View → Cameras → Active Camera** ou o zero do teclado numérico. As setas mudam o quadro. A cena 01 é um índice de tomadas independentes. A cena 08 tem apenas uma câmera com movimento contínuo dentro de cada trecho. Use a linha do tempo para parar e observar detalhes. Entre ambientes distantes há cortes, sem atravessar paredes. Nenhum vídeo foi exportado.
+A cena 01 abre no quadro 45, na entrada do banho privativo da suíte 3. A cena 03 mostra a planta padrão. As cenas 24 e 25 são a alternativa B. Veja o banho master em F17 e F50, a escada em F41, a despensa em F47, o lago em F48 e a horta em F49. F51 e F52 mostram o jardim. F53 mostra a manutenção da bomba. As cenas 27 e 28 mostram a lâmina de referência e o corte do sistema. Se necessário, use o menu **View → Cameras → Active Camera** ou o zero do teclado numérico. As setas mudam o quadro. A cena 01 é um índice de tomadas independentes. A cena 08 tem apenas uma câmera com movimento contínuo dentro de cada trecho. Use a linha do tempo para parar e observar detalhes. Entre ambientes distantes há cortes, sem atravessar paredes. Nenhum vídeo foi exportado.
 
 | Cena | Conteúdo |
 |---|---|
@@ -206,12 +244,12 @@ Os códigos F indicam o quadro da cena 01. Os códigos S indicam a cena correspo
 
 - [R11](R11/Abrir-R11.html) conserva a configuração com social único e a banheira de casal. A [R10](R10/Abrir.html) preserva a versão anterior. O [memorial de origem](R11/Fontes/Base/Memorial-original.html) está junto da base v9.
 - Mantenha os arquivos atuais na raiz da pasta. Para alterações, confira primeiro a opção C + I. As cenas de alternativa compartilham objetos com o modelo principal. Para editar apenas uma variante, duplique a geometria específica antes de modificá-la.
-- [R14.json](Fontes/R14.json) registra as medidas de estudo. [geometria.json](Fontes/geometria.json) registra as vistas, cenas e trechos. O [script de revisão](Fontes/revisao14.py) reproduz a mudança de R13 para R14 no Blender 5.2.5. Os componentes paramétricos e os desenhos compartilham algumas medidas. Uma edição manual do arquivo Blender exige atualizar os desenhos e as vistas correspondentes.
-- [plantas.py](Fontes/plantas.py) recompõe PDF, DXF, SVG e o índice das folhas com Python e ReportLab. [guia.py](Fontes/guia.py) lê os desenhos e [modelo.html](Fontes/modelo.html) e gera o memorial e o site. Use os comandos a partir da raiz. O primeiro comando prepara uma árvore separada da R13. O segundo gera uma cópia em Recriacao14, sem substituir o Blender de trabalho. O parâmetro --fotos refaz as perspectivas nessa cópia em equipamento com Metal. Os outros dois comandos atualizam os documentos da raiz.
+- [R15.json](Fontes/R15.json) registra as medidas de estudo. [geometria.json](Fontes/geometria.json) registra as vistas, cenas e trechos. O [script de revisão](Fontes/revisao15.py) reproduz a mudança de R14 para R15 no Blender 5.2.5. Os componentes paramétricos e os desenhos compartilham algumas medidas. Uma edição manual do arquivo Blender exige atualizar os desenhos e as vistas correspondentes.
+- [plantas.py](Fontes/plantas.py) recompõe PDF, DXF, SVG e o índice das folhas com Python e ReportLab. [guia.py](Fontes/guia.py) lê os desenhos e [modelo.html](Fontes/modelo.html) e gera o memorial e o site. Use os comandos a partir da raiz. O primeiro comando prepara uma árvore separada da R14. O segundo gera uma cópia em Recriacao15, sem substituir o Blender de trabalho. O parâmetro --fotos refaz as perspectivas nessa cópia em equipamento com Metal. Os outros dois comandos atualizam os documentos da raiz.
 
 ~~~
-git worktree add --detach ../referencia-r13 8335e65
-/Applications/Blender.app/Contents/MacOS/Blender -b --factory-startup ../referencia-r13/Casa-Sitio.blend -P Fontes/revisao14.py -- --fotos
+git worktree add --detach ../referencia-r14 14b252b
+/Applications/Blender.app/Contents/MacOS/Blender -b --factory-startup ../referencia-r14/Casa-Sitio.blend -P Fontes/revisao15.py -- --fotos
 # Depois de conferir e incorporar o modelo, as perspectivas e a geometria
 python3 Fontes/plantas.py
 python3 Fontes/guia.py

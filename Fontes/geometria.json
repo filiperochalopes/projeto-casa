@@ -223,10 +223,11 @@
     "49": "Horta | canteiros e varanda gourmet",
     "50": "Suíte | uma lâmina de vidro",
     "51": "Jardim de chuva | borda do pomar",
-    "52": "Jardim de chuva | entrada protegida"
+    "52": "Jardim de chuva | entrada protegida",
+    "53": "Jardim | painel e acesso à bomba"
   },
   "cenas": {
-    "01": "R14 PRINCIPAL | Social + Suíte 3 | 52 vistas",
+    "01": "R15 PRINCIPAL | Social + Suíte 3 | 53 vistas",
     "02": "Subsolo",
     "03": "Térreo C | social e suíte 3",
     "04": "Mezanino I | banho de casal",
@@ -253,7 +254,9 @@
     "25": "ALT | Térreo B | planta",
     "26": "ALT | Ramais | B + I",
     "27": "JC1 | chuva na cota da grelha",
-    "28": "E1 | extravasor e caminho de segurança"
+    "28": "E1 | extravasor e caminho de segurança",
+    "29": "B3 | corte da estação de emergência",
+    "30": "Rua Norte | duas esperas no lote"
   },
   "lago": [
     [

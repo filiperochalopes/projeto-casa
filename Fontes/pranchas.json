@@ -307,8 +307,8 @@
         [
           "E1 conduz a sobra até o jardim JC1.",
           "A grelha S1 marca o limite de acumulação.",
-          "O destino após CP2 continua em estudo.",
-          "Ver planta e cortes nas ARQ 19 e 20."
+          "S2 recebe a subida de nível e alimenta B3.",
+          "Esperas no lote. Ver ARQ 19 a 22."
         ]
       ],
       [
@@ -763,7 +763,7 @@
         "03   /   Chuvas fortes",
         [
           "S1 recolhe a sobra para a caixa CP2.",
-          "CP2 é o limite do desenho. Não é sumidouro.",
+          "S2 leva à bomba B3 por caminho próprio.",
           "Confirmar receptor, cotas e autorização.",
           "Prever rota superficial se houver obstrução."
         ]
@@ -816,8 +816,94 @@
         [
           "Trecho S1 até CP2 com cerca de 3,05 m.",
           "O receptor precisa ser definido em campo.",
-          "Sem queda disponível, rever a retenção",
-          "e a descarga antes da execução."
+          "S2 atua 5 cm acima de S1. Conferir",
+          "o poço da bomba no corte 22."
+        ]
+      ]
+    ]
+  ],
+  [
+    "21-Rua-Norte",
+    "Drenagem de emergência",
+    "PLANTA   /   ATÉ A TESTADA NORTE",
+    [
+      [
+        "A   /   Traçado parcial",
+        [
+          "Recorte das duas vias pluviais no pomar.",
+          "Demais redes e edificações omitidas.",
+          "Checar raízes, fundações, profundidades",
+          "e acesso para inspeção."
+        ]
+      ],
+      [
+        "B   /   Redundância",
+        [
+          "O ramal roxo tem captação própria.",
+          "A bomba pode operar mesmo com S1 ou",
+          "CP2 obstruídas, se houver alimentação,",
+          "nível no poço e destino livre."
+        ]
+      ],
+      [
+        "C   /   Cotas de estudo",
+        [
+          "CP2 fica a 30,10 m da testada. Se PG",
+          "for prolongada até a divisa a 1%, a cota",
+          "de fundo seria −1,461 m. Não equivale",
+          "à cota real da drenagem pública."
+        ]
+      ],
+      [
+        "D   /   Antes da obra",
+        [
+          "Levantar níveis e vazões permitidas.",
+          "Confirmar autorização e proteção contra",
+          "retorno. Reservar solução de contenção",
+          "interna para falha simultânea."
+        ]
+      ]
+    ]
+  ],
+  [
+    "22-Bomba-B3",
+    "Bomba de emergência",
+    "CORTE LOCAL   /   COMANDO POR NÍVEL",
+    [
+      [
+        "01   /   Água alta",
+        [
+          "S1 recebe primeiro, na cota −0,66 m.",
+          "S2 recebe a partir de −0,61 m e desvia",
+          "água para o poço PB3 fora do jardim.",
+          "As admissões são separadas."
+        ]
+      ],
+      [
+        "02   /   Comando no poço",
+        [
+          "Liga em −1,13 m e para em −1,47 m.",
+          "Avisa nível alto em −0,91 m. A sonda",
+          "do jardim alerta à parte em −0,55 m.",
+          "Rever níveis, ciclos e submergência."
+        ]
+      ],
+      [
+        "03   /   Painel Q3",
+        [
+          "Prever comando automático, proteção",
+          "contra operação a seco, falha e retorno.",
+          "Alarme independente e energia auxiliar",
+          "com transferência e autonomia a calcular."
+        ]
+      ],
+      [
+        "04   /   Limites da proposta",
+        [
+          "Dimensionar pela chuva local, vazão,",
+          "perdas, desnível e nível do receptor.",
+          "Intertravar o bombeamento sem destino",
+          "livre. B3 não elimina o risco de inundação."
         ]
       ]
     ]

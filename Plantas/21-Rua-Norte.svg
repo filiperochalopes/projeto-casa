@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-34.4 17.95 56.6 45.8" role="img" aria-label="Drenagem de emergência" stroke-linejoin="round" stroke-linecap="round">
+<path d="M-22 18.65 L21 18.65 L21 60 L-22 60 Z" data-l="n" stroke="#8a9a91" stroke-width="0.032" fill="#fbfcf6" />
+<path d="M-22 60 L21 60" data-l="w" stroke="#273433" stroke-width="0.056" fill="none" />
+<circle cx="-20.4" cy="23.0" r="1.43" data-l="p" stroke="#729071" stroke-width="0.032" fill="#eaf1df" />
+<circle cx="-20.4" cy="23.0" r="0.15" data-l="jc" stroke="#557838" stroke-width="0.068" fill="#ccdac0" />
+<circle cx="-20.4" cy="27.0" r="1.43" data-l="p" stroke="#729071" stroke-width="0.032" fill="#eaf1df" />
+<circle cx="-20.4" cy="27.0" r="0.15" data-l="jc" stroke="#557838" stroke-width="0.068" fill="#ccdac0" />
+<circle cx="-20.4" cy="31.0" r="1.43" data-l="p" stroke="#729071" stroke-width="0.032" fill="#eaf1df" />
+<circle cx="-20.4" cy="31.0" r="0.15" data-l="jc" stroke="#557838" stroke-width="0.068" fill="#ccdac0" />
+<circle cx="-20.4" cy="35.0" r="1.43" data-l="p" stroke="#729071" stroke-width="0.032" fill="#eaf1df" />
+<circle cx="-20.4" cy="35.0" r="0.15" data-l="jc" stroke="#557838" stroke-width="0.068" fill="#ccdac0" />
+<circle cx="-20.4" cy="39.0" r="1.43" data-l="p" stroke="#729071" stroke-width="0.032" fill="#eaf1df" />
+<circle cx="-20.4" cy="39.0" r="0.15" data-l="jc" stroke="#557838" stroke-width="0.068" fill="#ccdac0" />
+<circle cx="-20.4" cy="43.0" r="1.43" data-l="p" stroke="#729071" stroke-width="0.032" fill="#eaf1df" />
+<circle cx="-20.4" cy="43.0" r="0.15" data-l="jc" stroke="#557838" stroke-width="0.068" fill="#ccdac0" />
+<circle cx="-20.4" cy="47.0" r="1.43" data-l="p" stroke="#729071" stroke-width="0.032" fill="#eaf1df" />
+<circle cx="-20.4" cy="47.0" r="0.15" data-l="jc" stroke="#557838" stroke-width="0.068" fill="#ccdac0" />
+<circle cx="-20.4" cy="51.0" r="1.43" data-l="p" stroke="#729071" stroke-width="0.032" fill="#eaf1df" />
+<circle cx="-20.4" cy="51.0" r="0.15" data-l="jc" stroke="#557838" stroke-width="0.068" fill="#ccdac0" />
+<circle cx="-20.4" cy="55.0" r="1.43" data-l="p" stroke="#729071" stroke-width="0.032" fill="#eaf1df" />
+<circle cx="-20.4" cy="55.0" r="0.15" data-l="jc" stroke="#557838" stroke-width="0.068" fill="#ccdac0" />
+<circle cx="-20.4" cy="59.0" r="1.43" data-l="p" stroke="#729071" stroke-width="0.032" fill="#eaf1df" />
+<circle cx="-20.4" cy="59.0" r="0.15" data-l="jc" stroke="#557838" stroke-width="0.068" fill="#ccdac0" />
+<circle cx="-15.0" cy="31.85" r="1.43" data-l="p" stroke="#729071" stroke-width="0.032" fill="#eaf1df" />
+<circle cx="-15.0" cy="31.85" r="0.15" data-l="jc" stroke="#557838" stroke-width="0.068" fill="#ccdac0" />
+<circle cx="-15.0" cy="36.0" r="1.43" data-l="p" stroke="#729071" stroke-width="0.032" fill="#eaf1df" />
+<circle cx="-15.0" cy="36.0" r="0.15" data-l="jc" stroke="#557838" stroke-width="0.068" fill="#ccdac0" />
+<circle cx="-15.0" cy="42.0" r="1.43" data-l="p" stroke="#729071" stroke-width="0.032" fill="#eaf1df" />
+<circle cx="-15.0" cy="42.0" r="0.15" data-l="jc" stroke="#557838" stroke-width="0.068" fill="#ccdac0" />
+<circle cx="-15.0" cy="48.0" r="1.43" data-l="p" stroke="#729071" stroke-width="0.032" fill="#eaf1df" />
+<circle cx="-15.0" cy="48.0" r="0.15" data-l="jc" stroke="#557838" stroke-width="0.068" fill="#ccdac0" />
+<circle cx="-9.0" cy="31.85" r="1.43" data-l="p" stroke="#729071" stroke-width="0.032" fill="#eaf1df" />
+<circle cx="-9.0" cy="31.85" r="0.15" data-l="jc" stroke="#557838" stroke-width="0.068" fill="#ccdac0" />
+<circle cx="-9.0" cy="42.0" r="1.43" data-l="p" stroke="#729071" stroke-width="0.032" fill="#eaf1df" />
+<circle cx="-9.0" cy="42.0" r="0.15" data-l="jc" stroke="#557838" stroke-width="0.068" fill="#ccdac0" />
+<circle cx="-9.0" cy="48.0" r="1.43" data-l="p" stroke="#729071" stroke-width="0.032" fill="#eaf1df" />
+<circle cx="-9.0" cy="48.0" r="0.15" data-l="jc" stroke="#557838" stroke-width="0.068" fill="#ccdac0" />
+<circle cx="-11.61" cy="33.53" r="1.43" data-l="p" stroke="#729071" stroke-width="0.032" fill="#eaf1df" />
+<circle cx="-11.61" cy="33.53" r="0.15" data-l="jc" stroke="#557838" stroke-width="0.068" fill="#ccdac0" />
+<path d="M-11.2 18.8 L-2.2 18.8 L-2.2 28.8 L-11.2 28.8 Z" data-l="p" stroke="#729071" stroke-width="0.032" fill="#eef3e7" stroke-dasharray="0.198 0.122" />
+<text data-l="jc" transform="translate(-6.7 23.8) rotate(0)" y="0.1501" paint-order="stroke" stroke="#fffefa" stroke-width="0.0896" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.448" fill="#557838">GRAMADO</text>
+<circle cx="-9" cy="36" r="3.2" data-l="z" stroke="#9d8d6c" stroke-width="0.038" fill="#efeada" />
+<text data-l="a" transform="translate(-9 36) rotate(0)" y="0.1407" paint-order="stroke" stroke="#fffefa" stroke-width="0.084" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.42" fill="#7a4d37">CLAREIRA</text>
+<path d="M-12.0 24.7 L-12.0431 25.4587 L-12.1713 26.1987 L-12.3815 26.9018 L-12.6684 27.5508 L-13.0251 28.1295 L-13.4428 28.6237 L-13.911 29.0214 L-14.4184 29.3126 L-14.9525 29.4903 L-15.5 29.55 L-16.0475 29.4903 L-16.5816 29.3126 L-17.089 29.0214 L-17.5572 28.6237 L-17.9749 28.1295 L-18.3316 27.5508 L-18.6185 26.9018 L-18.8287 26.1987 L-18.9569 25.4587 L-19.0 24.7 L-18.9569 23.9413 L-18.8287 23.2013 L-18.6185 22.4981 L-18.3316 21.8492 L-17.9749 21.2705 L-17.5572 20.7763 L-17.089 20.3786 L-16.5816 20.0874 L-16.0475 19.9097 L-15.5 19.85 L-14.9525 19.9097 L-14.4184 20.0874 L-13.911 20.3786 L-13.4428 20.7763 L-13.0251 21.2705 L-12.6684 21.8492 L-12.3815 22.4981 L-12.1713 23.2013 L-12.0431 23.9413 Z" data-l="jc" stroke="#557838" stroke-width="0.068" fill="#e2edd8" />
+<path d="M-14.2 24.7 L-14.216 25.1146 L-14.2636 25.5189 L-14.3417 25.9031 L-14.4483 26.2576 L-14.5808 26.5738 L-14.7359 26.8439 L-14.9098 27.0612 L-15.0983 27.2203 L-15.2966 27.3174 L-15.5 27.35 L-15.7034 27.3174 L-15.9017 27.2203 L-16.0902 27.0612 L-16.2641 26.8439 L-16.4192 26.5738 L-16.5517 26.2576 L-16.6583 25.9031 L-16.7364 25.5189 L-16.784 25.1146 L-16.8 24.7 L-16.784 24.2855 L-16.7364 23.8811 L-16.6583 23.4969 L-16.5517 23.1424 L-16.4192 22.8262 L-16.2641 22.5561 L-16.0902 22.3388 L-15.9017 22.1797 L-15.7034 22.0826 L-15.5 22.05 L-15.2966 22.0826 L-15.0983 22.1797 L-14.9098 22.3388 L-14.7359 22.5561 L-14.5808 22.8262 L-14.4483 23.1424 L-14.3417 23.4969 L-14.2636 23.8811 L-14.216 24.2855 Z" data-l="l" stroke="#377a79" stroke-width="0.044" fill="#d9edec" />
+<text data-l="jc" transform="translate(-15.5 23.75) rotate(0)" y="0.1742" paint-order="stroke" stroke="#fffefa" stroke-width="0.104" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.52" fill="#557838">JC1</text>
+<path d="M-15.5 27.1 L-16.7 29.9" data-l="so" stroke="#b8592e" stroke-width="0.092" fill="none" />
+<path d="M-16.1268 27.7663 L-16.04 28.36 L-15.5503 28.0134" data-l="so" stroke="#b8592e" stroke-width="0.092" fill="none" />
+<circle cx="-15.5" cy="27.1" r="0.3" data-l="so" stroke="#b8592e" stroke-width="0.092" fill="#fffefa" />
+<circle cx="-16.7" cy="29.9" r="0.3" data-l="so" stroke="#b8592e" stroke-width="0.092" fill="#fffefa" />
+<path d="M-16.7 29.9 L-16.7 44.5 L-16.7 59.35" data-l="so" stroke="#b8592e" stroke-width="0.092" fill="none" />
+<path d="M-17.0136 33.3305 L-16.7 33.842 L-16.3864 33.3305" data-l="so" stroke="#b8592e" stroke-width="0.092" fill="none" />
+<path d="M-17.0136 39.4625 L-16.7 39.974 L-16.3864 39.4625" data-l="so" stroke="#b8592e" stroke-width="0.092" fill="none" />
+<path d="M-17.0136 47.998 L-16.7 48.5095 L-16.3864 47.998" data-l="so" stroke="#b8592e" stroke-width="0.092" fill="none" />
+<path d="M-17.0136 54.235 L-16.7 54.7465 L-16.3864 54.235" data-l="so" stroke="#b8592e" stroke-width="0.092" fill="none" />
+<circle cx="-16.7" cy="29.9" r="0.3" data-l="so" stroke="#b8592e" stroke-width="0.092" fill="#fffefa" />
+<circle cx="-16.7" cy="44.5" r="0.3" data-l="so" stroke="#b8592e" stroke-width="0.092" fill="#fffefa" />
+<circle cx="-16.7" cy="59.35" r="0.3" data-l="so" stroke="#b8592e" stroke-width="0.092" fill="#fffefa" />
+<path d="M-16.55 26.6 L-18.15 29.9" data-l="rm" stroke="#68419a" stroke-width="0.104" fill="none" />
+<path d="M-17.329 27.4879 L-17.27 28.085 L-16.7646 27.7615" data-l="rm" stroke="#68419a" stroke-width="0.104" fill="none" />
+<circle cx="-16.55" cy="26.6" r="0.3" data-l="rm" stroke="#68419a" stroke-width="0.104" fill="#fffefa" />
+<circle cx="-18.15" cy="29.9" r="0.57" data-l="rm" stroke="#68419a" stroke-width="0.104" fill="#fffefa" />
+<path d="M-18.15 29.9 L-18.15 59.35" data-l="rm" stroke="#68419a" stroke-width="0.104" fill="none" />
+<path d="M-18.4636 37.34 L-18.15 37.8515 L-17.8364 37.34" data-l="rm" stroke="#68419a" stroke-width="0.104" fill="none" />
+<path d="M-18.4636 49.709 L-18.15 50.2205 L-17.8364 49.709" data-l="rm" stroke="#68419a" stroke-width="0.104" fill="none" />
+<circle cx="-18.15" cy="29.9" r="0.57" data-l="rm" stroke="#68419a" stroke-width="0.104" fill="#fffefa" />
+<circle cx="-18.15" cy="59.35" r="0.3" data-l="rm" stroke="#68419a" stroke-width="0.104" fill="#fffefa" />
+<text data-l="rm" transform="translate(-18.41 26.52) rotate(0)" y="0.1407" paint-order="stroke" stroke="#fffefa" stroke-width="0.084" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.42" fill="#68419a">S2</text>
+<text data-l="so" transform="translate(-13.37 27.13) rotate(0)" y="0.1407" paint-order="stroke" stroke="#fffefa" stroke-width="0.084" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.42" fill="#b8592e">S1</text>
+<text data-l="rm" transform="translate(-19.97 29.9) rotate(0)" y="0.1474" paint-order="stroke" stroke="#fffefa" stroke-width="0.088" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.44" fill="#68419a">B3</text>
+<text data-l="so" transform="translate(-14.35 29.86) rotate(0)" y="0.1441" paint-order="stroke" stroke="#fffefa" stroke-width="0.086" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.43" fill="#b8592e">CP2</text>
+<text data-l="so" transform="translate(-14.24 44.45) rotate(0)" y="0.1474" paint-order="stroke" stroke="#fffefa" stroke-width="0.088" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.44" fill="#b8592e">CP3</text>
+<text data-l="rm" transform="translate(-20.35 50.72) rotate(0)" y="0.1642" paint-order="stroke" stroke="#fffefa" stroke-width="0.098" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.49" fill="#68419a">RM</text>
+<text data-l="so" transform="translate(-14.13 50.72) rotate(0)" y="0.1642" paint-order="stroke" stroke="#fffefa" stroke-width="0.098" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.49" fill="#b8592e">PG</text>
+<text data-l="rm" transform="translate(-20.04 58.38) rotate(0)" y="0.1742" paint-order="stroke" stroke="#fffefa" stroke-width="0.104" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.52" fill="#68419a">R</text>
+<text data-l="so" transform="translate(-14.95 58.38) rotate(0)" y="0.1742" paint-order="stroke" stroke="#fffefa" stroke-width="0.104" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.52" fill="#b8592e">G</text>
+<path d="M-16.544 29.9 L-0.844 29.9" data-l="c" stroke="#79533e" stroke-width="0.032" fill="none" />
+<path d="M-0.972 29.762 L-1.248 30.038" data-l="c" stroke="#79533e" stroke-width="0.032" fill="none" />
+<path d="M-16.544 59.35 L-0.844 59.35" data-l="c" stroke="#79533e" stroke-width="0.032" fill="none" />
+<path d="M-0.972 59.212 L-1.248 59.488" data-l="c" stroke="#79533e" stroke-width="0.032" fill="none" />
+<path d="M-1.11 29.728 L-1.11 59.522" data-l="c" stroke="#79533e" stroke-width="0.032" fill="none" />
+<text data-l="c" transform="translate(-1.414 44.625) rotate(-90)" y="0.1454" paint-order="stroke" stroke="#fffefa" stroke-width="0.0868" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.434" fill="#79533e">29,45 m   /   tubulações no lote</text>
+<text data-l="a" transform="translate(-8.12 61.56) rotate(0)" y="0.1742" paint-order="stroke" stroke="#fffefa" stroke-width="0.104" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.52" fill="#7a4d37">RUA NORTE    /    SEM LIGAÇÃO À VIA</text>
+<path d="M0.8 20.1 L19.67 20.1 L19.67 27.86 L0.8 27.86 Z" data-l="base" stroke="#bdb7a7" stroke-width="0.03" fill="#f5f4ed" />
+<text data-l="so" transform="translate(10.23 21.5) rotate(0)" y="0.1829" paint-order="stroke" stroke="#fffefa" stroke-width="0.1092" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.546" fill="#b8592e">01    /    PG    +    G</text>
+<text data-l="t" transform="translate(10.23 23.34) rotate(0)" y="0.1514" paint-order="stroke" stroke="#fffefa" stroke-width="0.0904" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.452" fill="#1c3936">Gravidade via S1, CP2 e CP3</text>
+<text data-l="t" transform="translate(10.23 24.65) rotate(0)" y="0.1514" paint-order="stroke" stroke="#fffefa" stroke-width="0.0904" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.452" fill="#1c3936">Fundo do tubo de −1,16 a −1,455 m</text>
+<text data-l="t" transform="translate(10.23 25.96) rotate(0)" y="0.1514" paint-order="stroke" stroke="#fffefa" stroke-width="0.0904" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.452" fill="#1c3936">Queda de 1% como hipótese</text>
+<path d="M0.8 29.95 L19.67 29.95 L19.67 37.71 L0.8 37.71 Z" data-l="base" stroke="#bdb7a7" stroke-width="0.03" fill="#f5f4ed" />
+<text data-l="rm" transform="translate(10.23 31.35) rotate(0)" y="0.1829" paint-order="stroke" stroke="#fffefa" stroke-width="0.1092" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.546" fill="#68419a">02    /    RM    +    R</text>
+<text data-l="t" transform="translate(10.23 33.19) rotate(0)" y="0.1514" paint-order="stroke" stroke="#fffefa" stroke-width="0.0904" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.452" fill="#1c3936">Entrada S2 com poço e bomba B3</text>
+<text data-l="t" transform="translate(10.23 34.5) rotate(0)" y="0.1514" paint-order="stroke" stroke="#fffefa" stroke-width="0.0904" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.452" fill="#1c3936">Recalque com retenção e registro</text>
+<text data-l="t" transform="translate(10.23 35.81) rotate(0)" y="0.1514" paint-order="stroke" stroke="#fffefa" stroke-width="0.0904" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.452" fill="#1c3936">Eixo a −0,63 m apenas para estudo</text>
+<path d="M0.8 39.75 L19.67 39.75 L19.67 47.51 L0.8 47.51 Z" data-l="base" stroke="#bdb7a7" stroke-width="0.03" fill="#f5f4ed" />
+<text data-l="a" transform="translate(10.23 41.15) rotate(0)" y="0.1829" paint-order="stroke" stroke="#fffefa" stroke-width="0.1092" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.546" fill="#7a4d37">03    /    LIMITE DO LOTE</text>
+<text data-l="t" transform="translate(10.23 42.99) rotate(0)" y="0.1514" paint-order="stroke" stroke="#fffefa" stroke-width="0.0904" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.452" fill="#1c3936">Esperas a 0,65 m da divisa</text>
+<text data-l="t" transform="translate(10.23 44.3) rotate(0)" y="0.1514" paint-order="stroke" stroke="#fffefa" stroke-width="0.0904" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.452" fill="#1c3936">Conferir sarjeta ou galeria em campo</text>
+<text data-l="t" transform="translate(10.23 45.61) rotate(0)" y="0.1514" paint-order="stroke" stroke="#fffefa" stroke-width="0.0904" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.452" fill="#1c3936">Sem destino público presumido</text>
+<path d="M0.8 49.54 L19.67 49.54 L19.67 57.3 L0.8 57.3 Z" data-l="base" stroke="#bdb7a7" stroke-width="0.03" fill="#f5f4ed" />
+<text data-l="qa" transform="translate(10.23 50.94) rotate(0)" y="0.1829" paint-order="stroke" stroke="#fffefa" stroke-width="0.1092" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.546" fill="#bc5036">04    /    SOBRECARGA</text>
+<text data-l="t" transform="translate(10.23 52.78) rotate(0)" y="0.1514" paint-order="stroke" stroke="#fffefa" stroke-width="0.0904" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.452" fill="#1c3936">Se o destino estiver inundado,</text>
+<text data-l="t" transform="translate(10.23 54.09) rotate(0)" y="0.1514" paint-order="stroke" stroke="#fffefa" stroke-width="0.0904" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.452" fill="#1c3936">não forçar descarga pela bomba.</text>
+<text data-l="t" transform="translate(10.23 55.4) rotate(0)" y="0.1514" paint-order="stroke" stroke="#fffefa" stroke-width="0.0904" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.452" fill="#1c3936">Ver alarmes e contingência na 22.</text>
+</svg>
