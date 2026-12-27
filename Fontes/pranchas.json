@@ -89,7 +89,7 @@
         [
           "Social 1 pelo salão, com exaustão EX1.",
           "O antigo Social 2 atende só à suíte 3.",
-          "Portas de correr em faces opostas.",
+          "Uma cuba e ducha de 1,10 × 1,155 m cada.",
           "EX1 segue pelo forro até a fachada."
         ]
       ],
@@ -105,7 +105,7 @@
         "Convivência",
         [
           "Salão aberto à varanda e à galeria superior.",
-          "Despensa de alvenaria com reboco branco.",
+          "Despensa fechada. Ver detalhe na folha 18.",
           "A faixa lateral reúne lavanderia e gourmet."
         ]
       ],
@@ -128,8 +128,8 @@
         "Suíte I",
         [
           "Banheira de casal de 1,90 × 1,35 m.",
-          "Box de 0,95 × 1,35 m com uma ducha.",
-          "0,80 m até o vidro. Bica junto à janela.",
+          "Ducha aberta de 1,50 × 1,55 m.",
+          "Vidro de 0,69 m na lateral do sanitário.",
           "Duas cubas e vaso com porta e EX2."
         ]
       ],
@@ -224,7 +224,7 @@
         "Convivência",
         [
           "Salão aberto à varanda e à galeria superior.",
-          "Despensa de alvenaria com reboco branco.",
+          "Despensa fechada. Ver detalhe na folha 18.",
           "A faixa lateral reúne lavanderia e gourmet."
         ]
       ],
@@ -297,7 +297,8 @@
           "Ocre · coleta e tratamento a definir.",
           "B2 · saídas separadas para reposição",
           "do lago e das tilápias, sujeitas à análise",
-          "da água para cada finalidade."
+          "da água para cada finalidade.",
+          "B2H · espera fechada para a horta."
         ]
       ],
       [
@@ -544,9 +545,9 @@
       [
         "Folgas do estudo",
         [
-          "0,80 m entre a banheira e o vidro.",
+          "1,05 m entre a banheira e o vidro lateral.",
           "0,881 m da borda até a bancada.",
-          "O box fica com 0,95 × 1,35 m.",
+          "Ducha aberta de 1,50 × 1,55 m.",
           "Comparar com a alternativa D na folha 07."
         ]
       ],
@@ -579,7 +580,7 @@
         "Acessos   /   B",
         [
           "Um ambiente de 4,60 × 2,15 m.",
-          "Duas cubas, ducha com banco e barras.",
+          "Uma cuba e ducha de 1,40 × 1,55 m.",
           "Porta de correr com 0,90 m livres.",
           "Círculo de giro desenhado para conferência."
         ]
@@ -596,7 +597,7 @@
         "Convivência",
         [
           "Salão aberto à varanda e à galeria superior.",
-          "Despensa de alvenaria com reboco branco.",
+          "Despensa fechada. Ver detalhe na folha 18.",
           "A faixa lateral reúne lavanderia e gourmet."
         ]
       ],
@@ -618,7 +619,7 @@
       [
         "Ramais   /   B + I",
         [
-          "Social único com dois lavatórios.",
+          "Social único com um lavatório.",
           "Suíte com banho de casal e uma ducha.",
           "Ver folhas 15 e 04 e cena 26."
         ]
@@ -661,7 +662,7 @@
         [
           "O quarto 3 tem acesso privativo ao banho.",
           "A parede do salão fecha o antigo acesso.",
-          "A janela atende à suíte 3."
+          "Uma cuba e ducha de 1,10 × 1,155 m cada."
         ]
       ],
       [
@@ -687,6 +688,48 @@
           "As cotas indicam os vãos na alvenaria.",
           "Conferir as passagens após os acabamentos.",
           "Ver folhas 03 e 12 e fotos 28, 29, 39 e 45."
+        ]
+      ]
+    ]
+  ],
+  [
+    "18-Despensa",
+    "Cozinha e despensa",
+    "TÉRREO    /    DETALHE COMUM",
+    [
+      [
+        "Ambiente fechado",
+        [
+          "A porta de correr fica pela face interna.",
+          "O vão bruto mede 0,96 m. A folha de",
+          "madeira esconde as prateleiras da sala.",
+          "Ver imagens F10 e F47."
+        ]
+      ],
+      [
+        "Prateleiras",
+        [
+          "3,32 × 0,45 m de alvenaria branca.",
+          "A faixa livre tem cerca de 1 m no centro.",
+          "Trilho e folha reduzem a medida local.",
+          "Verificar ventilação e ferragens."
+        ]
+      ],
+      [
+        "Mesa para dois",
+        [
+          "Tampo de 1,00 × 0,60 m e dois bancos.",
+          "Folga de 0,97 m até a parede frontal",
+          "e de 0,96 m até a bancada. Medidas sem",
+          "considerar o uso simultâneo por pessoas."
+        ]
+      ],
+      [
+        "Quarto 1",
+        [
+          "O limite do quarto permanece em seu eixo.",
+          "A passagem lateral atende a varanda.",
+          "Conferir obra, rodapés e eletrodomésticos."
         ]
       ]
     ]

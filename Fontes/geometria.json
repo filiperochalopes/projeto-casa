@@ -33,121 +33,136 @@
     [
       1671,
       1862,
-      "Cozinha e despensa"
+      "Cozinha | despensa fechada"
     ],
     [
       1863,
       2054,
-      "Varanda gourmet"
+      "Dentro da despensa"
     ],
     [
       2055,
       2246,
-      "Closet do quarto 1"
+      "Varanda gourmet"
     ],
     [
       2247,
       2438,
-      "Quarto 2 e closet"
+      "Closet do quarto 1"
     ],
     [
       2439,
       2630,
-      "Suíte 3 | quarto"
+      "Quarto 2 e closet"
     ],
     [
       2631,
       2822,
-      "Closet do quarto 3"
+      "Suíte 3 | quarto"
     ],
     [
       2823,
       3014,
-      "Suíte 3 | banho"
+      "Closet do quarto 3"
     ],
     [
       3015,
       3206,
-      "Escada interna"
+      "Suíte 3 | banho"
     ],
     [
       3207,
       3398,
-      "Mezanino | música"
+      "Escada interna"
     ],
     [
       3399,
-      3638,
-      "Cinema no mezanino"
+      3590,
+      "Mezanino | música"
     ],
     [
-      3639,
+      3591,
       3830,
-      "Suíte master"
+      "Cinema no mezanino"
     ],
     [
       3831,
       4022,
-      "Closet | espelho"
+      "Suíte master"
     ],
     [
       4023,
       4214,
-      "Closet da suíte"
+      "Closet | espelho"
     ],
     [
       4215,
-      4454,
-      "Banho com vista"
+      4406,
+      "Closet da suíte"
     ],
     [
-      4455,
+      4407,
       4646,
-      "Prateleiras da garagem"
+      "Banho com vista"
     ],
     [
       4647,
       4838,
-      "Oficina"
+      "Prateleiras da garagem"
     ],
     [
       4839,
       5030,
-      "Escritório e visor do lago"
+      "Oficina"
     ],
     [
       5031,
       5222,
-      "Lago e deck"
+      "Escritório e visor do lago"
     ],
     [
       5223,
       5414,
-      "Tanque e galinheiro"
+      "Lago e deck"
     ],
     [
       5415,
       5606,
-      "O galinheiro"
+      "Lago | fundos"
     ],
     [
       5607,
       5798,
-      "O piquete das cabras"
+      "Horta e varanda"
     ],
     [
       5799,
       5990,
-      "Gramado"
+      "Tanque e galinheiro"
     ],
     [
       5991,
-      6278,
+      6182,
+      "O galinheiro"
+    ],
+    [
+      6183,
+      6374,
+      "O piquete das cabras"
+    ],
+    [
+      6375,
+      6566,
+      "Gramado"
+    ],
+    [
+      6567,
+      6854,
       "Clareira"
     ],
     [
-      6279,
-      6590,
+      6855,
+      7166,
       "Vista do conjunto"
     ]
   ],
@@ -160,7 +175,6 @@
     "7": "A casa e a varanda",
     "8": "Varanda gourmet",
     "9": "Salão e galeria",
-    "10": "Cozinha e despensa",
     "11": "Closet do quarto 1",
     "12": "Quarto 2 e closet",
     "13": "Closet do quarto 3",
@@ -178,7 +192,6 @@
     "26": "Circulação do closet 2",
     "27": "Recuo da rua",
     "2": "Alameda | lado direito",
-    "17": "Casal | janela e box",
     "30": "Clareira | chegada",
     "31": "Clareira | do banco",
     "33": "Gramado | jogos",
@@ -197,10 +210,16 @@
     "43": "Suíte | vaso e exaustão",
     "44": "Suíte | bancada de duas cubas",
     "45": "Suíte 3 | porta para o banho",
-    "46": "Social 1 | grelha de exaustão e saída"
+    "46": "Social 1 | grelha de exaustão e saída",
+    "10": "Cozinha | despensa fechada",
+    "17": "Suíte | banho de casal e ducha aberta",
+    "47": "Despensa | circulação interna",
+    "48": "Lago | dos fundos para a casa",
+    "49": "Horta | canteiros e varanda gourmet",
+    "50": "Suíte | uma lâmina de vidro"
   },
   "cenas": {
-    "01": "Casa R12  |  46 vistas fixas",
+    "01": "R13 PRINCIPAL | Social + Suíte 3 | 50 vistas",
     "02": "Subsolo",
     "03": "Térreo C | social e suíte 3",
     "04": "Mezanino I | banho de casal",
@@ -209,10 +228,10 @@
     "07": "Implantação",
     "08": "Passeio manual  |  câmera única",
     "09": "Escada interna | três níveis",
-    "10": "Social A | dois banheiros",
-    "11": "Suíte D | duas duchas",
-    "12": "Térreo A | planta",
-    "13": "Mezanino D | planta",
+    "10": "ALT | Social A | dois banheiros",
+    "11": "ALT | Suíte D | duas duchas",
+    "12": "ALT | Térreo A | planta",
+    "13": "ALT | Mezanino D | planta",
     "14": "Água  |  reservas em corte",
     "15": "Fundos | acesso fechado",
     "16": "Torre | porta e patamar",
@@ -222,10 +241,10 @@
     "20": "Serviço | módulo encaixado",
     "21": "Torre | caixa e boiler em corte",
     "22": "TEvap | detalhe das camadas",
-    "23": "Ramais | A + D",
-    "24": "B | social único",
-    "25": "Térreo B | planta",
-    "26": "Ramais | B + I"
+    "23": "ALT | Ramais | A + D",
+    "24": "ALT | B | social único",
+    "25": "ALT | Térreo B | planta",
+    "26": "ALT | Ramais | B + I"
   },
   "lago": [
     [

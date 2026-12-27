@@ -54,24 +54,22 @@
 <circle cx="0.775" cy="1.554" r="0.055" data-l="l" stroke="#377a79" stroke-width="0.0055" fill="#fffefa" />
 <circle cx="0.061" cy="1.27" r="0.028" data-l="d" stroke="#a66039" stroke-width="0.0057" fill="none" />
 <path d="M0.061 1.27 L0.342 1.27" data-l="d" stroke="#a66039" stroke-width="0.0057" fill="none" />
-<path d="M2.25 0 L3.2 0 L3.2 1.35 L2.25 1.35 Z" data-l="l" stroke="#377a79" stroke-width="0.0055" fill="#d6e7e3" />
-<path d="M2.25 0 L2.25 1.35" data-l="v" stroke="#277b87" stroke-width="0.0075" fill="none" />
-<path d="M3.063 1.35 L3.2 1.35" data-l="v" stroke="#277b87" stroke-width="0.0075" fill="none" />
+<path d="M1.7 0.015 L3.2 0.015 L3.2 1.565 L1.7 1.565 Z" data-l="l" stroke="#377a79" stroke-width="0.0055" fill="#d6e7e3" />
+<path d="M2.5 1.556 L3.19 1.556" data-l="v" stroke="#277b87" stroke-width="0.0075" fill="none" />
+<path d="M2.61 0.07 L2.61 0.299" data-l="l" stroke="#377a79" stroke-width="0.0055" fill="none" />
+<circle cx="2.61" cy="0.299" r="0.107" data-l="l" stroke="#377a79" stroke-width="0.0055" fill="none" />
 <path d="M2.319 1.2 L3.131 1.2 L3.131 1.252 L2.319 1.252 Z" data-l="r" stroke="#415356" stroke-width="0.0065" fill="#fffefa" />
-<path d="M3.13 0.68 L2.9 0.68" data-l="l" stroke="#377a79" stroke-width="0.0055" fill="none" />
-<circle cx="2.9" cy="0.68" r="0.122" data-l="l" stroke="#377a79" stroke-width="0.0055" fill="none" />
-<circle cx="2.9" cy="0.68" r="0.024" data-l="l" stroke="#377a79" stroke-width="0.0055" fill="none" />
-<text data-l="t" transform="translate(2.709 0.36) rotate(0)" y="0.0251" paint-order="stroke" stroke="#fffefa" stroke-width="0.015" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.075" fill="#1c3936">DUCHA</text>
+<text data-l="t" transform="translate(2.54 0.68) rotate(0)" y="0.0251" paint-order="stroke" stroke="#fffefa" stroke-width="0.015" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.075" fill="#1c3936">DUCHA</text>
 <text data-l="t" transform="translate(0.775 1.08) rotate(0)" y="0.0243" paint-order="stroke" stroke="#fffefa" stroke-width="0.0145" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.0725" fill="#1c3936">DOIS LUGARES</text>
 <text data-l="t" transform="translate(0.775 1.215) rotate(0)" y="0.0214" paint-order="stroke" stroke="#fffefa" stroke-width="0.0128" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.0638" fill="#1c3936">1,90 × 1,35 m</text>
 <text data-l="v" transform="translate(-0.314 1.428) rotate(-90)" y="0.0231" paint-order="stroke" stroke="#fffefa" stroke-width="0.0138" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.069" fill="#277b87">JANELA   /   POMAR</text>
-<text data-l="a" transform="translate(1.848 1.05) rotate(0)" y="0.0224" paint-order="stroke" stroke="#fffefa" stroke-width="0.0134" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.0668" fill="#7a4d37">PASSAGEM</text>
-<path d="M1.45 0.7195 L1.45 0.8742" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
-<path d="M1.4327 0.8582 L1.4672 0.8237" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
-<path d="M2.25 0.7195 L2.25 0.8742" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
-<path d="M2.2327 0.8582 L2.2673 0.8237" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
-<path d="M1.4285 0.841 L2.2715 0.841" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
-<text data-l="c" transform="translate(1.85 0.803) rotate(0)" y="0.0182" paint-order="stroke" stroke="#fffefa" stroke-width="0.0109" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.0542" fill="#79533e">0,80</text>
+<text data-l="a" transform="translate(1.99 1.827) rotate(0)" y="0.0198" paint-order="stroke" stroke="#fffefa" stroke-width="0.0118" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.0592" fill="#7a4d37">ABERTO</text>
+<path d="M1.45 1.5755 L1.45 1.7203" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
+<path d="M1.4327 1.7043 L1.4672 1.6698" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
+<path d="M2.5 1.5755 L2.5 1.7203" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
+<path d="M2.4827 1.7043 L2.5173 1.6698" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
+<path d="M1.4285 1.687 L2.5215 1.687" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
+<text data-l="c" transform="translate(1.975 1.649) rotate(0)" y="0.0182" paint-order="stroke" stroke="#fffefa" stroke-width="0.0109" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.0542" fill="#79533e">1,05</text>
 <path d="M-0.4685 0.25 L-0.6933 0.25" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
 <path d="M-0.6428 0.2328 L-0.6773 0.2672" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
 <path d="M-0.4685 2.15 L-0.6933 2.15" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
@@ -84,12 +82,12 @@
 <path d="M1.4327 -0.3508 L1.4672 -0.3852" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
 <path d="M0.0785 -0.368 L1.4715 -0.368" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
 <text data-l="c" transform="translate(0.775 -0.406) rotate(0)" y="0.0182" paint-order="stroke" stroke="#fffefa" stroke-width="0.0109" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.0542" fill="#79533e">1,35</text>
-<path d="M2.25 -0.2095 L2.25 -0.4012" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
-<path d="M2.2327 -0.3508 L2.2673 -0.3852" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
+<path d="M1.7 -0.2095 L1.7 -0.4012" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
+<path d="M1.6827 -0.3508 L1.7172 -0.3852" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
 <path d="M3.2 -0.2095 L3.2 -0.4012" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
 <path d="M3.1827 -0.3508 L3.2172 -0.3852" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
-<path d="M2.2285 -0.368 L3.2215 -0.368" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
-<text data-l="c" transform="translate(2.725 -0.406) rotate(0)" y="0.0182" paint-order="stroke" stroke="#fffefa" stroke-width="0.0109" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.0542" fill="#79533e">0,95</text>
+<path d="M1.6785 -0.368 L3.2215 -0.368" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
+<text data-l="c" transform="translate(2.45 -0.406) rotate(0)" y="0.0182" paint-order="stroke" stroke="#fffefa" stroke-width="0.0109" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.0542" fill="#79533e">1,50</text>
 <path d="M0 -0.5125 L0 -0.7402" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
 <path d="M-0.0173 -0.6897 L0.0173 -0.7242" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
 <path d="M3.2 -0.5125 L3.2 -0.7402" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
@@ -120,12 +118,12 @@
 <path d="M1.8573 3.0137 L1.8228 3.0482" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
 <path d="M1.84 2.1285 L1.84 3.0525" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
 <text data-l="c" transform="translate(1.802 2.5905) rotate(-90)" y="0.0182" paint-order="stroke" stroke="#fffefa" stroke-width="0.0109" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.0542" fill="#79533e">0,881</text>
-<path d="M2.2245 0 L2.0467 0" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
-<path d="M2.0972 -0.0173 L2.0627 0.0173" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
-<path d="M2.2245 1.35 L2.0467 1.35" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
-<path d="M2.0972 1.3328 L2.0627 1.3673" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
-<path d="M2.08 -0.0215 L2.08 1.3715" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
-<text data-l="c" transform="translate(2.042 0.675) rotate(-90)" y="0.0182" paint-order="stroke" stroke="#fffefa" stroke-width="0.0109" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.0542" fill="#79533e">1,35</text>
+<path d="M1.6805 0.015 L1.5448 0.015" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
+<path d="M1.5953 -0.0022 L1.5608 0.0323" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
+<path d="M1.6805 1.565 L1.5448 1.565" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
+<path d="M1.5953 1.5477 L1.5608 1.5822" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
+<path d="M1.578 -0.0065 L1.578 1.5865" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
+<text data-l="c" transform="translate(1.54 0.79) rotate(-90)" y="0.0182" paint-order="stroke" stroke="#fffefa" stroke-width="0.0109" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.0542" fill="#79533e">1,55</text>
 <text data-l="t" transform="translate(1.754 3.349) rotate(0)" y="0.0214" paint-order="stroke" stroke="#fffefa" stroke-width="0.0128" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.0638" fill="#1c3936">BANCADA DUPLA</text>
 <text data-l="a" transform="translate(3.989 3.252) rotate(0)" y="0.0219" paint-order="stroke" stroke="#fffefa" stroke-width="0.0131" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.0655" fill="#7a4d37">CLOSET</text>
 <path d="M3.989 3.314 L3.989 3.712" data-l="a" stroke="#7a4d37" stroke-width="0.0047" fill="none" />

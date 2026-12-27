@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1.3075 4.8875 7.075 5.725" role="img" aria-label="Cozinha e despensa" stroke-linejoin="round" stroke-linecap="round">
+<path d="M0 5.35 L4.5 5.35 L4.5 10.05 L0 10.05 Z" data-l="base" stroke="#bdb7a7" stroke-width="0.0037" fill="#faf7ef" />
+<path d="M0 5.2 L4.5 5.2 L4.5 5.35 L0 5.35 Z" data-l="w" stroke="#273433" stroke-width="0.007" fill="#344643" />
+<path d="M0 10.05 L4.5 10.05 L4.5 10.2 L0 10.2 Z" data-l="w" stroke="#273433" stroke-width="0.007" fill="#344643" />
+<path d="M-0.15 5.2 L-0.15 6.3 L0.0 6.3 L0.0 5.2 Z" data-l="w" stroke="#273433" stroke-width="0.007" fill="#344643" />
+<path d="M-0.075 6.3 L-0.975 6.3" data-l="d" stroke="#a66039" stroke-width="0.0057" fill="none" />
+<path d="M-0.075 7.2 L-0.1456 7.1972 L-0.2158 7.1889 L-0.2851 7.1751 L-0.3531 7.1559 L-0.4194 7.1315 L-0.4836 7.1019 L-0.5453 7.0674 L-0.604 7.0281 L-0.6595 6.9844 L-0.7114 6.9364 L-0.7594 6.8845 L-0.8031 6.829 L-0.8424 6.7702 L-0.8769 6.7086 L-0.9065 6.6444 L-0.931 6.5781 L-0.9501 6.5101 L-0.9639 6.4408 L-0.9722 6.3706 L-0.975 6.3" data-l="d" stroke="#a66039" stroke-width="0.0057" fill="none" />
+<path d="M-0.15 7.2 L-0.15 8.2 L0.0 8.2 L0.0 7.2 Z" data-l="w" stroke="#273433" stroke-width="0.007" fill="#344643" />
+<path d="M-0.107 8.2 L-0.107 9.4" data-l="v" stroke="#277b87" stroke-width="0.0075" fill="none" />
+<path d="M-0.043 8.2 L-0.043 9.4" data-l="v" stroke="#277b87" stroke-width="0.0075" fill="none" />
+<path d="M-0.154 8.2 L0.004 8.2" data-l="v" stroke="#277b87" stroke-width="0.0075" fill="none" />
+<path d="M-0.154 9.4 L0.004 9.4" data-l="v" stroke="#277b87" stroke-width="0.0075" fill="none" />
+<path d="M-0.154 8.8 L0.004 8.8" data-l="v" stroke="#277b87" stroke-width="0.0075" fill="none" />
+<path d="M-0.15 9.4 L-0.15 10.2 L0.0 10.2 L0.0 9.4 Z" data-l="w" stroke="#273433" stroke-width="0.007" fill="#344643" />
+<path d="M4.5 5.2 L4.5 6.95 L4.65 6.95 L4.65 5.2 Z" data-l="w" stroke="#273433" stroke-width="0.007" fill="#344643" />
+<path d="M4.575 6.95 L3.775 6.95" data-l="d" stroke="#a66039" stroke-width="0.0057" fill="none" />
+<path d="M4.575 7.75 L4.5122 7.7475 L4.4498 7.7401 L4.3882 7.7279 L4.3278 7.7108 L4.2688 7.6891 L4.2118 7.6628 L4.157 7.6321 L4.1048 7.5972 L4.0554 7.5583 L4.0093 7.5157 L3.9667 7.4696 L3.9278 7.4202 L3.8929 7.368 L3.8622 7.3132 L3.8359 7.2561 L3.8142 7.1972 L3.7971 7.1368 L3.7849 7.0751 L3.7775 7.0128 L3.775 6.95" data-l="d" stroke="#a66039" stroke-width="0.0057" fill="none" />
+<path d="M4.5 7.75 L4.5 10.2 L4.65 10.2 L4.65 7.75 Z" data-l="w" stroke="#273433" stroke-width="0.007" fill="#344643" />
+<path d="M1.03 5.35 L1.03 6.94 L1.15 6.94 L1.15 5.35 Z" data-l="w" stroke="#273433" stroke-width="0.007" fill="#344643" />
+<path d="M1.15 6.82 L1.46 6.82 L1.46 6.94 L1.15 6.94 Z" data-l="w" stroke="#273433" stroke-width="0.007" fill="#344643" />
+<path d="M1.46 6.848 L2.42 6.848" data-l="d" stroke="#a66039" stroke-width="0.0057" fill="none" />
+<path d="M1.46 6.912 L2.42 6.912" data-l="d" stroke="#a66039" stroke-width="0.0057" fill="none" />
+<path d="M1.46 6.801 L1.46 6.959" data-l="d" stroke="#a66039" stroke-width="0.0057" fill="none" />
+<path d="M2.42 6.801 L2.42 6.959" data-l="d" stroke="#a66039" stroke-width="0.0057" fill="none" />
+<path d="M1.94 6.801 L1.94 6.959" data-l="d" stroke="#a66039" stroke-width="0.0057" fill="none" />
+<path d="M1.485 6.979 L1.94 6.979" data-l="d" stroke="#a66039" stroke-width="0.0057" fill="none" />
+<path d="M2.42 6.82 L4.5 6.82 L4.5 6.94 L2.42 6.94 Z" data-l="w" stroke="#273433" stroke-width="0.007" fill="#344643" />
+<path d="M1.425 6.755 L2.455 6.755 L2.455 6.803 L1.425 6.803 Z" data-l="d" stroke="#a66039" stroke-width="0.0057" fill="#e8dccb" />
+<path d="M1.16 5.369 L4.48 5.369 L4.48 5.819 L1.16 5.819 Z" data-l="m" stroke="#877966" stroke-width="0.0045" fill="#fffefa" />
+<path d="M1.99 5.369 L1.99 5.819" data-l="m" stroke="#877966" stroke-width="0.0045" fill="none" />
+<path d="M2.82 5.369 L2.82 5.819" data-l="m" stroke="#877966" stroke-width="0.0045" fill="none" />
+<path d="M3.65 5.369 L3.65 5.819" data-l="m" stroke="#877966" stroke-width="0.0045" fill="none" />
+<text data-l="t" transform="translate(2.807 6.255) rotate(0)" y="0.0169" paint-order="stroke" stroke="#fffefa" stroke-width="0.0101" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.0505" fill="#1c3936">DESPENSA</text>
+<path d="M1.83 7.91 L2.83 7.91 L2.83 8.51 L1.83 8.51 Z" data-l="m" stroke="#877966" stroke-width="0.0045" fill="#e8dccb" />
+<circle cx="1.66" cy="8.21" r="0.19" data-l="m" stroke="#877966" stroke-width="0.0045" fill="#fffefa" />
+<circle cx="3.0" cy="8.21" r="0.19" data-l="m" stroke="#877966" stroke-width="0.0045" fill="#fffefa" />
+<path d="M0.04 7.94 L0.59 7.94 L0.59 9.47 L0.04 9.47 Z" data-l="m" stroke="#877966" stroke-width="0.0045" fill="#fffefa" />
+<path d="M0.02 9.47 L3.55 9.47 L3.55 10.04 L0.02 10.04 Z" data-l="m" stroke="#877966" stroke-width="0.0045" fill="#fffefa" />
+<path d="M3.689 9.303 L4.436 9.303 L4.436 9.997 L3.689 9.997 Z" data-l="m" stroke="#877966" stroke-width="0.0045" fill="#e8dccb" />
+<circle cx="1.76" cy="9.62" r="0.086" data-l="m" stroke="#877966" stroke-width="0.0045" fill="none" />
+<circle cx="1.76" cy="9.83" r="0.086" data-l="m" stroke="#877966" stroke-width="0.0045" fill="none" />
+<circle cx="2.14" cy="9.62" r="0.086" data-l="m" stroke="#877966" stroke-width="0.0045" fill="none" />
+<circle cx="2.14" cy="9.83" r="0.086" data-l="m" stroke="#877966" stroke-width="0.0045" fill="none" />
+<path d="M0.139 8.322 L0.484 8.322 L0.484 9.051 L0.139 9.051 Z" data-l="l" stroke="#377a79" stroke-width="0.0055" fill="#e4f0ed" />
+<circle cx="0.319" cy="8.68" r="0.049" data-l="l" stroke="#377a79" stroke-width="0.0055" fill="none" />
+<text data-l="a" transform="translate(2.815 5.615) rotate(0)" y="0.0201" paint-order="stroke" stroke="#fffefa" stroke-width="0.012" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.06" fill="#7a4d37">ALVENARIA BRANCA</text>
+<text data-l="t" transform="translate(2.33 8.21) rotate(0)" y="0.0199" paint-order="stroke" stroke="#fffefa" stroke-width="0.0119" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.0595" fill="#1c3936">CAFÉ</text>
+<text data-l="t" transform="translate(2.3 9.07) rotate(0)" y="0.0241" paint-order="stroke" stroke="#fffefa" stroke-width="0.0144" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.072" fill="#1c3936">COZINHA</text>
+<text data-l="a" transform="translate(-0.69 6.758) rotate(0)" y="0.017" paint-order="stroke" stroke="#fffefa" stroke-width="0.0102" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.0508" fill="#7a4d37">GOURMET</text>
+<text data-l="a" transform="translate(5.427 7.362) rotate(0)" y="0.0169" paint-order="stroke" stroke="#fffefa" stroke-width="0.0101" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.0505" fill="#7a4d37">CIRCULAÇÃO</text>
+<path d="M2.54 6.632 L3.31 6.632 L3.2 6.58 L3.31 6.632 L3.2 6.68" data-l="d" stroke="#a66039" stroke-width="0.0057" fill="none" />
+<path d="M0 5.1605 L0 4.9188" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
+<path d="M-0.0173 4.9692 L0.0173 4.9348" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
+<path d="M1.03 5.1605 L1.03 4.9188" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
+<path d="M1.0128 4.9692 L1.0473 4.9348" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
+<path d="M-0.0215 4.952 L1.0515 4.952" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
+<text data-l="c" transform="translate(0.515 4.914) rotate(0)" y="0.0182" paint-order="stroke" stroke="#fffefa" stroke-width="0.0109" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.0542" fill="#79533e">1,03</text>
+<path d="M1.15 5.1605 L1.15 4.9188" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
+<path d="M1.1327 4.9692 L1.1672 4.9348" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
+<path d="M4.5 5.1605 L4.5 4.9188" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
+<path d="M4.4828 4.9692 L4.5172 4.9348" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
+<path d="M1.1285 4.952 L4.5215 4.952" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
+<text data-l="c" transform="translate(2.825 4.914) rotate(0)" y="0.0182" paint-order="stroke" stroke="#fffefa" stroke-width="0.0109" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.0542" fill="#79533e">3,35</text>
+<path d="M4.6695 5.35 L5.0323 5.35" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
+<path d="M5.0163 5.3327 L4.9817 5.3673" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
+<path d="M4.6695 6.82 L5.0323 6.82" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
+<path d="M5.0163 6.8027 L4.9817 6.8373" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
+<path d="M4.999 5.3285 L4.999 6.8415" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
+<text data-l="c" transform="translate(4.961 6.085) rotate(-90)" y="0.0182" paint-order="stroke" stroke="#fffefa" stroke-width="0.0109" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.0542" fill="#79533e">1,47</text>
+<path d="M4.2805 5.819 L4.0088 5.819" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
+<path d="M4.0592 5.8018 L4.0248 5.8362" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
+<path d="M4.2805 6.82 L4.0088 6.82" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
+<path d="M4.0592 6.8027 L4.0248 6.8373" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
+<path d="M4.042 5.7975 L4.042 6.8415" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
+<text data-l="c" transform="translate(4.004 6.3195) rotate(-90)" y="0.0182" paint-order="stroke" stroke="#fffefa" stroke-width="0.0109" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.0542" fill="#79533e">1,00</text>
+<path d="M1.46 6.9795 L1.46 7.2953" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
+<path d="M1.4427 7.2793 L1.4772 7.2447" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
+<path d="M2.42 6.9795 L2.42 7.2953" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
+<path d="M2.4028 7.2793 L2.4373 7.2447" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
+<path d="M1.4385 7.262 L2.4415 7.262" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
+<text data-l="c" transform="translate(1.94 7.224) rotate(0)" y="0.0182" paint-order="stroke" stroke="#fffefa" stroke-width="0.0109" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.0542" fill="#79533e">0,96</text>
+<path d="M2.8595 6.94 L3.2753 6.94" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
+<path d="M3.2593 6.9227 L3.2247 6.9573" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
+<path d="M2.8595 7.91 L3.2753 7.91" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
+<path d="M3.2593 7.8928 L3.2247 7.9272" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
+<path d="M3.242 6.9185 L3.242 7.9315" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
+<text data-l="c" transform="translate(3.204 7.425) rotate(-90)" y="0.0182" paint-order="stroke" stroke="#fffefa" stroke-width="0.0109" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.0542" fill="#79533e">0,97</text>
+<path d="M2.8695 8.51 L3.2782 8.51" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
+<path d="M3.2622 8.4927 L3.2277 8.5273" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
+<path d="M2.8695 9.47 L3.2782 9.47" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
+<path d="M3.2622 9.4527 L3.2277 9.4872" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
+<path d="M3.245 8.4885 L3.245 9.4915" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
+<text data-l="c" transform="translate(3.207 8.99) rotate(-90)" y="0.0182" paint-order="stroke" stroke="#fffefa" stroke-width="0.0109" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.0542" fill="#79533e">0,96</text>
+<path d="M0 10.2295 L0 10.5932" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
+<path d="M-0.0173 10.5772 L0.0173 10.5427" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
+<path d="M4.5 10.2295 L4.5 10.5932" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
+<path d="M4.4828 10.5772 L4.5172 10.5427" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
+<path d="M-0.0215 10.56 L4.5215 10.56" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
+<text data-l="c" transform="translate(2.25 10.522) rotate(0)" y="0.0182" paint-order="stroke" stroke="#fffefa" stroke-width="0.0109" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.0542" fill="#79533e">4,50</text>
+<path d="M-0.1795 5.35 L-1.1752 5.35" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
+<path d="M-1.1247 5.3327 L-1.1592 5.3673" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
+<path d="M-0.1795 10.05 L-1.1752 10.05" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
+<path d="M-1.1247 10.0328 L-1.1592 10.0672" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
+<path d="M-1.142 5.3285 L-1.142 10.0715" data-l="c" stroke="#79533e" stroke-width="0.004" fill="none" />
+<text data-l="c" transform="translate(-1.18 7.7) rotate(-90)" y="0.0182" paint-order="stroke" stroke="#fffefa" stroke-width="0.0109" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.0542" fill="#79533e">4,70</text>
+</svg>

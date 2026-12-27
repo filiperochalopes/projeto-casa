@@ -71,16 +71,20 @@
 <circle cx="-6.2" cy="13.65" r="1.0" data-l="b" stroke="#286aa5" stroke-width="0.212" fill="#dbeaf4" />
 <circle cx="-2.4" cy="13.0" r="1.54" data-l="g" stroke="#007662" stroke-width="0.196" fill="#d1eae1" />
 <circle cx="5.82" cy="0.87" r="0.72" data-l="b" stroke="#286aa5" stroke-width="0.212" fill="#dbeaf4" />
-<path d="M-6.2 13.65 L-6.2 12 L-4.16 12 L-4.16 10.55 L5.15 10.55 L5.15 1.78 L5.82 0.87" data-l="b" stroke="#286aa5" stroke-width="0.212" fill="none" />
-<path d="M5.7633 1.6279 L5.82 0.87 L5.1131 1.1492" data-l="b" stroke="#286aa5" stroke-width="0.212" fill="none" />
+<path d="M-6.2 13.65 L-6.2 12 L-4.16 12 L-4.16 10.55 L4.575 10.55 L4.575 1.78 L5.82 1.78 L5.82 1.434" data-l="b" stroke="#286aa5" stroke-width="0.212" fill="none" />
+<path d="M6.2237 2.0779 L5.82 1.434 L5.4163 2.0779" data-l="b" stroke="#286aa5" stroke-width="0.212" fill="none" />
 <path d="M-2.4 13 L-3.8 13 L-3.98 11.87 L-3.98 -0.95" data-l="g" stroke="#007662" stroke-width="0.196" fill="none" />
 <path d="M-3.5763 -0.3061 L-3.98 -0.95 L-4.3837 -0.3061" data-l="g" stroke="#007662" stroke-width="0.196" fill="none" />
 <path d="M-2.4 13 L-3.8 13 L-4.12 11.87 L-4.12 -0.85 L-10.98 -0.85 L-10.98 -13.8 L21.6 -13.8" data-l="g" stroke="#007662" stroke-width="0.196" fill="none" />
 <path d="M20.9561 -13.3963 L21.6 -13.8 L20.9561 -14.2037" data-l="g" stroke="#007662" stroke-width="0.196" fill="none" />
 <path d="M-0.115 19.26 L-0.56 19.26 L-0.56 14.5 L-1.24 14.5 L-2.4 13" data-l="h" stroke="#ad682d" stroke-width="0.168" fill="none" />
 <path d="M-1.6867 13.2624 L-2.4 13 L-2.3254 13.7563" data-l="h" stroke="#ad682d" stroke-width="0.168" fill="none" />
+<path d="M-3.8 13 L-4.46 12.21 L-4.47 11.71" data-l="g" stroke="#007662" stroke-width="0.196" fill="none" />
+<path d="M-4.0535 12.3457 L-4.47 11.71 L-4.8608 12.3619" data-l="g" stroke="#007662" stroke-width="0.196" fill="none" />
 <text data-l="b" transform="translate(10.88 1.02) rotate(0)" y="0.2854" paint-order="stroke" stroke="#fffefa" stroke-width="0.1704" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.852" fill="#286aa5">TORRE</text>
-<text data-l="b" transform="translate(6.04 8.32) rotate(0)" y="0.2479" paint-order="stroke" stroke="#fffefa" stroke-width="0.148" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.74" fill="#286aa5">B1</text>
+<text data-l="b" transform="translate(5.635 8.32) rotate(0)" y="0.2479" paint-order="stroke" stroke="#fffefa" stroke-width="0.148" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.74" fill="#286aa5">B1</text>
+<circle cx="-4.47" cy="11.71" r="0.32" data-l="g" stroke="#007662" stroke-width="0.196" fill="#fffefa" />
+<text data-l="g" transform="translate(-7.52 11.66) rotate(0)" y="0.2693" paint-order="stroke" stroke="#fffefa" stroke-width="0.1608" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.804" fill="#007662">B2H</text>
 <text data-l="b" transform="translate(-8.65 13.6) rotate(0)" y="0.3095" paint-order="stroke" stroke="#fffefa" stroke-width="0.1848" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.924" fill="#286aa5">P1</text>
 <text data-l="g" transform="translate(-2.365 13) rotate(0)" y="0.2667" paint-order="stroke" stroke="#fffefa" stroke-width="0.1592" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.796" fill="#007662">C1</text>
 <text data-l="g" transform="translate(-5.234 7.513) rotate(0)" y="0.2559" paint-order="stroke" stroke="#fffefa" stroke-width="0.1528" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.764" fill="#007662">B2</text>

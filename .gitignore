@@ -1,0 +1,5 @@
+.DS_Store
+*.blend[0-9]*
+*.blend@
+__pycache__/
+Recriacao*/

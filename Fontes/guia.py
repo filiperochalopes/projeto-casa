@@ -1,13 +1,14 @@
-"""Recria o índice de desenhos, a navegação e o memorial da pasta R12."""
+"""Recria o índice de desenhos, a navegação e o memorial da pasta R13."""
 from pathlib import Path
 import json,html
 src=Path(__file__).resolve().parent
 base=src.parent
 def get(f):return json.loads((src/(f+'.json')).read_text())
-g=get('geometria');params=get('R12');sheets=get('pranchas')
+g=get('geometria');params=get('R13');sheets=get('pranchas')
 views={'F%02d'%int(n):s.replace(' | ',' · ') for n,s in sorted(g['fotos'].items(),key=lambda row:int(row[0]))}
 views.update({'S'+k:s.replace(' | ',' · ') for k,s in sorted(g['cenas'].items()) if k not in ['01','08']})
 ai={'F07':'Casa','F17':'Banho','F14':'Cinema','F30':'Praca'}
+ai.update({'F40': 'Mezanino', 'F42': 'Closet', 'F45': 'Suite3', 'F17': 'Banho', 'F10': 'Cozinha', 'F48': 'Lago', 'F49': 'Horta', 'F41': 'Escada', 'S15': 'Torre'})
 for k in views:assert (base/'Perspectivas'/(k+'.jpg')).is_file()
 for n in ai.values():assert (base/'Estudos'/(n+'.png')).is_file()
 def path(n):return 'Perspectivas/'+n+'.jpg'
@@ -15,9 +16,9 @@ def bullet(a):return '\n'.join('- '+i for i in a)
 idx='\n'.join('| '+a[:2]+' | '+b+' | [DXF](CAD/'+a+'.dxf) · [SVG](Plantas/'+a+'.svg) |' for a,b,*_ in sheets)
 md="""# Casa de sítio · Bahia
 
-**R12  /  26 de dezembro de 2026  /  Estudo preliminar**
+**R13  /  27 de dezembro de 2026  /  Estudo preliminar**
 
-Abra [Abrir.html](Abrir.html) na pasta do projeto. A consulta é offline. O arquivo de trabalho é [Casa-Sitio.blend](Casa-Sitio.blend) e o [caderno A3](Plantas.pdf) reúne as 17 folhas. As subpastas R10 e R11 preservam as revisões anteriores.
+Abra [Abrir.html](Abrir.html) na pasta do projeto. A consulta é offline. O arquivo de trabalho é [Casa-Sitio.blend](Casa-Sitio.blend) e o [caderno A3](Plantas.pdf) reúne as 18 folhas. As subpastas R10 e R11 preservam as revisões anteriores.
 
 ## O que mudou
 
@@ -29,7 +30,7 @@ Abra [Abrir.html](Abrir.html) na pasta do projeto. A consulta é offline. O arqu
 | Jardim | Três ciprestes à direita, clareira circular, área livre para brincar | Situação anterior no arquivo-base v9 |
 | Produção | Tilápias nos fundos, próximas das bananeiras e do galinheiro | Local anterior liberado para o gramado |
 | Água | Duas reservas inferiores e duas bombas independentes | A v9 só indicava a tampa da cisterna pluvial |
-| Navegação | 46 câmeras fixas e uma de percurso, com 30 trechos | As versões anteriores estão nas pastas de histórico |
+| Navegação | 50 câmeras fixas e uma de percurso, com 33 trechos | As versões anteriores estão nas pastas de histórico |
 
 ## Plantas e orientação
 
@@ -40,7 +41,7 @@ Abra [Abrir.html](Abrir.html) na pasta do projeto. A consulta é offline. O arqu
 - Terreno de 60 × 80 m, com 4.800 m². Norte na parte inferior da planta, na rua. Leste à esquerda de quem entra. A referência (0,0) é o canto interno sudeste da casa.
 - O desenho adota X crescente para oeste e Y crescente para norte, para baixo na tela. Blender usa (X, −Y, Z) em metros. DXF usa (1.000 × X, −1.000 × Y) em milímetros. As plantas em coordenadas do lote têm a mesma origem. Os detalhes de corte e elevação das folhas 10 e 11 usam eixos locais.
 - DXF ASCII R12 em escala real. Se o leitor pedir unidade, selecione milímetros. A frente mede 60.000 unidades. Cotas grafadas em metros com linhas e textos independentes, sem vínculo automático. Acentos simplificados no DXF para compatibilidade. Use o PDF em A3 a 100% para conferir a escala gráfica.
-- Os desenhos são uma reconstituição vetorial da geometria e das medidas do estudo. Esquadrias, mobiliário, símbolos, folgas e giros de portas requerem conferência. As folhas 01 e 08 usam 1:400. A folha 05 usa 1:125, a 09 usa 1:200, as folhas 10 e 11 usam 1:50 e a 14 usa 1:25. As demais usam 1:100.
+- Os desenhos são uma reconstituição vetorial da geometria e das medidas do estudo. Esquadrias, mobiliário, símbolos, folgas e giros de portas requerem conferência. As folhas 01 e 08 usam 1:400. A folha 05 usa 1:125, a 09 usa 1:200, as folhas 10 e 11 usam 1:50, as folhas 14 e 18 usam 1:25 e a 17 usa 1:30. As demais usam 1:100.
 - As camadas M-EXAUSTAO, A-PAREDES, A-PORTAS, A-VIDROS, A-MOBILIARIO, A-LOUCAS, A-AMBIENTES, A-COTAS, L-VEGETACAO, H-POTAVEL, H-PLUVIAL, H-ESGOTO, H-CINZAS, H-VENT e H-ESPERA permitem alterações separadas. Sobreponha 03 e 06 ou 04 e 07 sem mover a origem.
 
 ## Ambientes e escala
@@ -51,14 +52,14 @@ Abra [Abrir.html](Abrir.html) na pasta do projeto. A consulta é offline. O arqu
 | Subsolo | −2,95 m. Rampa de 6,10 × 15,00 m, duas vagas, oficina, depósito, casa técnica e escritório com visor de 3,60 × 1,40 m para o lago |
 | Mezanino | +2,95 m. Sofá com as costas na parede de tijolos sob a janela. Teclado e banco junto à parede do lavabo e da rouparia, com a porta livre. Ver [F40](Perspectivas/F40.jpg) |
 | Escada em U | Subsolo, térreo e mezanino. Dois desníveis de 2,95 m. Há 17 degraus por desnível e patamares intermediários. Ver [corte isolado](Perspectivas/S09.jpg), [chegada](Perspectivas/F41.jpg) e folhas 02 a 04 |
-| Social 1 · padrão C | 2,20 × 2,15 m. Entrada de correr pelo salão, vão de 0,87 m antes dos acabamentos. Sem janela. Ver [F28](Perspectivas/F28.jpg) e [exaustor no teto](Perspectivas/F46.jpg) |
-| Suíte 3 · padrão C | Banho de 2,25 × 2,15 m com janela. O antigo Social 2 só abre para o quarto, por porta de correr com vão de 0,92 m. Cama de solteiro de 0,90 × 1,90 m e mesa sob a janela. Ver [folha 17](Plantas/17-Suite-3.svg), [F39](Perspectivas/F39.jpg) e [F45](Perspectivas/F45.jpg) |
+| Social 1 · padrão C | 2,20 × 2,15 m. Entrada de correr pelo salão, vão de 0,87 m antes dos acabamentos. Uma cuba, banho de 1,10 × 1,155 m e exaustão mecânica. Sem janela. Ver [F28](Perspectivas/F28.jpg) e [exaustor no teto](Perspectivas/F46.jpg) |
+| Suíte 3 · padrão C | Banho de 2,25 × 2,15 m com janela, uma cuba e ducha de 1,10 × 1,155 m. O antigo Social 2 só abre para o quarto, por porta de correr com vão de 0,92 m. Cama de solteiro de 0,90 × 1,90 m e mesa sob a janela. Ver [folha 17](Plantas/17-Suite-3.svg), [F39](Perspectivas/F39.jpg) e [F45](Perspectivas/F45.jpg) |
 | Social A · alternativa | Dois sanitários com entradas pelo salão. Folha 06 e cenas 10 e 12 |
-| Social B · alternativa | Área geométrica de 9,89 m². Duas cubas, porta de correr com 0,90 m livres, banco no banho e barras. O giro de 1,50 m representa uma intenção de layout. Acessibilidade ainda não verificada |
-| Suíte I | Envoltória de 4,50 × 3,60 m incluindo o nicho sanitário. Banheira para dois de 1,90 × 1,35 m com dois encostos. Borda a 0,61 m e peitoril a 0,41 m. Uma ducha em box de 0,95 × 1,35 m. São 0,80 m da borda ao vidro e 0,881 m até a bancada. Bica junto à janela. [Bancada com duas cubas](Perspectivas/F44.jpg). [Vaso com porta e EX2](Perspectivas/F43.jpg) |
+| Social B · alternativa | Área geométrica de 9,89 m². Uma cuba, ducha de 1,40 × 1,55 m, porta de correr com 0,90 m livres, banco no banho e barras. O giro de 1,50 m representa uma intenção de layout. Acessibilidade ainda não verificada |
+| Suíte I | Envoltória de 4,50 × 3,60 m incluindo o nicho sanitário. Banheira para dois de 1,90 × 1,35 m com dois encostos. Borda a 0,61 m e peitoril a 0,41 m. [Ducha aberta](Perspectivas/F50.jpg) de 1,50 × 1,55 m com um único painel de 0,69 m na lateral do vaso. Conferir respingos, caimentos, ralo e impermeabilização. São 1,05 m da borda ao vidro e 0,881 m até a bancada. Bica junto à janela. [Bancada com duas cubas](Perspectivas/F44.jpg). [Vaso com porta e EX2](Perspectivas/F43.jpg) |
 | Suíte D | Área de banho de 3,20 × 1,35 m, uma ducha de cada lado, dois painéis e vão central de 1,10 m |
 | Closets | Q1 tem cerca de 1,39 × 1,35 m diante das prateleiras. Q2 e Q3 têm 0,93 m de passagem e são os mais estreitos. A suíte tem cerca de 1,14 m entre frentes. Reboco e pintura brancos, prateleiras e nichos brancos. [Espelho de corpo inteiro](Perspectivas/F42.jpg) de 1,05 × 2,05 m à direita de quem entra pelo quarto da suíte master |
-| Despensa e garagem | Estantes abertas de alvenaria. Despensa com reboco e pintura branca, incluindo as prateleiras, com cerca de 4,47 × 0,58 m de prateleiras. Na garagem, prateleiras de cerca de 5,86 × 0,60 m |
+| Despensa e garagem | Despensa de 3,35 × 1,47 m, [porta de correr fechada](Perspectivas/F10.jpg), reboco e alvenaria brancos. [Prateleiras](Perspectivas/F47.jpg) de 3,32 × 0,45 m e cerca de 1 m de circulação interna. O vão bruto de 0,96 m deixa aproximadamente 0,92 m entre batentes. Mesa para dois e quarto 1 mantido em sua área original. Ver folha 18. Na garagem, prateleiras de cerca de 5,86 × 0,60 m |
 
 ### Exaustão dos banheiros
 
@@ -74,6 +75,29 @@ A banheira de casal cabe em planta, com os dois assentos lado a lado. Ver folha 
 - Tilápias em tanque de 4,50 × 3,50 m no fundo. O memorial indica cerca de 9.000 L operacionais. O lago de banho junto ao escritório permanece independente. O memorial anterior estimava cerca de 30 m² de banho e 45 m² de regeneração, sem volume útil confirmado.
 - Paredes em tijolo de solo-cimento aparente, caixilhos grafite, vidro, madeira e estrutura metálica. Concreto polido nas áreas secas. Microcimento nas áreas molhadas e piso antiderrapante no box. Cobertura principal de uma água a 10°, com 51 módulos de 600 Wp (30,6 kWp nominais) e três coletores térmicos. Compatibilizar áreas, sombreamento e estrutura.
 
+## Conforto térmico e acústico
+
+**Prioridade de investimento** — manter o beiral do gourmet a leste, testar sombra externa a oeste, aproveitar as janelas opostas do salão e prever ventiladores de teto. Reservar o reforço acústico para divisórias sensíveis. As intervenções abaixo são propostas para orçamento e teste, ainda sem alteração na envoltória do Blender. A orientação é a do desenho. Faltam município, norte medido, ventos, relevo e obstruções para validar o desempenho.
+
+1. **Manhã e tarde.** O sol nasce a leste. No lado oposto, conferir primeiro as janelas dos quartos 2 e 3 e do salão das 14 às 17 h. Testar venezianas externas móveis ou brises verticais orientáveis que cortem o sol baixo e deixem passar a brisa. Comparar com o custo de prolongar a cobertura. A sombra da tarde depende também das árvores vizinhas.
+2. **Salão.** As duas laterais têm vãos opostos, nas faixas de 11 a 14 m e 14,6 a 16,6 m do eixo Y. Especificar partes realmente móveis. Comparar área livre após telas e perfis, inclusive na saída. Abrir primeiro para a brisa mais fresca. Quando o ar interno estiver mais quente, uma bandeira operável alta sob o beiral, perto da galeria, pode ajudar a expulsá-lo. Proteger de chuva, insetos e acesso infantil. As faixas translúcidas do telhado atual dão luz, sem abertura modelada. Ventilação natural depende dos ventos e da diferença de temperatura. Não garante desumidificação.
+3. **Cobertura.** Já há telha sanduíche. Confirmar a resistência térmica do núcleo, vedação das juntas e continuidade nos apoios. As duas faixas translúcidas de 1,15 × 4,60 m no salão somam 10,58 m² em projeção. Comparar transmissão solar e luz difusa dos materiais antes de aumentar a área transparente. Estudar sombreamento sem sombrear módulos e coletores.
+4. **Quartos e sala de vídeo.** Prever ventiladores silenciosos com comando independente. Para ruído, orçar primeiro vedação perimetral de portas, depois uma contraparede desacoplada, com lã mineral de aproximadamente 50 mm e chapas de gesso, na face seca da parede cozinha/Q1, entre Q2 e suíte 3 e na sala de vídeo, conforme a fonte de ruído. Verificar frestas, passagens, vibração da tubulação, encontro com o forro e perda de área. Evitar grelhas abertas entre esses cômodos. Testar isolamento térmico localizado nas paredes oeste com ganho residual, verificando condensação. Sem duplicar todas as alvenarias por princípio.
+5. **Subsolo.** Usar a estabilidade térmica no próprio escritório. Separar a garagem e a oficina dos ambientes ocupados com fechamento vedado e exaustão independente para fora. Avaliar admissão de ar exterior pelo poço inglês protegido e drenado, longe de escapamentos e descargas. Nunca usar a garagem como tomada de ar do salão. Verificar impermeabilização externa, dreno do arrimo com destino verificado, barreira capilar sob o piso e ponto de inspeção. Instalar sensores de temperatura e umidade e prever detecção de CO. Comparar ponto de orvalho externo com a superfície interna mais fria. Se for igual ou maior, a entrada de ar úmido pode gerar condensação. Nessa situação, evitar a purga passiva extra, manter a renovação de ar exigida e avaliar desumidificação local. Dutos enterrados de ar direto ficam fora da proposta.
+6. **Antes de comprar.** Simular uma tarde quente e uma noite úmida com localização e ventos reais. Comparar sombreamento, abertura e ventiladores. Medir temperatura e umidade no quarto oeste, escritório, mezanino e exterior sombreado por uma semana quente quando possível. Verificar umidade, ruído e horas de desconforto com as portas na posição habitual antes de ampliar o isolamento. Não há estimativa validada de economia de energia.
+
+Referências de projeto — [ventilação natural, DOE](https://bsesc.energy.gov/energy-basics/natural-ventilation-and-cooling), [sombreamento, YourHome](https://www.yourhome.gov.au/passive-design/shading), [umidade em subsolos, Universidade de Minnesota](https://extension.umn.edu/garden-and-home/home-maintenance/caring-for-a-home/moisture-in-basements-causes-and-solutions), [monóxido de carbono, EPA](https://www.epa.gov/indoor-air-quality-iaq/carbon-monoxides-impact-indoor-air-quality) e [acústica, Associação Brasileira do Drywall](https://drywall.org.br/acustica/).
+
+### Aproveitamento da chuva e da sobra
+
+- **Modelado na R13** — B2H é uma derivação fechada e tampada da rede pluvial B2 perto da horta. Ver [folha 08](Plantas.pdf#page=8) e [vista dos canteiros](Perspectivas/F49.jpg). B1 e as prumadas de distribuição seguem a lateral da escada. Reservar uma faixa técnica com inspeção e verificar passagens antes de executar a estrutura.
+- **Proposta** — na entrada de C1, prever tela de folhas, descarte da primeira água dimensionado para o telhado, retenção de sedimentos e reservatório fechado, com ventilação e extravasor telados. Filtrar antes do gotejamento para proteger os emissores. Analisar e tratar para o uso previsto. Até validar a qualidade, usar água potável nas hortaliças comestíveis. O jardim de chuva e o filtro de sedimentos não desinfetam a água.
+- **Excesso por gravidade** — estudar um jardim de chuva com vegetação ornamental, entrada que dissipe a corrente e saída de emergência para uma drenagem segura. Verificar topografia, infiltração, lençol e distâncias ao arrimo, ao poço inglês, ao TEvap e às águas de cultivo. Evitar empoçamento junto à casa. Se o solo não infiltrar, dimensionar retenção e saída controlada. A posição, o volume, o descarte inicial e o jardim dependem desses dados. Não estão dimensionados nem modelados.
+- **Exemplo sem consumo** — com 10.000 L iniciais em C1 e entrada efetiva de 16.800 L, sobram 6.800 L para o extravasor. O volume de um evento não define a vazão de pico. A calculadora do site permite variar chuva e ocupação inicial.
+
+Fontes — [coleção de chuva, CDC](https://www.cdc.gov/drinking-water/about/collecting-rainwater-and-your-health-an-overview.html) e [jardins de chuva, Universidade de Minnesota](https://extension.umn.edu/garden-and-home/yard-and-garden/lawns-and-landscapes-in-minnesota/rain-gardens).
+
+
 ## Reservas de água
 
 | Elemento | Volume nominal | Situação e uso |
@@ -81,7 +105,7 @@ A banheira de casal cabe em planta, com os dois assentos lado a lado. Ver folha 
 | Caixa superior | 1.000 L | Prevista no memorial original. Distribuição de água fria |
 | Boiler | 500 L | Previsto no memorial. Acumulação de água quente |
 | P1 | 5.000 L | Proposta de reserva inferior exclusiva para água potável. B1 recalca para a caixa superior |
-| C1 | 20.000 L | Proposta de cisterna de chuva. B2 atende dois ramais distintos de reposição condicionada do lago e do tanque |
+| C1 | 20.000 L | Proposta de cisterna de chuva. B2 atende ao lago e ao tanque sob condição de qualidade. B2H fica tampado |
 | Tanque de tilápias | ≈ 9.000 L | Água do cultivo. Não integra a reserva da casa |
 
 **Capacidade nominal proposta de água fria potável de 6.000 L**, somando o nível inferior e o superior. O boiler e a cisterna de chuva ficam fora dessa soma. Autonomia depende de ocupação, consumo e reposição. Com falta de energia e sem recalque, não se deve contar com toda a reserva inferior por gravidade.
@@ -125,7 +149,7 @@ Cotas e espessuras são hipóteses para visualização. Dimensionar capacidade d
 
 ## Como navegar no Blender
 
-A cena 01 abre no quadro 40, na galeria do mezanino. O quadro 17 mostra o banheiro inteiro. Se necessário, use o menu **View → Cameras → Active Camera** ou o zero do teclado numérico. As setas mudam o quadro. A cena 01 é um índice de tomadas independentes. A cena 08 tem apenas uma câmera com movimento contínuo dentro de cada trecho. Use a linha do tempo para parar e observar detalhes. Entre ambientes distantes há cortes, sem atravessar paredes. Nenhum vídeo foi exportado.
+A cena 01 abre no quadro 45, na entrada do banho privativo da suíte 3. A cena 03 mostra a planta padrão. As cenas 24 e 25 são a alternativa B. Veja o banho master em F17 e F50, a escada em F41, a despensa em F47, o lago em F48 e a horta em F49. Se necessário, use o menu **View → Cameras → Active Camera** ou o zero do teclado numérico. As setas mudam o quadro. A cena 01 é um índice de tomadas independentes. A cena 08 tem apenas uma câmera com movimento contínuo dentro de cada trecho. Use a linha do tempo para parar e observar detalhes. Entre ambientes distantes há cortes, sem atravessar paredes. Nenhum vídeo foi exportado.
 
 | Cena | Conteúdo |
 |---|---|
@@ -139,7 +163,7 @@ A cena 01 abre no quadro 40, na galeria do mezanino. O quadro 17 mostra o banhei
 
 ### Catálogo de imagens
 
-Os códigos F indicam o quadro da cena 01. Os códigos S indicam a cena correspondente. As imagens no diretório Estudos são interpretações fotográficas feitas com IA a partir de renders preliminares da revisão anterior. Podem mudar folhagem, texturas, esquadrias e detalhes. Use CAD e Blender para medidas.
+Os códigos F indicam o quadro da cena 01. Os códigos S indicam a cena correspondente. As imagens no diretório Estudos são interpretações fotográficas feitas com IA a partir de renders da casa, incluindo estudos reaproveitados da fachada, praça e cinema. Podem mudar folhagem, texturas, esquadrias e detalhes. Use CAD e Blender para medidas.
 
 | Código | Vista | Imagem |
 |---|---|---|
@@ -147,13 +171,18 @@ Os códigos F indicam o quadro da cena 01. Os códigos S indicam a cena correspo
 
 ## Histórico e manutenção
 
+- [Site da casa](https://filiperochalopes.github.io/projeto-casa/) e [repositório](https://github.com/filiperochalopes/projeto-casa). A branch main publica a pasta raiz. A [R12](https://github.com/filiperochalopes/projeto-casa/tree/44eb12145c8a54161d2a25031ee6d4faed96dda2) guarda a situação anterior à revisão de duchas, despensa, escada e captação. Os arquivos são públicos. Evite incluir dados pessoais ou localização exata.
+- Em cada revisão, editar Blender, dados, geradores e imagens afetadas em conjunto. Conferir o quadro inicial e as alternativas, abrir as pranchas geradas e inspecionar as diferenças antes de publicar. Os arquivos publicados ficam em main. Abrir.html também funciona offline.
+
 - [R11](R11/Abrir-R11.html) conserva a configuração com social único e a banheira de casal. A [R10](R10/Abrir.html) preserva a versão anterior. O [memorial de origem](R11/Fontes/Base/Memorial-original.html) está junto da base v9.
 - Mantenha os arquivos atuais na raiz da pasta. Para alterações, confira primeiro a opção C + I. As cenas de alternativa compartilham objetos com o modelo principal. Para editar apenas uma variante, duplique a geometria específica antes de modificá-la.
-- [R12.json](Fontes/R12.json) registra as medidas de estudo. [geometria.json](Fontes/geometria.json) registra as vistas, cenas e trechos. O [script de revisão](Fontes/revisao12.py) reproduz a mudança de R11 para R12 no Blender 5.2.5. Os componentes paramétricos e os desenhos compartilham algumas medidas. Uma edição manual do arquivo Blender exige atualizar os desenhos e as vistas correspondentes.
-- [plantas.py](Fontes/plantas.py) recompõe PDF, DXF, SVG e o índice das folhas com Python e ReportLab. [guia.py](Fontes/guia.py) lê os desenhos e [modelo.html](Fontes/modelo.html) e gera o memorial e o site. Use os comandos a partir da raiz. O primeiro comando gera uma cópia em Recriacao12, sem substituir o Blender de trabalho. O parâmetro --fotos refaz as perspectivas nessa cópia em equipamento com Metal. Os outros dois comandos atualizam os documentos da raiz.
+- [R13.json](Fontes/R13.json) registra as medidas de estudo. [geometria.json](Fontes/geometria.json) registra as vistas, cenas e trechos. O [script de revisão](Fontes/revisao13.py) reproduz a mudança de R12 para R13 no Blender 5.2.5. Os componentes paramétricos e os desenhos compartilham algumas medidas. Uma edição manual do arquivo Blender exige atualizar os desenhos e as vistas correspondentes.
+- [plantas.py](Fontes/plantas.py) recompõe PDF, DXF, SVG e o índice das folhas com Python e ReportLab. [guia.py](Fontes/guia.py) lê os desenhos e [modelo.html](Fontes/modelo.html) e gera o memorial e o site. Use os comandos a partir da raiz. O primeiro comando prepara uma árvore separada da R12. O segundo gera uma cópia em Recriacao13, sem substituir o Blender de trabalho. O parâmetro --fotos refaz as perspectivas nessa cópia em equipamento com Metal. Os outros dois comandos atualizam os documentos da raiz.
 
 ~~~
-/Applications/Blender.app/Contents/MacOS/Blender -b --factory-startup R11/Casa-Sitio-R11.blend -P Fontes/revisao12.py -- --fotos
+git worktree add --detach ../referencia-r12 44eb121
+/Applications/Blender.app/Contents/MacOS/Blender -b --factory-startup ../referencia-r12/Casa-Sitio.blend -P Fontes/revisao13.py -- --fotos
+# Depois de conferir e incorporar o modelo, as perspectivas e a geometria
 python3 Fontes/plantas.py
 python3 Fontes/guia.py
 ~~~

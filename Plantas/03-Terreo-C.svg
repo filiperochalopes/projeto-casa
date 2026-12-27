@@ -270,18 +270,31 @@
 <path d="M7.18 8.41 L7.409 8.41" data-l="l" stroke="#377a79" stroke-width="0.022" fill="none" />
 <circle cx="7.409" cy="8.41" r="0.122" data-l="l" stroke="#377a79" stroke-width="0.022" fill="none" />
 <circle cx="7.409" cy="8.41" r="0.024" data-l="l" stroke="#377a79" stroke-width="0.022" fill="none" />
-<path d="M8.038 7.939 L8.038 8.881" data-l="v" stroke="#277b87" stroke-width="0.03" fill="none" />
+<path d="M8.205 7.939 L8.205 8.881" data-l="v" stroke="#277b87" stroke-width="0.03" fill="none" />
 <path d="M11.62 8.41 L11.391 8.41" data-l="l" stroke="#377a79" stroke-width="0.022" fill="none" />
 <circle cx="11.391" cy="8.41" r="0.122" data-l="l" stroke="#377a79" stroke-width="0.022" fill="none" />
 <circle cx="11.391" cy="8.41" r="0.024" data-l="l" stroke="#377a79" stroke-width="0.022" fill="none" />
-<path d="M10.762 7.939 L10.762 8.881" data-l="v" stroke="#277b87" stroke-width="0.03" fill="none" />
+<path d="M10.595 7.939 L10.595 8.881" data-l="v" stroke="#277b87" stroke-width="0.03" fill="none" />
 <text data-l="t" transform="translate(8.25 9.061) rotate(0)" y="0.0663" paint-order="stroke" stroke="#fffefa" stroke-width="0.0396" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.198" fill="#1c3936">SOCIAL 1</text>
 <text data-l="t" transform="translate(10.37 8.981) rotate(0)" y="0.061" paint-order="stroke" stroke="#fffefa" stroke-width="0.0364" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.182" fill="#1c3936">BANHO Q3</text>
-<path d="M0.016 5.369 L4.484 5.369 L4.484 5.947 L0.016 5.947 Z" data-l="m" stroke="#877966" stroke-width="0.018" fill="#fffefa" />
-<path d="M1.133 5.369 L1.133 5.947" data-l="m" stroke="#877966" stroke-width="0.018" fill="none" />
-<path d="M2.25 5.369 L2.25 5.947" data-l="m" stroke="#877966" stroke-width="0.018" fill="none" />
-<path d="M3.367 5.369 L3.367 5.947" data-l="m" stroke="#877966" stroke-width="0.018" fill="none" />
-<text data-l="t" transform="translate(2.25 5.661) rotate(0)" y="0.0633" paint-order="stroke" stroke="#fffefa" stroke-width="0.0378" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.189" fill="#1c3936">DESPENSA</text>
+<path d="M1.03 5.35 L1.03 6.94 L1.15 6.94 L1.15 5.35 Z" data-l="w" stroke="#273433" stroke-width="0.028" fill="#344643" />
+<path d="M1.15 6.82 L1.46 6.82 L1.46 6.94 L1.15 6.94 Z" data-l="w" stroke="#273433" stroke-width="0.028" fill="#344643" />
+<path d="M1.46 6.848 L2.42 6.848" data-l="d" stroke="#a66039" stroke-width="0.023" fill="none" />
+<path d="M1.46 6.912 L2.42 6.912" data-l="d" stroke="#a66039" stroke-width="0.023" fill="none" />
+<path d="M1.46 6.801 L1.46 6.959" data-l="d" stroke="#a66039" stroke-width="0.023" fill="none" />
+<path d="M2.42 6.801 L2.42 6.959" data-l="d" stroke="#a66039" stroke-width="0.023" fill="none" />
+<path d="M1.94 6.801 L1.94 6.959" data-l="d" stroke="#a66039" stroke-width="0.023" fill="none" />
+<path d="M1.485 6.979 L1.94 6.979" data-l="d" stroke="#a66039" stroke-width="0.023" fill="none" />
+<path d="M2.42 6.82 L4.5 6.82 L4.5 6.94 L2.42 6.94 Z" data-l="w" stroke="#273433" stroke-width="0.028" fill="#344643" />
+<path d="M1.425 6.755 L2.455 6.755 L2.455 6.803 L1.425 6.803 Z" data-l="d" stroke="#a66039" stroke-width="0.023" fill="#e8dccb" />
+<path d="M1.16 5.369 L4.48 5.369 L4.48 5.819 L1.16 5.819 Z" data-l="m" stroke="#877966" stroke-width="0.018" fill="#fffefa" />
+<path d="M1.99 5.369 L1.99 5.819" data-l="m" stroke="#877966" stroke-width="0.018" fill="none" />
+<path d="M2.82 5.369 L2.82 5.819" data-l="m" stroke="#877966" stroke-width="0.018" fill="none" />
+<path d="M3.65 5.369 L3.65 5.819" data-l="m" stroke="#877966" stroke-width="0.018" fill="none" />
+<text data-l="t" transform="translate(2.807 6.255) rotate(0)" y="0.0677" paint-order="stroke" stroke="#fffefa" stroke-width="0.0404" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.202" fill="#1c3936">DESPENSA</text>
+<path d="M1.83 7.91 L2.83 7.91 L2.83 8.51 L1.83 8.51 Z" data-l="m" stroke="#877966" stroke-width="0.018" fill="#e8dccb" />
+<circle cx="1.66" cy="8.21" r="0.19" data-l="m" stroke="#877966" stroke-width="0.018" fill="#fffefa" />
+<circle cx="3.0" cy="8.21" r="0.19" data-l="m" stroke="#877966" stroke-width="0.018" fill="#fffefa" />
 <path d="M0.04 7.94 L0.59 7.94 L0.59 9.47 L0.04 9.47 Z" data-l="m" stroke="#877966" stroke-width="0.018" fill="#fffefa" />
 <path d="M0.02 9.47 L3.55 9.47 L3.55 10.04 L0.02 10.04 Z" data-l="m" stroke="#877966" stroke-width="0.018" fill="#fffefa" />
 <path d="M3.689 9.303 L4.436 9.303 L4.436 9.997 L3.689 9.997 Z" data-l="m" stroke="#877966" stroke-width="0.018" fill="#e8dccb" />
@@ -289,15 +302,6 @@
 <circle cx="1.76" cy="9.83" r="0.086" data-l="m" stroke="#877966" stroke-width="0.018" fill="none" />
 <circle cx="2.14" cy="9.62" r="0.086" data-l="m" stroke="#877966" stroke-width="0.018" fill="none" />
 <circle cx="2.14" cy="9.83" r="0.086" data-l="m" stroke="#877966" stroke-width="0.018" fill="none" />
-<path d="M1.5 7.05 L2.7 7.05 L2.7 7.85 L1.5 7.85 Z" data-l="m" stroke="#877966" stroke-width="0.018" fill="#e8dccb" />
-<path d="M1.577 6.54 L2.023 6.54 L2.023 6.96 L1.577 6.96 Z" data-l="m" stroke="#877966" stroke-width="0.018" fill="#fffefa" />
-<path d="M1.602 6.91 L1.998 6.91" data-l="m" stroke="#877966" stroke-width="0.018" fill="none" />
-<path d="M1.577 7.94 L2.023 7.94 L2.023 8.36 L1.577 8.36 Z" data-l="m" stroke="#877966" stroke-width="0.018" fill="#fffefa" />
-<path d="M1.602 8.31 L1.998 8.31" data-l="m" stroke="#877966" stroke-width="0.018" fill="none" />
-<path d="M2.177 6.54 L2.623 6.54 L2.623 6.96 L2.177 6.96 Z" data-l="m" stroke="#877966" stroke-width="0.018" fill="#fffefa" />
-<path d="M2.202 6.91 L2.598 6.91" data-l="m" stroke="#877966" stroke-width="0.018" fill="none" />
-<path d="M2.177 7.94 L2.623 7.94 L2.623 8.36 L2.177 8.36 Z" data-l="m" stroke="#877966" stroke-width="0.018" fill="#fffefa" />
-<path d="M2.202 8.31 L2.598 8.31" data-l="m" stroke="#877966" stroke-width="0.018" fill="none" />
 <text data-l="t" transform="translate(2.13 8.887) rotate(0)" y="0.0838" paint-order="stroke" stroke="#fffefa" stroke-width="0.05" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.25" fill="#1c3936">COZINHA</text>
 <path d="M0.6 13 L3.6 13 L3.6 14 L0.6 14 Z" data-l="m" stroke="#877966" stroke-width="0.018" fill="#e8dccb" />
 <path d="M0.752 12.494 L1.198 12.494 L1.198 12.914 L0.752 12.914 Z" data-l="m" stroke="#877966" stroke-width="0.018" fill="#fffefa" />

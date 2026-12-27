@@ -1,4 +1,4 @@
-"""R12. Gera DXF ASCII R12 em mm, SVG e caderno A3 a partir da mesma geometria."""
+"""R13. Gera DXF ASCII R12 em mm, SVG e caderno A3 a partir da mesma geometria."""
 import math,json,html,unicodedata
 from pathlib import Path
 from math import pi,sin,cos
@@ -8,7 +8,7 @@ from reportlab.lib.units import mm
 D=Path(__file__).resolve().parent
 root=D.parent
 G=json.loads((D/'geometria.json').read_text())
-P=json.loads((D/'R12.json').read_text())
+P=json.loads((D/'R13.json').read_text())
 A=P['agua']
 # camada, cor (SVG e PDF), espessura no papel, cor ACI
 style={
@@ -22,7 +22,7 @@ def fmt(n):return ('%.2f'%n).replace('.',',')
 def safe(s):return unicodedata.normalize('NFKD',str(s).replace('×','x').replace('Ø','D').replace('→','>').replace('−','-').replace('•','-').replace('°',' graus')).encode('ascii','ignore').decode()
 def lim(n):return str(round(n,4))
 book=canvas.Canvas(str(root/'Plantas.pdf'),pagesize=(420*mm,297*mm))
-book.setTitle('Casa de sítio  /  Caderno de plantas  R12');book.setAuthor('Casa de sítio • Estudos de arquitetura')
+book.setTitle('Casa de sítio  /  Caderno de plantas  R13');book.setAuthor('Casa de sítio • Estudos de arquitetura')
 def ink(c):return HexColor('#'+c)
 def txt(x,y,msg,size=9,c='253b38',font='Helvetica',align='left'):
     book.setFont(font,size);book.setFillColor(ink(c))
@@ -103,7 +103,7 @@ class Sheet:
     svg=['<svg xmlns="http://www.w3.org/2000/svg" viewBox="%s" role="img" aria-label="%s" stroke-linejoin="round" stroke-linecap="round">'%(' '.join(map(lim,s.vb)),s.name)]
     panel(0,0,420,297,white);panel(308,0,112,297,'f4f4ed')
     txt(14,13,'C A S A    D E    S Í T I O      /      B A H I A',9,'455e51','Helvetica-Bold')
-    txt(296,13,'ESTUDO PRELIMINAR      /      R12',8,'697a71','Helvetica-Bold','right')
+    txt(296,13,'ESTUDO PRELIMINAR      /      R13',8,'697a71','Helvetica-Bold','right')
     txt(14,29,s.name,26,'193f37','Times-Roman')
     txt(296,28,s.sub,10,'a45733','Helvetica-Bold','right');rule(14,35,296,35)
     book.saveState();book.translate(14*mm,(297-38)*mm);book.scale(k*mm,-k*mm);book.translate(-vx,-vy)
@@ -147,7 +147,7 @@ class Sheet:
      txt(295,281,'N',10,'204436','Helvetica-Bold','right')
      for x,y in [(289,275),(287.5,280.2),(290.5,280.2)]:rule(x,y,289,283.3,'224739',.44)
     txt(319,18,'ARQ   /   '+s.code[:2],12,'a45733','Helvetica-Bold')
-    txt(407,18,'26  DEZ  2026',8,'526457','Helvetica-Bold','right');rule(319,25,407,25)
+    txt(407,18,'27  DEZ  2026',8,'526457','Helvetica-Bold','right');rule(319,25,407,25)
     y=40
     for title,lines in notes:
         txt(319,y,title,13,'224338','Helvetica-Bold');y+=8
@@ -204,6 +204,35 @@ def dims(s,bot,segments,low=0):
  for a,b in [(0,4.5),(4.65,6.95),(7.10,11.70)]:s.dim(a,b,-.15,-.88)
  s.dim(-.15,bot,11.85,13.91,True)
  for a,b in segments:s.dim(a,b,11.85,12.97,True)
+def cozinha(s):
+ d=P['despensa']
+ s.wall('y',1.09,5.35,6.94,th=.12)
+ s.wall('x',6.88,1.15,4.5,[(1.46,2.42,'s')],.12)
+ s.box(1.425,2.455,6.755,6.803,'d',wood)
+ shelf(s,*d['estante'],4,'m',white)
+ s.text(2.807,6.255,'DESPENSA',.202)
+ s.box(*d['mesa'],'m',wood)
+ for x in d['bancos']:s.circ(x,8.21,.19,'m',white)
+def detalhe():
+ s=Sheet('18-Despensa','Cozinha e despensa','TÉRREO    /    DETALHE COMUM',25,(2.23,7.75))
+ s.box(0,4.5,5.35,10.05,'base','faf7ef')
+ s.wall('x',5.275,0,4.5);s.wall('x',10.125,0,4.5)
+ s.wall('y',-.075,5.2,10.2,[(6.3,7.2,'p-'),(8.2,9.4,'v')])
+ s.wall('y',4.575,5.2,10.2,[(6.95,7.75,'p-')])
+ cozinha(s)
+ s.box(.04,.59,7.94,9.47,'m',white);s.box(.02,3.55,9.47,10.04,'m',white);s.box(3.689,4.436,9.303,9.997,'m',wood)
+ for x in (1.76,2.14):
+    for y in (9.62,9.83):s.circ(x,y,.086)
+ s.box(.139,.484,8.322,9.051,'l',wet);s.circ(.319,8.680,.049,'l')
+ s.text(2.815,5.615,'ALVENARIA BRANCA',.24,'a')
+ s.text(2.33,8.21,'CAFÉ',.238);s.text(2.30,9.07,'COZINHA',.288)
+ s.text(-.69,6.758,'GOURMET',.203,'a');s.text(5.427,7.362,'CIRCULAÇÃO',.202,'a')
+ s.path([(2.54,6.632),(3.31,6.632),(3.20,6.58),(3.31,6.632),(3.20,6.68)],'d')
+ s.dim(0,1.03,5.18,4.952);s.dim(1.15,4.50,5.18,4.952)
+ s.dim(5.35,6.82,4.65,4.999,True);s.dim(5.819,6.82,4.3,4.042,True,'1,00')
+ s.dim(1.46,2.42,6.96,7.262);s.dim(6.94,7.91,2.84,3.242,True);s.dim(8.51,9.47,2.85,3.245,True)
+ s.dim(0,4.50,10.21,10.56);s.dim(5.35,10.05,-.16,-1.142,True)
+ s.write([('Ambiente fechado',['A porta de correr fica pela face interna.','O vão bruto mede 0,96 m. A folha de','madeira esconde as prateleiras da sala.','Ver imagens F10 e F47.']),('Prateleiras',['3,32 × 0,45 m de alvenaria branca.','A faixa livre tem cerca de 1 m no centro.','Trilho e folha reduzem a medida local.','Verificar ventilação e ferragens.']),('Mesa para dois',['Tampo de 1,00 × 0,60 m e dois bancos.','Folga de 0,97 m até a parede frontal','e de 0,96 m até a bancada. Medidas sem','considerar o uso simultâneo por pessoas.']),('Quarto 1',['O limite do quarto permanece em seu eixo.','A passagem lateral atende a varanda.','Conferir obra, rodapés e eletrodomésticos.'])])
 def ground(v):
  b=v=='B';c=v=='C';s=Sheet({'C':'03','A':'06','B':'15'}[v]+'-Terreo-'+v,('Térreo   /   Social e suíte 3' if c else 'Térreo   /   Social '+v),'±0,00 m     •     '+('PRINCIPAL   /   C' if c else 'ALTERNATIVA'),100,(4.42,9.03))
  w=s.wall;tx=s.text;box=s.box
@@ -234,9 +263,9 @@ def ground(v):
  if b:
     pa=P['socialB'];a,f=pa['porta'];w('x',10.125,6.95,11.70,[(a-.025,f+.025,'s')])
     box(*pa['bancada'],'l',white)
-    for x in (7.55,8.39):basin(s,x,8.21)
+    basin(s,7.55,8.21)
     wc(s,*pa['vaso']);s.line(9.05,7.996,9.05,8.787,'l');box(*pa['box'],'l','d5e8e3')
-    s.line(10.404,7.93,10.404,8.94,'v');s.line(10.937,7.99,10.937,8.47,'l');s.circ(10.937,8.47,.137,'l')
+    s.line(10.304,7.93,10.304,8.94,'v');s.line(10.937,7.99,10.937,8.47,'l');s.circ(10.937,8.47,.137,'l')
     shelf(s,11.266,11.65,8.03,9.07,6)
     s.circ(*pa['manobra'],'n',None,True);tx(8.4,9.24,'Ø 1,50',.195,'a')
     tx(9.83,9.46,'SOCIAL B',.236);tx(7.743,10.469,'0,90',.194,'a')
@@ -250,15 +279,13 @@ def ground(v):
     else:wc(s,10.05,7.924)
     exhaust(s,1)
     for x in (7.41,11.385):box(x-.26,x+.26,9.14,9.70,'l',white);basin(s,x,9.42)
-    for x,sg in [(7.18,1),(11.62,-1)]:spray(s,x,8.41,x+.229*sg);s.line(x+sg*.858,7.939,x+sg*.858,8.881,'v')
+    for x,sg in [(7.18,1),(11.62,-1)]:spray(s,x,8.41,x+.229*sg);s.line(x+sg*(1.025 if c else .858),7.939,x+sg*(1.025 if c else .858),8.881,'v')
     tx(8.25,9.061,'SOCIAL 1',.198);tx(10.37,8.981,'BANHO Q3' if c else 'SOCIAL 2',.182)
- shelf(s,.016,4.484,5.369,5.947,4,'m',white);tx(2.25,5.661,'DESPENSA',.189)
+ cozinha(s)
  box(.04,.59,7.94,9.47,'m',white);box(.02,3.55,9.47,10.04,'m',white);box(3.689,4.436,9.303,9.997,'m',wood)
  for x in (1.76,2.14):
     for y in (9.62,9.83):s.circ(x,y,.086)
- box(1.5,2.7,7.05,7.85,'m',wood)
- for x in (1.8,2.4):
-    for y in (6.75,8.15):chair(s,x,y)
+ 
  tx(2.13,8.887,'COZINHA')
  box(.6,3.6,13,14,'m',wood)
  for j in range(4):
@@ -277,7 +304,7 @@ def ground(v):
  dims(s,17.35,[(0,4.3),(4.45,7.75),(7.9,10.05),(10.20,17.20)])
  s.dim(-3.85,-.15,-.95,-1.72);s.dim(-.15,5.45,19.35,20.04);s.dim(5.60,11.7,17.35,20.04)
  s.dim(-.95,10.20,-3.85,-4.72,True);s.dim(17.35,19.35,-.15,-.94,True)
- s.write([('Acessos   /   '+v,(['Social 1 pelo salão, com exaustão EX1.','O antigo Social 2 atende só à suíte 3.','Portas de correr em faces opostas.','EX1 segue pelo forro até a fachada.'] if c else ['Um ambiente de 4,60 × 2,15 m.','Duas cubas, ducha com banco e barras.','Porta de correr com 0,90 m livres.','Círculo de giro desenhado para conferência.'] if b else ['Dois acessos independentes pelo salão.','Cada unidade tem uma cuba, vaso e ducha.','A divisória central ocupa 0,15 m.','Mesma envoltória da solução B.'])),('Área íntima',['Q1 com banho próprio e closet de entrada.','Q2 e Q3 com 0,93 m de passagem no closet.','Closets com reboco e interiores brancos.']),('Convivência',['Salão aberto à varanda e à galeria superior.','Despensa de alvenaria com reboco branco.','A faixa lateral reúne lavanderia e gourmet.']),('Como comparar',['Compare as folhas 03, 06 e 15.','Detalhe da suíte 3 na folha 17.','Sentidos de giro das portas são indicativos.'])])
+ s.write([('Acessos   /   '+v,(['Social 1 pelo salão, com exaustão EX1.','O antigo Social 2 atende só à suíte 3.','Uma cuba e ducha de 1,10 × 1,155 m cada.','EX1 segue pelo forro até a fachada.'] if c else ['Um ambiente de 4,60 × 2,15 m.','Uma cuba e ducha de 1,40 × 1,55 m.','Porta de correr com 0,90 m livres.','Círculo de giro desenhado para conferência.'] if b else ['Dois acessos independentes pelo salão.','Cada unidade tem uma cuba, vaso e ducha.','A divisória central ocupa 0,15 m.','Mesma envoltória da solução B.'])),('Área íntima',['Q1 com banho próprio e closet de entrada.','Q2 e Q3 com 0,93 m de passagem no closet.','Closets com reboco e interiores brancos.']),('Convivência',['Salão aberto à varanda e à galeria superior.','Despensa fechada. Ver detalhe na folha 18.','A faixa lateral reúne lavanderia e gourmet.']),('Como comparar',['Compare as folhas 03, 06 e 15.','Detalhe da suíte 3 na folha 17.','Sentidos de giro das portas são indicativos.'])])
 def upper(v):
  b=v=='I';s=Sheet(('04' if b else '07')+'-Mezanino-'+v,'Mezanino   /   Suíte '+v,'+2,95 m     •     '+('PRINCIPAL' if b else 'ALTERNATIVA'),100,(5.85,7.7));w=s.wall;tx=s.text;box=s.box
  box(-.15,11.85,10.05,17.35,'n',white,True);box(0,11.7,0,10.05,'base','f9f6ed')
@@ -300,11 +327,12 @@ def upper(v):
     for q in (.483,1.067):
         box(q-.24,q+.24,.43,.76,'l',wet);box(q-.207,q+.207,.34,.516,'l','64867a')
     s.circ(.775,1.554,.055,'l');s.circ(.061,1.27,.038,'d');s.line(.061,1.27,.342,1.27,'d')
-    box(2.25,3.2,0,1.35,'l','d6e7e3');s.line(2.25,0,2.25,1.35,'v');s.line(3.063,1.35,3.2,1.35,'v')
-    s.dim(.25,2.15,-.16,-1.02,True);s.dim(.1,1.45,-.19,-1.17);s.dim(1.45,2.25,-.19,-1.17);s.dim(2.25,3.20,-.19,-1.17)
+    box(*P['suite']['box'],'l','d6e7e3');s.line(2.50,1.556,3.19,1.556,'v');s.line(2.61,.07,2.61,.299,'l');s.circ(2.61,.299,.107,'l')
+    s.dim(.25,2.15,-.16,-1.02,True);s.dim(.1,1.45,-.19,-1.17);s.dim(1.7,3.20,-.19,-1.17)
  else:
     spray(s,.07,.68,.30);s.line(0,1.35,1.05,1.35,'v');s.line(2.15,1.35,3.2,1.35,'v')
- spray(s,3.13,.68,2.9);tx(2.17,2.218,'BANHO '+v,.239)
+ if not b:spray(s,3.13,.68,2.9)
+ tx(2.17,2.218,'BANHO '+v,.239)
  shelf(s,.535,3.5,3.754,4.304,4,f=white);shelf(s,.535,3.5,5.446,5.996,4,f=white);shelf(s,.008,.535,3.754,5.996,3,f=white)
  s.line(4.434,4.353,4.434,5.403,'v');tx(4.181,4.86,'ESPELHO',.166,'v',ang=90)
  tx(2.25,4.869,'CLOSET');bed(s,1.1,3.03,6.15,8.18)
@@ -324,7 +352,7 @@ def upper(v):
  dims(s,10.20,[(0,5.9),(6.05,7.60),(7.75,10.05)])
  for a,e in [(0,3.6),(3.75,6),(6.15,10.05)]:s.dim(a,e,-.15,-1.93,True)
  s.dim(0,3.2,-.15,-2.53);s.dim(3.35,4.5,-.15,-2.53)
- s.write([('Suíte '+v,(['Banheira de casal de 1,90 × 1,35 m.','Box de 0,95 × 1,35 m com uma ducha.','0,80 m até o vidro. Bica junto à janela.','Duas cubas e vaso com porta e EX2.'] if b else ['Duas duchas em lados opostos do box.','Abertura de 1,10 m entre os painéis de vidro.','A janela, bancada e nicho do vaso permanecem.'])),('Circulação',['Closet de 4,50 × 2,25 m entre banho e suíte.','Passagem de 1,14 m entre frentes abertas.','Espelho à direita ao chegar da suíte.']),('Lazer',['Sala de vídeo com tela de 3,77 m e sofá.','Lavabo e rouparia ao lado da sala.','Sofá lateral, porta da rouparia livre.']),('Como comparar',['Compare ARQ 04 com ARQ 07.','Conferir estrutura, impermeabilização,','esquadria, privacidade e instalações.'])])
+ s.write([('Suíte '+v,(['Banheira de casal de 1,90 × 1,35 m.','Ducha aberta de 1,50 × 1,55 m.','Vidro de 0,69 m na lateral do sanitário.','Duas cubas e vaso com porta e EX2.'] if b else ['Duas duchas em lados opostos do box.','Abertura de 1,10 m entre os painéis de vidro.','A janela, bancada e nicho do vaso permanecem.'])),('Circulação',['Closet de 4,50 × 2,25 m entre banho e suíte.','Passagem de 1,14 m entre frentes abertas.','Espelho à direita ao chegar da suíte.']),('Lazer',['Sala de vídeo com tela de 3,77 m e sofá.','Lavabo e rouparia ao lado da sala.','Sofá lateral, porta da rouparia livre.']),('Como comparar',['Compare ARQ 04 com ARQ 07.','Conferir estrutura, impermeabilização,','esquadria, privacidade e instalações.'])])
 
 
 def basement():
@@ -436,12 +464,12 @@ def site(waterplan=False):
         s.path(pts,col)
         u,v=pts[-2];x,y=pts[-1];angle=math.atan2(y-v,x-u)
         s.path([(x-.76*cos(angle-.56),y-.76*sin(angle-.56)),(x,y),(x-.76*cos(angle+.56),y-.76*sin(angle+.56))],col)
-    tx(10.88,1.02,'TORRE',.213,'b');tx(6.04,8.32,'B1',.185,'b')
+    tx(10.88,1.02,'TORRE',.213,'b');tx(5.635,8.32,'B1',.185,'b');s.circ(-4.47,11.71,.32,'g',white);tx(-7.52,11.66,'B2H',.201,'g')
     tx(-8.65,13.6,'P1',.231,'b');tx(-2.365,13,'C1',.199,'g');tx(-5.234,7.513,'B2',.191,'g')
     tx(7.37,-15.04,'B2  /  REPOSIÇÃO',.21,'g');tx(1.947,20.57,'CALHA',.209,'h')
     tx(-6.88,26.221,'P1   /   POTÁVEL',.252,'b');tx(-6.88,28.139,'5.000 L + 1.000 L',.223,'b')
     tx(-6.88,33.844,'C1   /   CHUVA',.252,'g');tx(-6.88,35.697,'20.000 L',.223,'g')
-    notes=[('Azul   /   Água potável',['P1 · reserva inferior proposta de 5.000 L.','B1 · recalque para a caixa de 1.000 L.','O boiler de 500 L é de água quente.']),('Verde   /   Água de chuva',['C1 · cisterna proposta de 20.000 L.','Ocre · coleta e tratamento a definir.','B2 · saídas separadas para reposição','do lago e das tilápias, sujeitas à análise','da água para cada finalidade.']),('Premissa do memorial',['210 m² × 100 mm × 0,80 = 16.800 L.','A chuva captada varia com o clima, a área','conectada e as perdas de coleta.']),('Diagrama de intenção',['Sem conexão entre P1 e C1. Não interligar','o lago, o tanque e o sistema sanitário.','Validar qualidade da água, retorno, vazão,','desníveis, escavação e distâncias sanitárias.'])]
+    notes=[('Azul   /   Água potável',['P1 · reserva inferior proposta de 5.000 L.','B1 · recalque para a caixa de 1.000 L.','O boiler de 500 L é de água quente.']),('Verde   /   Água de chuva',['C1 · cisterna proposta de 20.000 L.','Ocre · coleta e tratamento a definir.','B2 · saídas separadas para reposição','do lago e das tilápias, sujeitas à análise','da água para cada finalidade.','B2H · espera fechada para a horta.']),('Premissa do memorial',['210 m² × 100 mm × 0,80 = 16.800 L.','A chuva captada varia com o clima, a área','conectada e as perdas de coleta.']),('Diagrama de intenção',['Sem conexão entre P1 e C1. Não interligar','o lago, o tanque e o sistema sanitário.','Validar qualidade da água, retorno, vazão,','desníveis, escavação e distâncias sanitárias.'])]
  s.dim(-22,38,-20,-23.136);s.dim(-20,60,38,42.231,True)
  s.write(notes)
 net=json.loads((D/'redes.json').read_text())
@@ -558,7 +586,7 @@ def interno11(alt):
  s.line(13.802,8.317,13.802,.01,'hn');s.text(13.802,-.45,'TEvap',.265,'hn')
  for k,(cat,title) in enumerate([('hn','VASOS'),('hg','CINZAS'),('hv','VENTILAÇÃO'),('hs','ESPERA')]):
     x=-5.09+5.69*k;s.line(x,18.603,x+.872,18.603,cat);s.text(x+2.38,18.603,title,.24,cat)
- s.write([('Ramais   /   '+lab,(['Dois sanitários sociais independentes.','Suíte com box duplo e ralo comum.','Compare as folhas 06 e 07 e a cena 23.'] if alt else ['Social único com dois lavatórios.','Suíte com banho de casal e uma ducha.','Ver folhas 15 e 04 e cena 26.'] if single else ['Social 1 e banho privativo do quarto 3.','Suíte com banho de casal e uma ducha.','Compare as folhas 03 e 04 e a cena 19.'])),('Leitura',['Plantas de vários níveis sobrepostas.','Os cruzamentos podem ter alturas distintas.','No Blender, isole os grupos HS no Outliner.','Ver a continuação externa na folha 09.']),('Destinos',['Vasos seguem até a CI 01 e o TEvap.','CGD identifica a caixa de gordura.','CB 1 e CB 2 são círculos de bananeiras.','O subsolo tem espera sem destino definido.']),('A compatibilizar',['Dimensionar vazões, diâmetros, declividades,','desconectores, acessos e ventilação.','Resolver travessias da estrutura e recalque.'])])
+ s.write([('Ramais   /   '+lab,(['Dois sanitários sociais independentes.','Suíte com box duplo e ralo comum.','Compare as folhas 06 e 07 e a cena 23.'] if alt else ['Social único com um lavatório.','Suíte com banho de casal e uma ducha.','Ver folhas 15 e 04 e cena 26.'] if single else ['Social 1 e banho privativo do quarto 3.','Suíte com banho de casal e uma ducha.','Compare as folhas 03 e 04 e a cena 19.'])),('Leitura',['Plantas de vários níveis sobrepostas.','Os cruzamentos podem ter alturas distintas.','No Blender, isole os grupos HS no Outliner.','Ver a continuação externa na folha 09.']),('Destinos',['Vasos seguem até a CI 01 e o TEvap.','CGD identifica a caixa de gordura.','CB 1 e CB 2 são círculos de bananeiras.','O subsolo tem espera sem destino definido.']),('A compatibilizar',['Dimensionar vazões, diâmetros, declividades,','desconectores, acessos e ventilação.','Resolver travessias da estrutura e recalque.'])])
 
 def banho11():
  s=Sheet('14-Banho-Casal','Banho da suíte   /   dois lugares','MEZANINO    /    OPÇÃO I',25,(2.25,1.76));w=s.wall;box=s.box
@@ -576,17 +604,17 @@ def banho11():
     box(q-.24,q+.24,.43,.76,'l',white);box(q-.207,q+.207,.34,.516,'l','64867a')
     for dx in (-.064,.064):s.circ(q+dx,2.069,.031,'d',wood)
  s.circ(.775,1.554,.055,'l',white);s.circ(.061,1.27,.028,'d');s.line(.061,1.27,.342,1.27,'d')
- box(2.25,3.2,0,1.35,'l','d6e7e3');s.line(2.25,0,2.25,1.35,'v');s.line(3.063,1.35,3.2,1.35,'v')
- box(2.319,3.131,1.2,1.252,'r',white);spray(s,3.13,.68,2.90)
- s.text(2.709,.36,'DUCHA',.30);s.text(.775,1.08,'DOIS LUGARES',.29);s.text(.775,1.215,'1,90 × 1,35 m',.255)
- s.text(-.314,1.428,'JANELA   /   POMAR',.276,'v',True,90);s.text(1.848,1.05,'PASSAGEM',.267,'a')
- s.dim(1.45,2.25,.7,.841);s.dim(.25,2.15,-.449,-.66,True);s.dim(.10,1.45,-.19,-.368)
- s.dim(2.25,3.2,-.19,-.368);s.dim(0,3.2,-.493,-.707);s.dim(3.35,4.5,-.201,-.707)
+ box(*P['suite']['box'],'l','d6e7e3');s.line(2.50,1.556,3.19,1.556,'v');s.line(2.61,.07,2.61,.299,'l');s.circ(2.61,.299,.107,'l')
+ box(2.319,3.131,1.2,1.252,'r',white)
+ s.text(2.54,.68,'DUCHA',.30);s.text(.775,1.08,'DOIS LUGARES',.29);s.text(.775,1.215,'1,90 × 1,35 m',.255)
+ s.text(-.314,1.428,'JANELA   /   POMAR',.276,'v',True,90);s.text(1.99,1.827,'ABERTO',.237,'a')
+ s.dim(1.45,2.5,1.556,1.687);s.dim(.25,2.15,-.449,-.66,True);s.dim(.10,1.45,-.19,-.368)
+ s.dim(1.70,3.2,-.19,-.368);s.dim(0,3.2,-.493,-.707);s.dim(3.35,4.5,-.201,-.707)
  s.dim(0,3.6,4.67,5.077,True);s.dim(0,4.50,3.77,4.13)
- s.dim(2.15,3.031,1.45,1.84,True,'0,881');s.dim(0,1.35,2.244,2.08,True)
+ s.dim(2.15,3.031,1.45,1.84,True,'0,881');s.dim(.015,1.565,1.70,1.578,True)
  s.text(1.754,3.349,'BANCADA DUPLA',.255);s.text(3.989,3.252,'CLOSET',.262,'a')
  s.line(3.989,3.314,3.989,3.712,'a');s.path([(3.94,3.61),(3.989,3.712),(4.04,3.61)],'a')
- s.write([('Casal lado a lado',['Duas costas inclinadas e dois apoios de nuca.','A banheira ocupa 1,90 × 1,35 m.','A bica fica junto à janela, fora da passagem.','Duas cubas, uma ducha, vaso com porta e EX2.']),('Folgas do estudo',['0,80 m entre a banheira e o vidro.','0,881 m da borda até a bancada.','O box fica com 0,95 × 1,35 m.','Comparar com a alternativa D na folha 07.']),('Montagem',['O casco de 1,35 m excede o vão de 0,80 m','na posição de uso. Estudar giro e entrega','antes de fechar os vãos. Reservar acesso','para sifão, motor e manutenção.']),('Antes de comprar',['Confirmar assentos e volume útil no catálogo.','Calcular laje, carga cheia e dois ocupantes.','Rever água quente, drenagem, instalações','elétricas, impermeabilização e vidro.'])])
+ s.write([('Casal lado a lado',['Duas costas inclinadas e dois apoios de nuca.','A banheira ocupa 1,90 × 1,35 m.','A bica fica junto à janela, fora da passagem.','Duas cubas, uma ducha, vaso com porta e EX2.']),('Folgas do estudo',['1,05 m entre a banheira e o vidro lateral.','0,881 m da borda até a bancada.','Ducha aberta de 1,50 × 1,55 m.','Comparar com a alternativa D na folha 07.']),('Montagem',['O casco de 1,35 m excede o vão de 0,80 m','na posição de uso. Estudar giro e entrega','antes de fechar os vãos. Reservar acesso','para sifão, motor e manutenção.']),('Antes de comprar',['Confirmar assentos e volume útil no catálogo.','Calcular laje, carga cheia e dois ocupantes.','Rever água quente, drenagem, instalações','elétricas, impermeabilização e vidro.'])])
 
 
 def exhaust(s,n):
@@ -597,6 +625,7 @@ def exhaust(s,n):
  if n==1:s.text(x-.49,y,'EX1',.164,'ex')
  else:s.text(x+.356,y,'EX2',.162,'ex')
 def q3():
+ c=True
  s=Sheet('17-Suite-3','Suíte 3 e Social 1','TÉRREO    /    PROPOSTA C',30,(9.384,7.437))
  w=s.wall;tx=s.text;box=s.box
  box(7.1,11.7,4.45,7.75,'base','faf7ef');box(7.1,11.7,7.9,10.05,'base',wet)
@@ -610,7 +639,7 @@ def q3():
  wc(s,8.75,7.924);box(9.858,10.242,9.83,10.022,'l',white);s.oval(10.05,9.618,.367,.514);s.oval(10.05,9.614,.26,.34)
  box(10.49,11.456,7.68,7.726,'d',wood);box(7.404,8.32,10.224,10.27,'d',wood)
  for x in (7.41,11.385):box(x-.26,x+.26,9.14,9.70,'l',white);basin(s,x,9.42)
- for x,sg in [(7.18,1),(11.62,-1)]:spray(s,x,8.41,x+.229*sg);s.line(x+sg*.858,7.939,x+sg*.858,8.881,'v')
+ for x,sg in [(7.18,1),(11.62,-1)]:spray(s,x,8.41,x+.229*sg);s.line(x+sg*(1.025 if c else .858),7.939,x+sg*(1.025 if c else .858),8.881,'v')
  exhaust(s,1)
  tx(8.318,9.111,'SOCIAL 1',.294);tx(10.477,9.074,'BANHO PRIVATIVO',.289)
  tx(8.757,10.623,'SALÃO',.259,'a')
@@ -618,10 +647,10 @@ def q3():
  s.dim(7.1,9.30,10.2,10.812);s.dim(9.45,11.7,10.2,10.812)
  s.dim(4.45,7.75,7.0,6.653,True);s.dim(7.90,10.05,7.0,6.653,True)
  s.dim(7.10,11.70,4.3,4.04)
- s.write([('Uso independente',['O quarto 3 tem acesso privativo ao banho.','A parede do salão fecha o antigo acesso.','A janela atende à suíte 3.']),('Social 1',['Entrada pelo salão. A grelha EX1 fica','no teto. O duto passa sobre os dois','banheiros até a parede exterior.','Compatibilizar com estrutura e esquadrias.']),('Mobiliário',['Cama de solteiro com 0,90 × 1,90 m.','A mesa fica sob a janela do quarto.','Closet aberto, rebocado e pintado de branco.']),('Referências',['As cotas indicam os vãos na alvenaria.','Conferir as passagens após os acabamentos.','Ver folhas 03 e 12 e fotos 28, 29, 39 e 45.'])])
+ s.write([('Uso independente',['O quarto 3 tem acesso privativo ao banho.','A parede do salão fecha o antigo acesso.','Uma cuba e ducha de 1,10 × 1,155 m cada.']),('Social 1',['Entrada pelo salão. A grelha EX1 fica','no teto. O duto passa sobre os dois','banheiros até a parede exterior.','Compatibilizar com estrutura e esquadrias.']),('Mobiliário',['Cama de solteiro com 0,90 × 1,90 m.','A mesa fica sob a janela do quarto.','Closet aberto, rebocado e pintado de branco.']),('Referências',['As cotas indicam os vãos na alvenaria.','Conferir as passagens após os acabamentos.','Ver folhas 03 e 12 e fotos 28, 29, 39 e 45.'])])
 
 if __name__=='__main__':
- site();basement();ground('C');upper('I');roof();ground('A');upper('D');site(True);rede11();corte11();acesso11();interno11(False);interno11(True);banho11();ground('B');interno11(2);q3();book.save()
+ site();basement();ground('C');upper('I');roof();ground('A');upper('D');site(True);rede11();corte11();acesso11();interno11(False);interno11(True);banho11();ground('B');interno11(2);q3();detalhe();book.save()
  (D/'pranchas.json').write_text(json.dumps(index,indent=2,ensure_ascii=False))
  print('PDF, DXF e SVG:',len(index))
 
