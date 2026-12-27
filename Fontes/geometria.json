@@ -157,12 +157,17 @@
     ],
     [
       6567,
-      6854,
+      6758,
+      "Jardim de chuva"
+    ],
+    [
+      6759,
+      7046,
       "Clareira"
     ],
     [
-      6855,
-      7166,
+      7047,
+      7358,
       "Vista do conjunto"
     ]
   ],
@@ -216,10 +221,12 @@
     "47": "Despensa | circulação interna",
     "48": "Lago | dos fundos para a casa",
     "49": "Horta | canteiros e varanda gourmet",
-    "50": "Suíte | uma lâmina de vidro"
+    "50": "Suíte | uma lâmina de vidro",
+    "51": "Jardim de chuva | borda do pomar",
+    "52": "Jardim de chuva | entrada protegida"
   },
   "cenas": {
-    "01": "R13 PRINCIPAL | Social + Suíte 3 | 50 vistas",
+    "01": "R14 PRINCIPAL | Social + Suíte 3 | 52 vistas",
     "02": "Subsolo",
     "03": "Térreo C | social e suíte 3",
     "04": "Mezanino I | banho de casal",
@@ -244,7 +251,9 @@
     "23": "ALT | Ramais | A + D",
     "24": "ALT | B | social único",
     "25": "ALT | Térreo B | planta",
-    "26": "ALT | Ramais | B + I"
+    "26": "ALT | Ramais | B + I",
+    "27": "JC1 | chuva na cota da grelha",
+    "28": "E1 | extravasor e caminho de segurança"
   },
   "lago": [
     [

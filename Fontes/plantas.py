@@ -1,4 +1,4 @@
-"""R13. Gera DXF ASCII R12 em mm, SVG e caderno A3 a partir da mesma geometria."""
+"""R14. Gera DXF ASCII R12 em mm, SVG e caderno A3 a partir da mesma geometria."""
 import math,json,html,unicodedata
 from pathlib import Path
 from math import pi,sin,cos
@@ -8,7 +8,7 @@ from reportlab.lib.units import mm
 D=Path(__file__).resolve().parent
 root=D.parent
 G=json.loads((D/'geometria.json').read_text())
-P=json.loads((D/'R13.json').read_text())
+P=json.loads((D/'R14.json').read_text())
 A=P['agua']
 # camada, cor (SVG e PDF), espessura no papel, cor ACI
 style={
@@ -17,12 +17,13 @@ style={
 'c':('A-COTAS','79533e',.16,32),'n':('A-EIXOS','8a9a91',.16,9),'p':('L-VEGETACAO','729071',.16,94),'z':('L-PERCURSOS','9d8d6c',.19,34),
 'fv':('E-SOLAR','39596b',.19,5),'r':('A-COBERTURA','415356',.26,7),'b':('H-POTAVEL','286aa5',.53,5),'g':('H-PLUVIAL','007662',.49,3),'h':('H-CAPTACAO','ad682d',.42,32)}
 style.update({'ex':('M-EXAUSTAO','65528c',.31,6),'hn':('H-ESGOTO','ab4724',.54,30),'hg':('H-CINZAS','00777a',.46,4),'hv':('H-VENT','80598e',.32,6),'hs':('H-ESPERA','c48326',.36,2)})
+style.update({'ov':('H-EXTRAVASOR','057e81',.50,4),'so':('H-EMERGENCIA','b8592e',.46,30),'jc':('L-JARDIM-CHUVA','557838',.34,3)})
 white='fffefa';warm='f4f0e8'; wet='e4f0ed';garden='eef3e7';wood='e8dccb';water='cae6e9'
 def fmt(n):return ('%.2f'%n).replace('.',',')
 def safe(s):return unicodedata.normalize('NFKD',str(s).replace('×','x').replace('Ø','D').replace('→','>').replace('−','-').replace('•','-').replace('°',' graus')).encode('ascii','ignore').decode()
 def lim(n):return str(round(n,4))
 book=canvas.Canvas(str(root/'Plantas.pdf'),pagesize=(420*mm,297*mm))
-book.setTitle('Casa de sítio  /  Caderno de plantas  R13');book.setAuthor('Casa de sítio • Estudos de arquitetura')
+book.setTitle('Casa de sítio  /  Caderno de plantas  R14');book.setAuthor('Casa de sítio • Estudos de arquitetura')
 def ink(c):return HexColor('#'+c)
 def txt(x,y,msg,size=9,c='253b38',font='Helvetica',align='left'):
     book.setFont(font,size);book.setFillColor(ink(c))
@@ -103,7 +104,7 @@ class Sheet:
     svg=['<svg xmlns="http://www.w3.org/2000/svg" viewBox="%s" role="img" aria-label="%s" stroke-linejoin="round" stroke-linecap="round">'%(' '.join(map(lim,s.vb)),s.name)]
     panel(0,0,420,297,white);panel(308,0,112,297,'f4f4ed')
     txt(14,13,'C A S A    D E    S Í T I O      /      B A H I A',9,'455e51','Helvetica-Bold')
-    txt(296,13,'ESTUDO PRELIMINAR      /      R13',8,'697a71','Helvetica-Bold','right')
+    txt(296,13,'ESTUDO PRELIMINAR      /      R14',8,'697a71','Helvetica-Bold','right')
     txt(14,29,s.name,26,'193f37','Times-Roman')
     txt(296,28,s.sub,10,'a45733','Helvetica-Bold','right');rule(14,35,296,35)
     book.saveState();book.translate(14*mm,(297-38)*mm);book.scale(k*mm,-k*mm);book.translate(-vx,-vy)
@@ -143,7 +144,7 @@ class Sheet:
         d=u*k;panel(61+i*d,278,d,1.4,'1d453a' if i%2==0 else 'b8c8ba')
     txt(61,283,'0',7.6);txt(61+5*d,283,('%g'%(5*u)).replace('.',',')+' m',7.6,align='center')
     txt(147,281,'Cotas em metros   /   DXF 1:1 em milímetros',9)
-    if s.code[:2] not in ('10','11'):
+    if s.code[:2] not in ('10','11','20'):
      txt(295,281,'N',10,'204436','Helvetica-Bold','right')
      for x,y in [(289,275),(287.5,280.2),(290.5,280.2)]:rule(x,y,289,283.3,'224739',.44)
     txt(319,18,'ARQ   /   '+s.code[:2],12,'a45733','Helvetica-Bold')
@@ -439,6 +440,7 @@ def site(waterplan=False):
  for idx,c in [('P1','b'),('C1','g')]:
     x,y,ra,L=A[idx];circ(x,y,ra,c,'dbeaf4' if idx=='P1' else 'd1eae1')
     if not hyd:tx(x,y,idx,.18,c)
+ jardim(s,hyd)
  if not hyd:
     for n,x,y,*_ in G['elementos']:
         if n.startswith('Galinha'):circ(x,y,.138,'a','b09268')
@@ -470,6 +472,8 @@ def site(waterplan=False):
     tx(-6.88,26.221,'P1   /   POTÁVEL',.252,'b');tx(-6.88,28.139,'5.000 L + 1.000 L',.223,'b')
     tx(-6.88,33.844,'C1   /   CHUVA',.252,'g');tx(-6.88,35.697,'20.000 L',.223,'g')
     notes=[('Azul   /   Água potável',['P1 · reserva inferior proposta de 5.000 L.','B1 · recalque para a caixa de 1.000 L.','O boiler de 500 L é de água quente.']),('Verde   /   Água de chuva',['C1 · cisterna proposta de 20.000 L.','Ocre · coleta e tratamento a definir.','B2 · saídas separadas para reposição','do lago e das tilápias, sujeitas à análise','da água para cada finalidade.','B2H · espera fechada para a horta.']),('Premissa do memorial',['210 m² × 100 mm × 0,80 = 16.800 L.','A chuva captada varia com o clima, a área','conectada e as perdas de coleta.']),('Diagrama de intenção',['Sem conexão entre P1 e C1. Não interligar','o lago, o tanque e o sistema sanitário.','Validar qualidade da água, retorno, vazão,','desníveis, escavação e distâncias sanitárias.'])]
+ if hyd:notes[2]=('Quando C1 enche',['E1 conduz a sobra até o jardim JC1.','A grelha S1 marca o limite de acumulação.','O destino após CP2 continua em estudo.','Ver planta e cortes nas ARQ 19 e 20.'])
+ else:notes[1][1].append('JC1 · jardim de chuva na borda do pomar.')
  s.dim(-22,38,-20,-23.136);s.dim(-20,60,38,42.231,True)
  s.write(notes)
 net=json.loads((D/'redes.json').read_text())
@@ -649,8 +653,101 @@ def q3():
  s.dim(7.10,11.70,4.3,4.04)
  s.write([('Uso independente',['O quarto 3 tem acesso privativo ao banho.','A parede do salão fecha o antigo acesso.','Uma cuba e ducha de 1,10 × 1,155 m cada.']),('Social 1',['Entrada pelo salão. A grelha EX1 fica','no teto. O duto passa sobre os dois','banheiros até a parede exterior.','Compatibilizar com estrutura e esquadrias.']),('Mobiliário',['Cama de solteiro com 0,90 × 1,90 m.','A mesa fica sob a janela do quarto.','Closet aberto, rebocado e pintado de branco.']),('Referências',['As cotas indicam os vãos na alvenaria.','Conferir as passagens após os acabamentos.','Ver folhas 03 e 12 e fotos 28, 29, 39 e 45.'])])
 
+
+E=A['excesso']
+J=E['JC1']
+def seta(s,a,b,k,f=.5):
+ x,y=a[:2];u,v=b[:2];ang=math.atan2(v-y,u-x)
+ x+=(u-x)*f;y+=(v-y)*f;d=.30*s.u
+ s.path([(x-d*cos(ang-.55),y-d*sin(ang-.55)),(x,y),(x-d*cos(ang+.55),y-d*sin(ang+.55))],k)
+def jardim(s,hyd,detail=False):
+ x,y=J['centro']
+ for r,k,f in [(J['raios_borda'],'jc','e2edd8'),([v+.5 for v in J['raios_fundo']],'l','d8eded'),(J['raios_fundo'],'n','f4eee0')]:
+    s.oval(x,y,r[0]*2,r[1]*2,k,f)
+ if detail:
+    for i in range(28):
+        u,v=cos(i*pi/14),sin(i*pi/14)
+        s.line(x+3.36*u,y+4.71*v,x+(2.11+i%2*.47)*u,y+(3.46+i%2*.47)*v,'p')
+ if hyd:
+    for name,k in [('E1','ov'),('S1','so')]:
+        pts=E[name];s.path([p[:2] for p in pts],k)
+        for a,b in zip(pts,pts[1:]):seta(s,a,b,k)
+        for a,b,_ in pts[1:] if name=='E1' else pts:s.circ(a,b,.23 if detail else .43,k,white)
+ if not detail:
+    s.text(x,y,'JC1',.192,'jc')
+    if hyd:
+        s.text(-11.5,18.37,'E1',.19,'ov');s.text(-15.64,31.73,'CP2',.17,'so')
+def chuva():
+ s=Sheet('19-Jardim-Chuva','Cisterna e jardim de chuva','PLANTA   /   NÍVEIS PROPOSTOS',100,(-10.2,20.85))
+ t=s.text
+ s.box(-22,3.23,10,31.8,'n','fbfcf7')
+ for n,x,y,*other in G['elementos']:
+    if n.startswith(('Pomar','Bananeira')) and -22<x<-9 and 10<y<30.9:
+        s.circ(x,y,1.48 if n.startswith('Pomar') else .86,'p','e8eddc');s.circ(x,y,.123,'p','89965a')
+ s.box(-11.2,-2.2,18.8,28.8,'p','f1f5e9',True)
+ t(-6.7,23.43,'GRAMADO DE BRINCAR',.28,'jc');t(-6.7,24.06,'Sem grelhas na área de jogo',.225,'jc')
+ for name,k in [('P1','b'),('C1','g')]:
+    x,y,r,L=A[name];s.circ(x,y,r,k,'e4eef5' if k=='b' else 'd8efe5')
+    t(x,y-.22,name,.28,k);t(x,y+.27,f'{L:,} L'.replace(',','.'),.215,k)
+ s.circ(-12.7,16,1.764,'n','f1ebe3');t(-12.7,15.86,'CB1',.28,'a');t(-12.7,16.36,'Independente',.20,'a')
+ jardim(s,True,True)
+ t(-10.2,10.81,'01    /    EXTRAVASÃO POR GRAVIDADE',.302,'t')
+ t(-3.15,15.13,'Saída   −0,46',.245,'ov')
+ t(-7.54,15.79,'E1   /   13,67 m',.25,'ov');t(-6.53,17.83,'CP1   −0,513',.221,'ov')
+ t(-12.88,21.28,'Boca   −0,58',.212,'ov')
+ t(-15.5,24.46,'JC1',.295,'jc');t(-15.5,25.02,'Leito   −0,81',.226,'jc')
+ t(-14.28,27.09,'S1',.241,'so');t(-15.22,29.97,'CP2',.241,'so')
+ s.line(-16.70,30.16,-16.70,30.89,'so',True);t(-16.70,31.26,'Destino a validar',.24,'so')
+ s.dim(-19,-12,19.85,19.20,lab='7,00');s.dim(19.85,29.55,-19,-19.55,True)
+ s.dim(-11.2,-2.2,28.8,29.86)
+ t(-5.81,31.21,'POMAR E CLAREIRA MAIS AO NORTE',.227,'jc')
+ s.write([('01   /   Saída de C1',['O extravasor E1 trabalha por gravidade.','CP1 permite acessar o trecho enterrado.','Na boca, prever tela removível e pedras','para dissipar energia e evitar erosão.']),('02   /   Jardim rebaixado',['JC1 fica entre o pomar e o gramado.','A lâmina azul delimita o nível de S1.','Estudar infiltração e tempo de drenagem.','Preservar fundações, raízes e saneamento.']),('03   /   Chuvas fortes',['S1 recolhe a sobra para a caixa CP2.','CP2 é o limite do desenho. Não é sumidouro.','Confirmar receptor, cotas e autorização.','Prever rota superficial se houver obstrução.']),('04   /   Conferência',['Validar topografia, lençol e separações.','Checar recobrimento e interferências.','O lago, a horta e CB1 ficam fora da linha.','Ver os cortes na prancha 20.'])])
+def perf():
+ s=Sheet('20-Cortes-Chuva','Percurso da água','CORTES LOCAIS   /   COTAS EM METROS',30,(0,3.38))
+ t=s.text
+ t(-2.72,.16,'A    /    SAÍDA DA CISTERNA',.324,'ov')
+ t(2.14,.16,'B    /    CHEGADA AO JARDIM',.324,'ov')
+ def pipe(x,X,y,Y,k='ov'):
+    d=E['diametro_grafico_m'];s.path([(x,y),(X,Y),(X,Y-d),(x,y-d)],k,True,'e1f0ed' if k=='ov' else 'fae9d7')
+    seta(s,(x,y-d/2),(X,Y-d/2),k)
+ z=.98
+ s.box(-4.02,-2.86,z+.46,z+1.32,'l','dcedf0')
+ s.box(-4.02,-2.76,z+.215,z+.29,'m','e1ded1');s.box(-2.86,-2.76,z+.29,z+1.32,'m','e1ded1')
+ s.line(-4.02,z+.15,-.27,z+.15,'jc')
+ pipe(-3.02,-.38,z+.46,z+.483)
+ t(-3.49,z+.77,'C1',.31,'ov');t(-3.49,z+.94,'20.000 L',.23)
+ t(-1.65,z-.042,'Gramado   −0,15',.25,'jc')
+ t(-1.69,z+.72,'E1    /    soleira   −0,46',.26,'ov')
+ t(-1.69,z+.96,'Conferir proteção do tubo',.22,'a')
+ s.line(0,.42,0,2.36,'n',True)
+ s.path([(.30,z+.15),(.92,z+.15),(2.42,z+.60),(3.12,z+.81),(4.03,z+.81),(4.03,2.30),(.30,2.30)],'p',True,'f0eedf')
+ s.path([(2.62,z+.66),(4.03,z+.66),(4.03,z+.81),(3.12,z+.81)],'l',True,water)
+ pipe(.38,2.42,z+.562,z+.58)
+ for i in range(4):s.line(2.42,z+.43+.05*i,2.458,z+.43+.05*i,'ov')
+ for i in range(9):s.circ(2.49+.09*i,z+.597+.025*i,.052,'m',wood)
+ t(1.515,z+.875,'Boca   −0,58',.25,'ov')
+ t(3.337,z+.35,'Grelha   −0,66',.235,'so')
+ s.line(3.58,z+.42,3.58,z+.66,'so')
+ t(3.26,z+1.08,'Leito   −0,81',.235,'a')
+ s.box(-4.03,4.03,2.61,3.23,'n','f4f7f1')
+ t(0,2.82,'C1    −0,46          /          CP1    −0,513          /          JC1    −0,58',.283,'ov')
+ t(0,3.042,'E1   •   queda de 12 cm em 13,67 m de projeção horizontal   •   0,88%   •   trechos intermediários omitidos',.228)
+ t(-2.22,3.67,'C    /    SEÇÃO TRANSVERSAL DE JC1',.32,'jc')
+ y=4.42
+ s.path([(-4.03,y+.15),(-3.5,y+.15),(-1.3,y+.81),(1.3,y+.81),(3.5,y+.15),(4.03,y+.15),(4.03,y+1.46),(-4.03,y+1.46)],'jc',True,'efeddf')
+ s.path([(-1.8,y+.66),(-1.3,y+.81),(1.3,y+.81),(1.8,y+.66)],'l',True,water)
+ s.dim(-3.5,3.5,y+.15,4.139);s.dim(-1.30,1.30,y+.81,5.68)
+ t(-2.62,y+.78,'3,33 H / 1 V',.213,'jc');t(2.68,y+.78,'3,33 H / 1 V',.213,'jc')
+ t(0,y+.42,'15 cm até a grelha de S1',.239,'ov')
+ for x in [-3.17,-2.91,-2.33,-2.16,2.29,2.46,2.88,3.11]:
+    Y=y+.15+(3.5-abs(x))*.30
+    for d in [-.088,-.05,0,.064,.128]:s.line(x,Y,x+d,Y-.26+abs(d),'p')
+ t(0,6.2,'S1    /    fundo do tubo   −1,10          →          CP2   −1,16          /          destino em estudo',.246,'so')
+ t(0,6.49,'Referência   ±0,00 no térreo     •     Cortes independentes     •     Diâmetro gráfico de 150 mm a dimensionar',.211,'a')
+ s.write([('A   /   Cota de partida',['E1 sai de C1 sem depender de bomba.','Checar o nível útil do reservatório e a','cota de chegada da coleta do telhado.','Validar a cobertura rasa junto à saída.']),('B   /   Deságue',['A boca está 8 cm acima da grelha.','A diferença de cotas não garante proteção','contra remanso. Checar perdas, vazões,','nível do receptor e risco de retorno.']),('C   /   Volume geométrico',['Borda de 7,00 × 9,70 m. Leito elíptico','de 2,60 × 5,30 m. Cerca de 2.128 L até','a grelha, antes dos descontos por pedras','e vegetação. Volume útil a confirmar.']),('Saída de emergência',['Trecho S1 até CP2 com cerca de 3,05 m.','O receptor precisa ser definido em campo.','Sem queda disponível, rever a retenção','e a descarga antes da execução.'])])
+
 if __name__=='__main__':
- site();basement();ground('C');upper('I');roof();ground('A');upper('D');site(True);rede11();corte11();acesso11();interno11(False);interno11(True);banho11();ground('B');interno11(2);q3();detalhe();book.save()
+ site();basement();ground('C');upper('I');roof();ground('A');upper('D');site(True);rede11();corte11();acesso11();interno11(False);interno11(True);banho11();ground('B');interno11(2);q3();detalhe();chuva();perf();book.save()
  (D/'pranchas.json').write_text(json.dumps(index,indent=2,ensure_ascii=False))
  print('PDF, DXF e SVG:',len(index))
 

@@ -1,20 +1,21 @@
 # Casa de sítio · Bahia
 
-**R13  /  27 de dezembro de 2026  /  Estudo preliminar**
+**R14  /  27 de dezembro de 2026  /  Estudo preliminar**
 
-Abra [Abrir.html](Abrir.html) na pasta do projeto. A consulta é offline. O arquivo de trabalho é [Casa-Sitio.blend](Casa-Sitio.blend) e o [caderno A3](Plantas.pdf) reúne as 18 folhas. As subpastas R10 e R11 preservam as revisões anteriores.
+Abra [Abrir.html](Abrir.html) na pasta do projeto. A consulta é offline. O arquivo de trabalho é [Casa-Sitio.blend](Casa-Sitio.blend) e o [caderno A3](Plantas.pdf) reúne as 20 folhas. As subpastas R10 e R11 preservam as revisões anteriores.
 
 ## O que mudou
 
 | Tema | Solução ativa | Opção preservada |
 |---|---|---|
+| Chuva | E1 conduz o excesso de C1 até JC1. S1 segue até CP2 | [R13](https://github.com/filiperochalopes/projeto-casa/tree/8335e657d1c23a8037b00391b4481c4b7f7fb094) antes do jardim |
 | Térreo | C · Social 1 para o salão e banho privativo no quarto 3 | A · dois sociais pelo salão. B · um social ampliado |
 | Suíte master | I · banheira de casal, duas cubas, uma ducha e vaso com porta e exaustão | D · duas duchas opostas, sem banheira |
 | Entrada | Duas folhas curvas de madeira, ferragens escuras, dois pilares de pedra e duas lanternas. Vão aberto acima do portão | Solução única |
 | Jardim | Três ciprestes à direita, clareira circular, área livre para brincar | Situação anterior no arquivo-base v9 |
 | Produção | Tilápias nos fundos, próximas das bananeiras e do galinheiro | Local anterior liberado para o gramado |
 | Água | Duas reservas inferiores e duas bombas independentes | A v9 só indicava a tampa da cisterna pluvial |
-| Navegação | 50 câmeras fixas e uma de percurso, com 33 trechos | As versões anteriores estão nas pastas de histórico |
+| Navegação | 52 câmeras fixas e uma de percurso, com 34 trechos | As versões anteriores estão nas pastas de histórico |
 
 ## Plantas e orientação
 
@@ -38,12 +39,14 @@ Abra [Abrir.html](Abrir.html) na pasta do projeto. A consulta é offline. O arqu
 | 16 | Ramais da casa | [DXF](CAD/16-Ramais-BI.dxf) · [SVG](Plantas/16-Ramais-BI.svg) |
 | 17 | Suíte 3 e Social 1 | [DXF](CAD/17-Suite-3.dxf) · [SVG](Plantas/17-Suite-3.svg) |
 | 18 | Cozinha e despensa | [DXF](CAD/18-Despensa.dxf) · [SVG](Plantas/18-Despensa.svg) |
+| 19 | Cisterna e jardim de chuva | [DXF](CAD/19-Jardim-Chuva.dxf) · [SVG](Plantas/19-Jardim-Chuva.svg) |
+| 20 | Percurso da água | [DXF](CAD/20-Cortes-Chuva.dxf) · [SVG](Plantas/20-Cortes-Chuva.svg) |
 
 - Terreno de 60 × 80 m, com 4.800 m². Norte na parte inferior da planta, na rua. Leste à esquerda de quem entra. A referência (0,0) é o canto interno sudeste da casa.
 - O desenho adota X crescente para oeste e Y crescente para norte, para baixo na tela. Blender usa (X, −Y, Z) em metros. DXF usa (1.000 × X, −1.000 × Y) em milímetros. As plantas em coordenadas do lote têm a mesma origem. Os detalhes de corte e elevação das folhas 10 e 11 usam eixos locais.
 - DXF ASCII R12 em escala real. Se o leitor pedir unidade, selecione milímetros. A frente mede 60.000 unidades. Cotas grafadas em metros com linhas e textos independentes, sem vínculo automático. Acentos simplificados no DXF para compatibilidade. Use o PDF em A3 a 100% para conferir a escala gráfica.
-- Os desenhos são uma reconstituição vetorial da geometria e das medidas do estudo. Esquadrias, mobiliário, símbolos, folgas e giros de portas requerem conferência. As folhas 01 e 08 usam 1:400. A folha 05 usa 1:125, a 09 usa 1:200, as folhas 10 e 11 usam 1:50, as folhas 14 e 18 usam 1:25 e a 17 usa 1:30. As demais usam 1:100.
-- As camadas M-EXAUSTAO, A-PAREDES, A-PORTAS, A-VIDROS, A-MOBILIARIO, A-LOUCAS, A-AMBIENTES, A-COTAS, L-VEGETACAO, H-POTAVEL, H-PLUVIAL, H-ESGOTO, H-CINZAS, H-VENT e H-ESPERA permitem alterações separadas. Sobreponha 03 e 06 ou 04 e 07 sem mover a origem.
+- Os desenhos são uma reconstituição vetorial da geometria e das medidas do estudo. Esquadrias, mobiliário, símbolos, folgas e giros de portas requerem conferência. As folhas 01 e 08 usam 1:400. A folha 05 usa 1:125, a 09 usa 1:200, as folhas 10 e 11 usam 1:50, as folhas 14 e 18 usam 1:25 e as folhas 17 e 20 usam 1:30. As demais usam 1:100.
+- As camadas M-EXAUSTAO, A-PAREDES, A-PORTAS, A-VIDROS, A-MOBILIARIO, A-LOUCAS, A-AMBIENTES, A-COTAS, L-VEGETACAO, H-POTAVEL, H-PLUVIAL, H-EXTRAVASOR, H-EMERGENCIA, L-JARDIM-CHUVA, H-ESGOTO, H-CINZAS, H-VENT e H-ESPERA permitem alterações separadas. Sobreponha 03 e 06 ou 04 e 07 sem mover a origem.
 
 ## Ambientes e escala
 
@@ -89,12 +92,41 @@ A banheira de casal cabe em planta, com os dois assentos lado a lado. Ver folha 
 
 Referências de projeto — [ventilação natural, DOE](https://bsesc.energy.gov/energy-basics/natural-ventilation-and-cooling), [sombreamento, YourHome](https://www.yourhome.gov.au/passive-design/shading), [umidade em subsolos, Universidade de Minnesota](https://extension.umn.edu/garden-and-home/home-maintenance/caring-for-a-home/moisture-in-basements-causes-and-solutions), [monóxido de carbono, EPA](https://www.epa.gov/indoor-air-quality-iaq/carbon-monoxides-impact-indoor-air-quality) e [acústica, Associação Brasileira do Drywall](https://drywall.org.br/acustica/).
 
-### Aproveitamento da chuva e da sobra
+## Água de chuva e extravasão
 
-- **Modelado na R13** — B2H é uma derivação fechada e tampada da rede pluvial B2 perto da horta. Ver [folha 08](Plantas.pdf#page=8) e [vista dos canteiros](Perspectivas/F49.jpg). B1 e as prumadas de distribuição seguem a lateral da escada. Reservar uma faixa técnica com inspeção e verificar passagens antes de executar a estrutura.
+- **Modelado na R14** — B2H é uma derivação fechada e tampada da rede pluvial B2 perto da horta. Ver [folha 08](Plantas.pdf#page=8) e [vista dos canteiros](Perspectivas/F49.jpg). B1 e as prumadas de distribuição seguem a lateral da escada. Reservar uma faixa técnica com inspeção e verificar passagens antes de executar a estrutura.
 - **Proposta** — na entrada de C1, prever tela de folhas, descarte da primeira água dimensionado para o telhado, retenção de sedimentos e reservatório fechado, com ventilação e extravasor telados. Filtrar antes do gotejamento para proteger os emissores. Analisar e tratar para o uso previsto. Até validar a qualidade, usar água potável nas hortaliças comestíveis. O jardim de chuva e o filtro de sedimentos não desinfetam a água.
-- **Excesso por gravidade** — estudar um jardim de chuva com vegetação ornamental, entrada que dissipe a corrente e saída de emergência para uma drenagem segura. Verificar topografia, infiltração, lençol e distâncias ao arrimo, ao poço inglês, ao TEvap e às águas de cultivo. Evitar empoçamento junto à casa. Se o solo não infiltrar, dimensionar retenção e saída controlada. A posição, o volume, o descarte inicial e o jardim dependem desses dados. Não estão dimensionados nem modelados.
-- **Exemplo sem consumo** — com 10.000 L iniciais em C1 e entrada efetiva de 16.800 L, sobram 6.800 L para o extravasor. O volume de um evento não define a vazão de pico. A calculadora do site permite variar chuva e ocupação inicial.
+
+### Quando a cisterna enche
+
+A [planta 19](Plantas.pdf#page=19) mostra o trajeto proposto. Os [cortes 20](Plantas.pdf#page=20) usam o piso térreo como referência 0,00 m. O [corte 3D](Perspectivas/S28.jpg) destaca a rede, sem conexão com o lago do escritório, o tanque de criação, a horta ou o esgoto.
+
+| Trecho | Cota em metros | Função prevista |
+|---|---|---|
+| C1 → E1 | −0,46 | O excesso da cisterna de 20.000 L sai por gravidade, independente de B2. Confirmar volume útil na cota de partida |
+| CP1 | −0,513 | Caixa de inspeção com tampa, fora do campo de brincar. Uma parte do tubo passa enterrada sob o canto do gramado |
+| Entrada em JC1 | −0,58 | Fim de E1 com tela removível e leito de pedras. Queda total de 12 cm em 13,67 m de projeção, cerca de 0,88% |
+| JC1 | −0,15 na borda e −0,81 no fundo | Jardim ornamental rebaixado entre o gramado e a fileira de árvores. A clareira permanece livre |
+| Grelha S1 | −0,66 | A lâmina de referência tem 15 cm. A diferença de 8 cm até a boca não assegura descarga livre sob chuva intensa |
+| S1 → CP2 | −1,10 a −1,16 | Trecho secundário de 3,05 m até a caixa de inspeção. As cotas dos tubos são as do fundo interno |
+
+Compare o [leito seco](Perspectivas/F51.jpg), a [lâmina até a grelha](Perspectivas/S27.jpg) e a [boca de E1](Perspectivas/F52.jpg). A água ilustrada é uma hipótese estática. O jardim foi pensado para secar entre chuvas. Seu desempenho depende do solo.
+
+**Limite do estudo.** CP2 marca o último ponto desenhado. A caixa não absorve o excedente. Sem uma saída dimensionada e desimpedida, o nível pode subir acima da grelha, represar a tubulação e transbordar pela borda. O desenho ainda não protege a casa contra esse cenário. Não executar o sistema com término em CP2.
+
+### Balanço ilustrativo
+
+- Área de 210 m² e rendimento de 80% dão 168 L por milímetro de chuva. Com 100 mm e 10.000 L iniciais, entram 16.800 L e sobram **6.800 L** em C1 para E1.
+- A borda elíptica do jardim mede 7,00 × 9,70 m. O fundo mede 2,60 × 5,30 m. Até S1, os dois semieixos aumentam linearmente em 0,50 m. Integrando a área das elipses ao longo de 0,15 m, obtém-se **2.128 L brutos** após arredondamento. As pedras e plantas reduzem o espaço livre.
+- Com o jardim inicialmente seco e sem infiltração, restariam **4.672 L** a encaminhar. A estimativa desconsidera chuva direta sobre o jardim, escoamento do terreno, consumo e vazão durante o evento. Não dimensiona o pico nem prevê o volume real descarregado.
+
+### Antes da obra
+
+1. Levantar cotas de telhado, reservatório, grelhas e terreno até um receptor permitido. Conferir remanso, retorno, nível da água subterrânea, afastamentos das fundações e do saneamento e estabilidade da escavação.
+2. Testar infiltração e tempo de esvaziamento. Dimensionar o conjunto pela chuva local, inclusive grelha, telas, saída final e caminho superficial de emergência se o tubo entupir. Se não houver queda, rever a posição e estudar retenção adicional com descarga controlada em destino autorizado.
+3. A representação de 150 mm é gráfica. Conferir recobrimento raso na saída, proteção mecânica, acesso para limpeza e segurança das tampas e taludes junto ao gramado. Inspecionar telas, grelha e erosão depois de chuvas fortes.
+
+Referências de concepção — [local e extravasão do jardim, UConn](https://rgapp.nemo.uconn.edu/pages/design) e [proteção do reservatório, Snohomish County](https://www.snohomishcountywa.gov/6967/Rainwater-Collection-Systems). Confirmar os critérios locais com o responsável técnico.
 
 Fontes — [coleção de chuva, CDC](https://www.cdc.gov/drinking-water/about/collecting-rainwater-and-your-health-an-overview.html) e [jardins de chuva, Universidade de Minnesota](https://extension.umn.edu/garden-and-home/yard-and-garden/lawns-and-landscapes-in-minnesota/rain-gardens).
 
@@ -150,11 +182,11 @@ Cotas e espessuras são hipóteses para visualização. Dimensionar capacidade d
 
 ## Como navegar no Blender
 
-A cena 01 abre no quadro 45, na entrada do banho privativo da suíte 3. A cena 03 mostra a planta padrão. As cenas 24 e 25 são a alternativa B. Veja o banho master em F17 e F50, a escada em F41, a despensa em F47, o lago em F48 e a horta em F49. Se necessário, use o menu **View → Cameras → Active Camera** ou o zero do teclado numérico. As setas mudam o quadro. A cena 01 é um índice de tomadas independentes. A cena 08 tem apenas uma câmera com movimento contínuo dentro de cada trecho. Use a linha do tempo para parar e observar detalhes. Entre ambientes distantes há cortes, sem atravessar paredes. Nenhum vídeo foi exportado.
+A cena 01 abre no quadro 45, na entrada do banho privativo da suíte 3. A cena 03 mostra a planta padrão. As cenas 24 e 25 são a alternativa B. Veja o banho master em F17 e F50, a escada em F41, a despensa em F47, o lago em F48 e a horta em F49. F51 e F52 mostram o jardim. As cenas 27 e 28 mostram a lâmina de referência e o corte do sistema. Se necessário, use o menu **View → Cameras → Active Camera** ou o zero do teclado numérico. As setas mudam o quadro. A cena 01 é um índice de tomadas independentes. A cena 08 tem apenas uma câmera com movimento contínuo dentro de cada trecho. Use a linha do tempo para parar e observar detalhes. Entre ambientes distantes há cortes, sem atravessar paredes. Nenhum vídeo foi exportado.
 
 | Cena | Conteúdo |
 |---|---|
-| 01 | R13 PRINCIPAL · Social + Suíte 3 · 50 vistas |
+| 01 | R14 PRINCIPAL · Social + Suíte 3 · 52 vistas |
 | 02 | Subsolo |
 | 03 | Térreo C · social e suíte 3 |
 | 04 | Mezanino I · banho de casal |
@@ -180,6 +212,8 @@ A cena 01 abre no quadro 45, na entrada do banho privativo da suíte 3. A cena 0
 | 24 | ALT · B · social único |
 | 25 | ALT · Térreo B · planta |
 | 26 | ALT · Ramais · B + I |
+| 27 | JC1 · chuva na cota da grelha |
+| 28 | E1 · extravasor e caminho de segurança |
 
 ### Percurso manual · cena 08
 
@@ -216,8 +250,9 @@ A cena 01 abre no quadro 45, na entrada do banho privativo da suíte 3. A cena 0
 | 5991–6182 | O galinheiro |
 | 6183–6374 | O piquete das cabras |
 | 6375–6566 | Gramado |
-| 6567–6854 | Clareira |
-| 6855–7166 | Vista do conjunto |
+| 6567–6758 | Jardim de chuva |
+| 6759–7046 | Clareira |
+| 7047–7358 | Vista do conjunto |
 
 ### Catálogo de imagens
 
@@ -275,6 +310,8 @@ Os códigos F indicam o quadro da cena 01. Os códigos S indicam a cena correspo
 | F48 | Lago · dos fundos para a casa | [Blender](Perspectivas/F48.jpg) · [Estudo](Estudos/Lago.png) |
 | F49 | Horta · canteiros e varanda gourmet | [Blender](Perspectivas/F49.jpg) · [Estudo](Estudos/Horta.png) |
 | F50 | Suíte · uma lâmina de vidro | [Blender](Perspectivas/F50.jpg) |
+| F51 | Jardim de chuva · borda do pomar | [Blender](Perspectivas/F51.jpg) |
+| F52 | Jardim de chuva · entrada protegida | [Blender](Perspectivas/F52.jpg) |
 | S02 | Subsolo | [Blender](Perspectivas/S02.jpg) |
 | S03 | Térreo C · social e suíte 3 | [Blender](Perspectivas/S03.jpg) |
 | S04 | Mezanino I · banho de casal | [Blender](Perspectivas/S04.jpg) |
@@ -299,6 +336,8 @@ Os códigos F indicam o quadro da cena 01. Os códigos S indicam a cena correspo
 | S24 | ALT · B · social único | [Blender](Perspectivas/S24.jpg) |
 | S25 | ALT · Térreo B · planta | [Blender](Perspectivas/S25.jpg) |
 | S26 | ALT · Ramais · B + I | [Blender](Perspectivas/S26.jpg) |
+| S27 | JC1 · chuva na cota da grelha | [Blender](Perspectivas/S27.jpg) |
+| S28 | E1 · extravasor e caminho de segurança | [Blender](Perspectivas/S28.jpg) |
 
 ## Histórico e manutenção
 
@@ -307,12 +346,12 @@ Os códigos F indicam o quadro da cena 01. Os códigos S indicam a cena correspo
 
 - [R11](R11/Abrir-R11.html) conserva a configuração com social único e a banheira de casal. A [R10](R10/Abrir.html) preserva a versão anterior. O [memorial de origem](R11/Fontes/Base/Memorial-original.html) está junto da base v9.
 - Mantenha os arquivos atuais na raiz da pasta. Para alterações, confira primeiro a opção C + I. As cenas de alternativa compartilham objetos com o modelo principal. Para editar apenas uma variante, duplique a geometria específica antes de modificá-la.
-- [R13.json](Fontes/R13.json) registra as medidas de estudo. [geometria.json](Fontes/geometria.json) registra as vistas, cenas e trechos. O [script de revisão](Fontes/revisao13.py) reproduz a mudança de R12 para R13 no Blender 5.2.5. Os componentes paramétricos e os desenhos compartilham algumas medidas. Uma edição manual do arquivo Blender exige atualizar os desenhos e as vistas correspondentes.
-- [plantas.py](Fontes/plantas.py) recompõe PDF, DXF, SVG e o índice das folhas com Python e ReportLab. [guia.py](Fontes/guia.py) lê os desenhos e [modelo.html](Fontes/modelo.html) e gera o memorial e o site. Use os comandos a partir da raiz. O primeiro comando prepara uma árvore separada da R12. O segundo gera uma cópia em Recriacao13, sem substituir o Blender de trabalho. O parâmetro --fotos refaz as perspectivas nessa cópia em equipamento com Metal. Os outros dois comandos atualizam os documentos da raiz.
+- [R14.json](Fontes/R14.json) registra as medidas de estudo. [geometria.json](Fontes/geometria.json) registra as vistas, cenas e trechos. O [script de revisão](Fontes/revisao14.py) reproduz a mudança de R13 para R14 no Blender 5.2.5. Os componentes paramétricos e os desenhos compartilham algumas medidas. Uma edição manual do arquivo Blender exige atualizar os desenhos e as vistas correspondentes.
+- [plantas.py](Fontes/plantas.py) recompõe PDF, DXF, SVG e o índice das folhas com Python e ReportLab. [guia.py](Fontes/guia.py) lê os desenhos e [modelo.html](Fontes/modelo.html) e gera o memorial e o site. Use os comandos a partir da raiz. O primeiro comando prepara uma árvore separada da R13. O segundo gera uma cópia em Recriacao14, sem substituir o Blender de trabalho. O parâmetro --fotos refaz as perspectivas nessa cópia em equipamento com Metal. Os outros dois comandos atualizam os documentos da raiz.
 
 ~~~
-git worktree add --detach ../referencia-r12 44eb121
-/Applications/Blender.app/Contents/MacOS/Blender -b --factory-startup ../referencia-r12/Casa-Sitio.blend -P Fontes/revisao13.py -- --fotos
+git worktree add --detach ../referencia-r13 8335e65
+/Applications/Blender.app/Contents/MacOS/Blender -b --factory-startup ../referencia-r13/Casa-Sitio.blend -P Fontes/revisao14.py -- --fotos
 # Depois de conferir e incorporar o modelo, as perspectivas e a geometria
 python3 Fontes/plantas.py
 python3 Fontes/guia.py

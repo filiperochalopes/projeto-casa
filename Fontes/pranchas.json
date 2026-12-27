@@ -18,7 +18,8 @@
           "Clareira de 6,40 m de diâmetro.",
           "Chafariz, banco de 2 m e árvore de sombra.",
           "Gramado de brincar com traves removíveis.",
-          "Limite tracejado sem cerca física."
+          "Limite tracejado sem cerca física.",
+          "JC1 · jardim de chuva na borda do pomar."
         ]
       ],
       [
@@ -302,11 +303,12 @@
         ]
       ],
       [
-        "Premissa do memorial",
+        "Quando C1 enche",
         [
-          "210 m² × 100 mm × 0,80 = 16.800 L.",
-          "A chuva captada varia com o clima, a área",
-          "conectada e as perdas de coleta."
+          "E1 conduz a sobra até o jardim JC1.",
+          "A grelha S1 marca o limite de acumulação.",
+          "O destino após CP2 continua em estudo.",
+          "Ver planta e cortes nas ARQ 19 e 20."
         ]
       ],
       [
@@ -730,6 +732,92 @@
           "O limite do quarto permanece em seu eixo.",
           "A passagem lateral atende a varanda.",
           "Conferir obra, rodapés e eletrodomésticos."
+        ]
+      ]
+    ]
+  ],
+  [
+    "19-Jardim-Chuva",
+    "Cisterna e jardim de chuva",
+    "PLANTA   /   NÍVEIS PROPOSTOS",
+    [
+      [
+        "01   /   Saída de C1",
+        [
+          "O extravasor E1 trabalha por gravidade.",
+          "CP1 permite acessar o trecho enterrado.",
+          "Na boca, prever tela removível e pedras",
+          "para dissipar energia e evitar erosão."
+        ]
+      ],
+      [
+        "02   /   Jardim rebaixado",
+        [
+          "JC1 fica entre o pomar e o gramado.",
+          "A lâmina azul delimita o nível de S1.",
+          "Estudar infiltração e tempo de drenagem.",
+          "Preservar fundações, raízes e saneamento."
+        ]
+      ],
+      [
+        "03   /   Chuvas fortes",
+        [
+          "S1 recolhe a sobra para a caixa CP2.",
+          "CP2 é o limite do desenho. Não é sumidouro.",
+          "Confirmar receptor, cotas e autorização.",
+          "Prever rota superficial se houver obstrução."
+        ]
+      ],
+      [
+        "04   /   Conferência",
+        [
+          "Validar topografia, lençol e separações.",
+          "Checar recobrimento e interferências.",
+          "O lago, a horta e CB1 ficam fora da linha.",
+          "Ver os cortes na prancha 20."
+        ]
+      ]
+    ]
+  ],
+  [
+    "20-Cortes-Chuva",
+    "Percurso da água",
+    "CORTES LOCAIS   /   COTAS EM METROS",
+    [
+      [
+        "A   /   Cota de partida",
+        [
+          "E1 sai de C1 sem depender de bomba.",
+          "Checar o nível útil do reservatório e a",
+          "cota de chegada da coleta do telhado.",
+          "Validar a cobertura rasa junto à saída."
+        ]
+      ],
+      [
+        "B   /   Deságue",
+        [
+          "A boca está 8 cm acima da grelha.",
+          "A diferença de cotas não garante proteção",
+          "contra remanso. Checar perdas, vazões,",
+          "nível do receptor e risco de retorno."
+        ]
+      ],
+      [
+        "C   /   Volume geométrico",
+        [
+          "Borda de 7,00 × 9,70 m. Leito elíptico",
+          "de 2,60 × 5,30 m. Cerca de 2.128 L até",
+          "a grelha, antes dos descontos por pedras",
+          "e vegetação. Volume útil a confirmar."
+        ]
+      ],
+      [
+        "Saída de emergência",
+        [
+          "Trecho S1 até CP2 com cerca de 3,05 m.",
+          "O receptor precisa ser definido em campo.",
+          "Sem queda disponível, rever a retenção",
+          "e a descarga antes da execução."
         ]
       ]
     ]
