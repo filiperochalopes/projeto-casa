@@ -57,6 +57,7 @@
       [
         "Área de trabalho",
         [
+          "Banho de apoio de 4,20 m². Ver folha 40.",
           "Mesa lateral de 2,20 m com três telas.",
           "Visor livre de 3,60 × 1,40 m.",
           "Carpete modular sobre base seca.",
@@ -340,6 +341,7 @@
       [
         "Vasos sanitários",
         [
+          "EN e EC do subsolo na folha 40.",
           "Ocre · rede exclusiva dos vasos.",
           "O trecho externo passa por cinco caixas",
           "de inspeção e entra na galeria do TEvap.",
@@ -1592,42 +1594,170 @@
     "PLANEJAMENTO   •   SEM ESCALA",
     [
       [
-        "01   /   Escavadeira",
+        "01   /   Morar primeiro",
         [
-          "Priorizar o que ficará inacessível.",
-          "Prever travessias sob lajes e acessos.",
-          "Abrir lago completo ou cisternas somente",
-          "com contenção, instalação e proteção",
-          "contratadas. Comparar a remobilização."
+          "Confirmar uso e licença parcial antes da obra.",
+          "Prever verba até um estado protegido.",
+          "Cotar também o caminho direto ao térreo."
         ]
       ],
       [
-        "02   /   Água de chuva",
+        "02   /   Exposição à chuva",
         [
-          "Prever drenagem provisória desde o início.",
-          "Calhas precisam de destino já na etapa 05.",
-          "G e R não têm descarga pública liberada.",
-          "Se B3 for necessária, antecipar alarme,",
-          "alimentação de reserva e comissionamento."
+          "A laje será cobertura durante a primeira pausa.",
+          "Resolver caimentos, ralos, extravasor,",
+          "arremates, proteção e acesso pela escada.",
+          "Testar antes de ocupar."
         ]
       ],
       [
-        "03   /   Caixa superior",
+        "03   /   Aço e torre",
         [
-          "Apoio e acesso estrutural na etapa 04.",
-          "Içar antes de fechar se o vão exigir.",
-          "Ligar e encher após liberação e ensaios.",
-          "Não confundir estrutura com equipamento."
+          "Preferir bases protegidas na pausa longa.",
+          "Pórticos somente travados por projeto.",
+          "Verificar necessidade de diafragma do piso.",
+          "Prever 1.000 L, boiler e placas no cálculo."
         ]
       ],
       [
-        "04   /   Adiar com cuidado",
+        "04   /   Retomar a obra",
         [
-          "Deixar o lago seco se faltar orçamento.",
-          "Proteger o visor e verificar o empuxo.",
-          "Não adiar guarda-corpos, saneamento,",
-          "proteção elétrica ou passagem segura.",
-          "Marcos dependem do responsável técnico."
+          "Prever saída da família nas fases de risco.",
+          "Orçar uma segunda mudança e estadia.",
+          "Só retornar com liberação técnica.",
+          "Consulte a sequência ilustrada no site."
+        ]
+      ]
+    ]
+  ],
+  [
+    "39-Moradia",
+    "Morar no subsolo",
+    "FASE 04   /   SUJEITA A APROVAÇÃO",
+    [
+      [
+        "Uma mudança provisória",
+        [
+          "O depósito recebe o quarto e a oficina,",
+          "a sala, a copa e a lavagem. Armários soltos.",
+          "Casal e bicama aberta. Confirmar lotação.",
+          "O escritório não entra como dormitório."
+        ]
+      ],
+      [
+        "Banho permanente",
+        [
+          "1,75 × 2,40 m entre faces de alvenaria.",
+          "Porta de correr pelo lado da antiga oficina.",
+          "Ducha aberta com uma folha fixa de vidro.",
+          "Recalques distintos na folha 40."
+        ]
+      ],
+      [
+        "Acesso protegido",
+        [
+          "Entrada pela caixa de escada coberta.",
+          "Vedar o vão da garagem até a laje.",
+          "Ar independente. Avaliar incêndio, CO,",
+          "fuga, acessibilidade, luz e ventilação.",
+          "O poço de 80 cm pode exigir ampliação."
+        ]
+      ],
+      [
+        "Condição de mudança",
+        [
+          "Exigir aprovação de uso residencial e parcial.",
+          "Testar drenagem, esgoto, energia e laje.",
+          "Desocupar antes de içar ou montar acima.",
+          "Sem liberação, morar apenas no térreo."
+        ]
+      ]
+    ]
+  ],
+  [
+    "40-Apoio",
+    "Banho e instalações",
+    "SUBSOLO   /   TRAÇADOS PARA ESTUDO",
+    [
+      [
+        "Recalque independente",
+        [
+          "Piso a -2,95 m. CI 01 a -0,677 m.",
+          "O esgoto do subsolo precisa vencer a cota.",
+          "EN recebe somente o vaso. EC recebe ducha,",
+          "lavatório, lavagem e pia após caixa de gordura.",
+          "Validar a solução e os destinos antes da obra."
+        ]
+      ],
+      [
+        "Água, ar e segurança",
+        [
+          "Azul indica água fria. Prever P1 com pressão",
+          "própria até a torre operar e aquecimento.",
+          "Violeta indica o exaustor do banheiro.",
+          "Ventilar o esgoto em dutos independentes.",
+          "Compatibilizar tomadas de ar e fundações."
+        ]
+      ],
+      [
+        "Energia da fase 04",
+        [
+          "Dimensionar proteção e reserva de EN e EC,",
+          "alarme de nível alto e falha de energia.",
+          "Separar copa, lavadora, banho e ventilação.",
+          "Não incluídos no quadro inicial de 36 circuitos."
+        ]
+      ],
+      [
+        "Operação",
+        [
+          "Vedar e proteger as tampas. Garantir acesso.",
+          "Prever retenção e ponto de alívio adequado.",
+          "Suspender uso se o recalque falhar.",
+          "Volumes e traçados são indicativos."
+        ]
+      ]
+    ]
+  ],
+  [
+    "41-Crescimento",
+    "A casa por etapas",
+    "CORTES ESQUEMÁTICOS   /   SEM ESCALA",
+    [
+      [
+        "Como ler",
+        [
+          "Os desenhos mostram os volumes em corte.",
+          "Terra, escoramentos e instalações foram",
+          "omitidos para facilitar a comparação.",
+          "Não usar o esquema para locar peças."
+        ]
+      ],
+      [
+        "Quando morar",
+        [
+          "04 depende da autorização de uso, do",
+          "isolamento da garagem e de todos os testes.",
+          "Acesso pelo topo da escada, protegido da chuva.",
+          "Ver as folhas 39 e 40."
+        ]
+      ],
+      [
+        "Quando sair",
+        [
+          "Desocupar antes de içar peças, montar os",
+          "pórticos ou intervir na proteção da moradia.",
+          "Prever isolamento e estadia fora.",
+          "Reabrir só após vistoria e liberação."
+        ]
+      ],
+      [
+        "Quando completar",
+        [
+          "06 prioriza o térreo. Reservar os apoios do",
+          "mezanino desde a fundação. O engenheiro",
+          "define quando executar o steel deck.",
+          "08 completa lago, produção e paisagismo."
         ]
       ]
     ]

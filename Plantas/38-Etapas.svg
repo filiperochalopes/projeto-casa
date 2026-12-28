@@ -9,7 +9,7 @@
 <text data-l="t" transform="translate(5.326 2.86) rotate(0)" y="0.1028"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.307" fill="#1c3936">Projetos e sondagem</text>
 <text data-l="t" transform="translate(14.04 2.603) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.25" fill="#1c3936">Estudar solo, drenagem, preços e licenças.</text>
 <text data-l="a" transform="translate(14.04 3.117) rotate(0)" y="0.0807"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.241" fill="#7a4d37">Fechar cotas e passagens antes de cavar.</text>
-<text data-l="t" transform="translate(23.34 2.603) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.25" fill="#1c3936">Orçamento até a casa protegida.</text>
+<text data-l="t" transform="translate(23.34 2.603) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.25" fill="#1c3936">Validar o uso do subsolo para morar.</text>
 <text data-l="a" transform="translate(23.34 3.117) rotate(0)" y="0.0807"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.241" fill="#7a4d37">A   /   Pausa antes de abrir o terreno.</text>
 <path d="M1.99 2.133 L1.99 3.587" data-l="n" stroke="#8a9a91" stroke-width="0.016" fill="none" />
 <path d="M8.95 2.133 L8.95 3.587" data-l="n" stroke="#8a9a91" stroke-width="0.016" fill="none" />
@@ -34,30 +34,30 @@
 <path d="M1.99 6.755 L1.99 8.209" data-l="n" stroke="#8a9a91" stroke-width="0.016" fill="none" />
 <path d="M8.95 6.755 L8.95 8.209" data-l="n" stroke="#8a9a91" stroke-width="0.016" fill="none" />
 <path d="M18.83 6.755 L18.83 8.209" data-l="n" stroke="#8a9a91" stroke-width="0.016" fill="none" />
-<path d="M0.19 8.763 L27.84 8.763 L27.84 10.823 L0.19 10.823 Z" data-l="base" stroke="#bdb7a7" stroke-width="0.015" fill="#fffefa" />
+<path d="M0.19 8.763 L27.84 8.763 L27.84 10.823 L0.19 10.823 Z" data-l="base" stroke="#bdb7a7" stroke-width="0.015" fill="#e4eee5" />
 <text data-l="a" transform="translate(1.08 9.793) rotate(0)" y="0.136"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.406" fill="#7a4d37">04</text>
-<text data-l="t" transform="translate(5.326 9.793) rotate(0)" y="0.1028"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.307" fill="#1c3936">Estrutura completa</text>
-<text data-l="t" transform="translate(14.04 9.536) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.25" fill="#1c3936">Pórticos, mezanino, escada e torre.</text>
-<text data-l="a" transform="translate(14.04 10.05) rotate(0)" y="0.0807"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.241" fill="#7a4d37">Dimensionar apoio da caixa e do boiler.</text>
-<text data-l="t" transform="translate(23.34 9.536) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.25" fill="#1c3936">Incluir cobertura e placas futuras.</text>
-<text data-l="a" transform="translate(23.34 10.05) rotate(0)" y="0.0807"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.241" fill="#7a4d37">Verificar como içar os reservatórios.</text>
+<text data-l="t" transform="translate(5.326 9.793) rotate(0)" y="0.1028"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.307" fill="#1c3936">Subsolo para morar</text>
+<text data-l="t" transform="translate(14.04 9.536) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.25" fill="#1c3936">Banho, quarto, copa, escada e proteção.</text>
+<text data-l="a" transform="translate(14.04 10.05) rotate(0)" y="0.0807"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.241" fill="#7a4d37">Reservação, quadros e esgoto em serviço.</text>
+<text data-l="t" transform="translate(23.34 9.536) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.25" fill="#1c3936">Apenas com testes e aprovação local.</text>
+<text data-l="a" transform="translate(23.34 10.05) rotate(0)" y="0.0807"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.241" fill="#7a4d37">B   /   Pausa se a moradia for liberada.</text>
 <path d="M1.99 9.066 L1.99 10.52" data-l="n" stroke="#8a9a91" stroke-width="0.016" fill="none" />
 <path d="M8.95 9.066 L8.95 10.52" data-l="n" stroke="#8a9a91" stroke-width="0.016" fill="none" />
 <path d="M18.83 9.066 L18.83 10.52" data-l="n" stroke="#8a9a91" stroke-width="0.016" fill="none" />
-<path d="M0.19 11.074 L27.84 11.074 L27.84 13.134 L0.19 13.134 Z" data-l="base" stroke="#bdb7a7" stroke-width="0.015" fill="#e4eee5" />
+<path d="M0.19 11.074 L27.84 11.074 L27.84 13.134 L0.19 13.134 Z" data-l="base" stroke="#bdb7a7" stroke-width="0.015" fill="#f6f4ea" />
 <text data-l="a" transform="translate(1.08 12.104) rotate(0)" y="0.136"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.406" fill="#7a4d37">05</text>
-<text data-l="t" transform="translate(5.326 12.104) rotate(0)" y="0.1028"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.307" fill="#1c3936">Casa protegida</text>
-<text data-l="t" transform="translate(14.04 11.847) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.25" fill="#1c3936">Telhado, calhas, vedações e esquadrias.</text>
-<text data-l="a" transform="translate(14.04 12.361) rotate(0)" y="0.0807"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.241" fill="#7a4d37">Dar destino seguro à água e testar a chuva.</text>
-<text data-l="t" transform="translate(23.34 11.847) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.25" fill="#1c3936">Fechar vãos e proteger acessos.</text>
-<text data-l="a" transform="translate(23.34 12.361) rotate(0)" y="0.0807"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.241" fill="#7a4d37">B   /   Pausa com inspeções indicadas.</text>
+<text data-l="t" transform="translate(5.326 12.104) rotate(0)" y="0.1028"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.307" fill="#1c3936">Aço e cobertura</text>
+<text data-l="t" transform="translate(14.04 11.847) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.25" fill="#1c3936">Desocupar para a montagem e os içamentos.</text>
+<text data-l="a" transform="translate(14.04 12.361) rotate(0)" y="0.0807"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.241" fill="#7a4d37">Pórticos, apoios, torre, telhas e calhas.</text>
+<text data-l="t" transform="translate(23.34 11.847) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.25" fill="#1c3936">Verificar estabilidade sem o mezanino.</text>
+<text data-l="a" transform="translate(23.34 12.361) rotate(0)" y="0.0807"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.241" fill="#7a4d37">Proteger vãos e concluir a drenagem.</text>
 <path d="M1.99 11.377 L1.99 12.831" data-l="n" stroke="#8a9a91" stroke-width="0.016" fill="none" />
 <path d="M8.95 11.377 L8.95 12.831" data-l="n" stroke="#8a9a91" stroke-width="0.016" fill="none" />
 <path d="M18.83 11.377 L18.83 12.831" data-l="n" stroke="#8a9a91" stroke-width="0.016" fill="none" />
 <path d="M0.19 13.385 L27.84 13.385 L27.84 15.445 L0.19 15.445 Z" data-l="base" stroke="#bdb7a7" stroke-width="0.015" fill="#e4eee5" />
 <text data-l="a" transform="translate(1.08 14.415) rotate(0)" y="0.136"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.406" fill="#7a4d37">06</text>
-<text data-l="t" transform="translate(5.326 14.415) rotate(0)" y="0.1028"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.307" fill="#1c3936">Térreo para morar</text>
-<text data-l="t" transform="translate(14.04 14.158) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.25" fill="#1c3936">Cozinha, quarto, banho e lavanderia.</text>
+<text data-l="t" transform="translate(5.326 14.415) rotate(0)" y="0.1028"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.307" fill="#1c3936">Mudar para o térreo</text>
+<text data-l="t" transform="translate(14.04 14.158) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.25" fill="#1c3936">Fechamentos, esquadrias e áreas de uso.</text>
 <text data-l="a" transform="translate(14.04 14.672) rotate(0)" y="0.0807"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.241" fill="#7a4d37">Ligar redes, saneamento e proteção pluvial.</text>
 <text data-l="t" transform="translate(23.34 14.158) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.25" fill="#1c3936">Testar, separar a obra e obter licença.</text>
 <text data-l="a" transform="translate(23.34 14.672) rotate(0)" y="0.0807"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.241" fill="#7a4d37">C   /   Moradia se liberada.</text>
@@ -66,8 +66,8 @@
 <path d="M18.83 13.688 L18.83 15.142" data-l="n" stroke="#8a9a91" stroke-width="0.016" fill="none" />
 <path d="M0.19 15.696 L27.84 15.696 L27.84 17.756 L0.19 17.756 Z" data-l="base" stroke="#bdb7a7" stroke-width="0.015" fill="#f6f4ea" />
 <text data-l="a" transform="translate(1.08 16.726) rotate(0)" y="0.136"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.406" fill="#7a4d37">07</text>
-<text data-l="t" transform="translate(5.326 16.726) rotate(0)" y="0.1028"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.307" fill="#1c3936">Outros ambientes</text>
-<text data-l="t" transform="translate(14.04 16.469) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.25" fill="#1c3936">Terminar quartos, suíte master e cinema.</text>
+<text data-l="t" transform="translate(5.326 16.726) rotate(0)" y="0.1028"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.307" fill="#1c3936">Mezanino e reserva</text>
+<text data-l="t" transform="translate(14.04 16.469) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.25" fill="#1c3936">Concluir piso superior, suíte e cinema.</text>
 <text data-l="a" transform="translate(14.04 16.983) rotate(0)" y="0.0807"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.241" fill="#7a4d37">Completar escritório e acabamentos.</text>
 <text data-l="t" transform="translate(23.34 16.469) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.25" fill="#1c3936">Instalar sistemas opcionais por uso.</text>
 <text data-l="a" transform="translate(23.34 16.983) rotate(0)" y="0.0807"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.241" fill="#7a4d37">Medir consumo antes de ampliar FV.</text>
@@ -84,5 +84,5 @@
 <path d="M1.99 18.31 L1.99 19.764" data-l="n" stroke="#8a9a91" stroke-width="0.016" fill="none" />
 <path d="M8.95 18.31 L8.95 19.764" data-l="n" stroke="#8a9a91" stroke-width="0.016" fill="none" />
 <path d="M18.83 18.31 L18.83 19.764" data-l="n" stroke="#8a9a91" stroke-width="0.016" fill="none" />
-<text data-l="a" transform="translate(14 21.36) rotate(0)" y="0.0891" paint-order="stroke" stroke="#fffefa" stroke-width="0.0532" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.266" fill="#7a4d37">02 a 05    /    Não interromper com valas abertas, arrimos sem proteção ou estrutura exposta sem plano técnico.</text>
+<text data-l="a" transform="translate(14 21.36) rotate(0)" y="0.0891" paint-order="stroke" stroke="#fffefa" stroke-width="0.0532" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.266" fill="#7a4d37">02 a 04    /    Só interromper em situação estável, drenada e protegida. A etapa 04 não garante autorização de uso.</text>
 </svg>

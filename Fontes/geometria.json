@@ -232,10 +232,11 @@
     "59": "Cinema | persiana e guias laterais",
     "53": "M3 | chave de pulso na tampa de Q3",
     "57": "Sala de controle | D1, QDG, QDE e Q3",
-    "61": "Registros | caixa, pressão e chuva"
+    "61": "Registros | caixa, pressão e chuva",
+    "62": "Banho do subsolo | depósito preservado"
   },
   "cenas": {
-    "01": "R21 PRINCIPAL | Casa de sítio | 61 vistas",
+    "01": "R22 PRINCIPAL | Casa de sítio | 62 vistas",
     "02": "Subsolo",
     "03": "Térreo C | social e suíte 2",
     "04": "Mezanino I | banho de casal",
@@ -274,7 +275,14 @@
     "37": "Elétrica | Térreo",
     "38": "Elétrica | Mezanino",
     "39": "Climatização | cinco ambientes",
-    "40": "Reserva | banco e inversor dedicados"
+    "40": "Reserva | banco e inversor dedicados",
+    "41": "03 | Arrimos e piso em corte",
+    "42": "04 | Subsolo para morar em corte",
+    "43": "04 | Laje protegida e acesso provisório",
+    "44": "05 | Pórticos e cobertura",
+    "45": "06 | Fechamento e térreo",
+    "46": "07 | Casa e torre concluídas",
+    "47": "04 | Copa e sala na antiga oficina"
   },
   "lago": [
     [

@@ -44,10 +44,17 @@
 <path d="M4.496 4.425 L4.654 4.425" data-l="v" stroke="#277b87" stroke-width="0.027" fill="none" />
 <path d="M4.5 5.45 L4.5 10.05 L4.65 10.05 L4.65 5.45 Z" data-l="w" stroke="#273433" stroke-width="0.0252" fill="#ced7d2" />
 <path d="M6.95 0 L6.95 5.35 L7.1 5.35 L7.1 0 Z" data-l="w" stroke="#273433" stroke-width="0.0252" fill="#ced7d2" />
-<path d="M7.1 5.2 L7.6 5.2 L7.6 5.35 L7.1 5.35 Z" data-l="w" stroke="#273433" stroke-width="0.0252" fill="#ced7d2" />
-<path d="M7.6 5.275 L7.6 4.425" data-l="d" stroke="#a66039" stroke-width="0.0207" fill="none" />
-<path d="M8.45 5.275 L8.4474 5.2083 L8.4395 5.142 L8.4265 5.0766 L8.4084 5.0123 L8.3853 4.9497 L8.3574 4.8891 L8.3247 4.8309 L8.2877 4.7754 L8.2463 4.723 L8.201 4.674 L8.152 4.6287 L8.0996 4.5873 L8.0441 4.5503 L7.9859 4.5176 L7.9253 4.4897 L7.8627 4.4666 L7.7984 4.4485 L7.733 4.4355 L7.6667 4.4276 L7.6 4.425" data-l="d" stroke="#a66039" stroke-width="0.0207" fill="none" />
-<path d="M8.45 5.2 L11.7 5.2 L11.7 5.35 L8.45 5.35 Z" data-l="w" stroke="#273433" stroke-width="0.0252" fill="#ced7d2" />
+<path d="M7.1 5.2 L7.21 5.2 L7.21 5.35 L7.1 5.35 Z" data-l="w" stroke="#273433" stroke-width="0.0252" fill="#ced7d2" />
+<path d="M7.21 5.243 L8.15 5.243" data-l="d" stroke="#a66039" stroke-width="0.0207" fill="none" />
+<path d="M7.21 5.307 L8.15 5.307" data-l="d" stroke="#a66039" stroke-width="0.0207" fill="none" />
+<path d="M7.21 5.196 L7.21 5.354" data-l="d" stroke="#a66039" stroke-width="0.0207" fill="none" />
+<path d="M8.15 5.196 L8.15 5.354" data-l="d" stroke="#a66039" stroke-width="0.0207" fill="none" />
+<path d="M7.68 5.196 L7.68 5.354" data-l="d" stroke="#a66039" stroke-width="0.0207" fill="none" />
+<path d="M7.235 5.374 L7.68 5.374" data-l="d" stroke="#a66039" stroke-width="0.0207" fill="none" />
+<path d="M8.15 5.2 L9.43 5.2 L9.43 5.35 L8.15 5.35 Z" data-l="w" stroke="#273433" stroke-width="0.0252" fill="#ced7d2" />
+<path d="M9.43 5.275 L9.43 4.315" data-l="d" stroke="#a66039" stroke-width="0.0207" fill="none" />
+<path d="M10.39 5.275 L10.387 5.1997 L10.3782 5.1248 L10.3635 5.0509 L10.343 4.9783 L10.3169 4.9076 L10.2854 4.8392 L10.2485 4.7734 L10.2067 4.7107 L10.16 4.6515 L10.1088 4.5962 L10.0535 4.545 L9.9943 4.4983 L9.9316 4.4565 L9.8658 4.4196 L9.7974 4.3881 L9.7267 4.362 L9.6541 4.3415 L9.5802 4.3268 L9.5053 4.318 L9.43 4.315" data-l="d" stroke="#a66039" stroke-width="0.0207" fill="none" />
+<path d="M10.39 5.2 L11.7 5.2 L11.7 5.35 L10.39 5.35 Z" data-l="w" stroke="#273433" stroke-width="0.0252" fill="#ced7d2" />
 <path d="M0 10.05 L1 10.05 L1 10.35 L0 10.35 Z" data-l="w" stroke="#273433" stroke-width="0.0252" fill="#ced7d2" />
 <path d="M1 10.2 L1 9.3" data-l="d" stroke="#a66039" stroke-width="0.0207" fill="none" />
 <path d="M1.9 10.2 L1.8972 10.1294 L1.8889 10.0592 L1.8751 9.9899 L1.8559 9.9219 L1.8315 9.8556 L1.8019 9.7914 L1.7674 9.7297 L1.7281 9.671 L1.6844 9.6155 L1.6364 9.5636 L1.5845 9.5156 L1.529 9.4719 L1.4703 9.4326 L1.4086 9.3981 L1.3444 9.3685 L1.2781 9.344 L1.2101 9.3249 L1.1408 9.3111 L1.0706 9.3028 L1.0 9.3" data-l="d" stroke="#a66039" stroke-width="0.0207" fill="none" />
@@ -68,8 +75,17 @@
 <path d="M3.001 2.01 L3.447 2.01 L3.447 2.43 L3.001 2.43 Z" data-l="m" stroke="#877966" stroke-width="0.0162" fill="#f7f6f0" />
 <path d="M3.79 2 L3.94 2 L3.94 2.44 L3.79 2.44 Z" data-l="n" stroke="#8a9a91" stroke-width="0.0144" fill="#f7f6f0" />
 <path d="M2.338 3.776 L3.234 3.776 L3.234 4.914 L2.338 4.914 Z" data-l="m" stroke="#877966" stroke-width="0.0162" fill="#f7f6f0" />
+<path d="M7.1 2.65 L9 2.65 L9 2.8 L7.1 2.8 Z" data-l="w" stroke="#273433" stroke-width="0.0252" fill="#ced7d2" />
+<path d="M8.85 2.8 L8.85 5.2 L9.0 5.2 L9.0 2.8 Z" data-l="w" stroke="#273433" stroke-width="0.0252" fill="#ced7d2" />
+<path d="M7.1 2.8 L8.85 2.8 L8.85 3.74 L7.1 3.74 Z" data-l="l" stroke="#377a79" stroke-width="0.0198" fill="#f7f6f0" />
+<path d="M7.97 3.74 L8.85 3.74" data-l="v" stroke="#277b87" stroke-width="0.027" fill="none" />
+<path d="M8.49 3.22 L8.85 3.22" data-l="l" stroke="#377a79" stroke-width="0.0198" fill="none" />
+<path d="M8.7125 4.16 L8.709 4.1911 L8.6987 4.2215 L8.6817 4.2503 L8.6585 4.277 L8.6298 4.3007 L8.596 4.321 L8.5582 4.3373 L8.5173 4.3493 L8.4742 4.3566 L8.43 4.359 L8.3858 4.3566 L8.3427 4.3493 L8.3018 4.3373 L8.2639 4.321 L8.2302 4.3007 L8.2014 4.277 L8.1783 4.2503 L8.1613 4.2215 L8.151 4.1911 L8.1475 4.16 L8.151 4.1289 L8.1613 4.0985 L8.1783 4.0697 L8.2014 4.043 L8.2302 4.0193 L8.2639 3.999 L8.3018 3.9827 L8.3427 3.9707 L8.3858 3.9634 L8.43 3.961 L8.4742 3.9634 L8.5173 3.9707 L8.5582 3.9827 L8.596 3.999 L8.6298 4.0193 L8.6585 4.043 L8.6817 4.0697 L8.6987 4.0985 L8.709 4.1289 Z" data-l="l" stroke="#377a79" stroke-width="0.0198" fill="#f7f6f0" />
+<path d="M8.64 3.96 L8.824 3.96 L8.824 4.36 L8.64 4.36 Z" data-l="l" stroke="#377a79" stroke-width="0.0198" fill="#f7f6f0" />
+<path d="M8.365 4.57 L8.823 4.57 L8.823 5.17 L8.365 5.17 Z" data-l="m" stroke="#877966" stroke-width="0.0162" fill="#f7f6f0" />
+<path d="M8.752 4.87 L8.7498 4.9011 L8.7433 4.9315 L8.7327 4.9603 L8.7182 4.987 L8.7002 5.0107 L8.679 5.031 L8.6554 5.0473 L8.6297 5.0593 L8.6027 5.0666 L8.575 5.069 L8.5473 5.0666 L8.5203 5.0593 L8.4946 5.0473 L8.471 5.031 L8.4498 5.0107 L8.4318 4.987 L8.4173 4.9603 L8.4067 4.9315 L8.4002 4.9011 L8.398 4.87 L8.4002 4.8389 L8.4067 4.8085 L8.4173 4.7797 L8.4318 4.753 L8.4498 4.7293 L8.471 4.709 L8.4946 4.6927 L8.5203 4.6807 L8.5473 4.6734 L8.575 4.671 L8.6027 4.6734 L8.6297 4.6807 L8.6554 4.6927 L8.679 4.709 L8.7002 4.7293 L8.7182 4.753 L8.7327 4.7797 L8.7433 4.8085 L8.7498 4.8389 Z" data-l="l" stroke="#377a79" stroke-width="0.0198" fill="#f7f6f0" />
+<path d="M7.15 5.407 L9.188 5.407" data-l="d" stroke="#a66039" stroke-width="0.0207" fill="none" />
 <path d="M6 7.15 L9.4 7.15 L9.4 7.95 L6 7.95 Z" data-l="m" stroke="#877966" stroke-width="0.0162" fill="#f7f6f0" />
-<path d="M8.64 5.42 L11.07 5.42 L11.07 5.92 L8.64 5.92 Z" data-l="m" stroke="#877966" stroke-width="0.0162" fill="#f7f6f0" />
 <path d="M7.223 0.087 L10.888 0.087 L10.888 0.56 L7.223 0.56 Z" data-l="m" stroke="#877966" stroke-width="0.0162" fill="#f7f6f0" />
 <path d="M11.12 0.62 L11.65 0.62 L11.65 5.03 L11.12 5.03 Z" data-l="m" stroke="#877966" stroke-width="0.0162" fill="#f7f6f0" />
 <path d="M0.015 11.04 L0.612 11.04 L0.612 16.9 L0.015 16.9 Z" data-l="m" stroke="#877966" stroke-width="0.0162" fill="#f7f6f0" />
@@ -79,7 +95,8 @@
 <path d="M6.28 12.125 L7.96 12.125 L7.96 12.295 L6.28 12.295 Z" data-l="m" stroke="#877966" stroke-width="0.0162" fill="#f7f6f0" />
 <path d="M9.33 12.125 L11.01 12.125 L11.01 12.295 L9.33 12.295 Z" data-l="m" stroke="#877966" stroke-width="0.0162" fill="#f7f6f0" />
 <text data-l="t" transform="translate(2.18 3.24) rotate(0)" y="0.0642" paint-order="stroke" stroke="#fffefa" stroke-width="0.0383" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.1917" fill="#1c3936">ESCRITÓRIO</text>
-<text data-l="t" transform="translate(8.92 3.5) rotate(0)" y="0.0642" paint-order="stroke" stroke="#fffefa" stroke-width="0.0383" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.1917" fill="#1c3936">DEPÓSITO</text>
+<text data-l="t" transform="translate(10.06 2.93) rotate(0)" y="0.0642" paint-order="stroke" stroke="#fffefa" stroke-width="0.0383" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.1917" fill="#1c3936">DEPÓSITO</text>
+<text data-l="t" transform="translate(7.846 3.46) rotate(0)" y="0.0642" paint-order="stroke" stroke="#fffefa" stroke-width="0.0383" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.1917" fill="#1c3936">BANHO</text>
 <text data-l="t" transform="translate(2.22 8.82) rotate(0)" y="0.0642" paint-order="stroke" stroke="#fffefa" stroke-width="0.0383" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.1917" fill="#1c3936">TÉCNICA</text>
 <text data-l="t" transform="translate(8.32 6.48) rotate(0)" y="0.0642" paint-order="stroke" stroke="#fffefa" stroke-width="0.0383" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.1917" fill="#1c3936">OFICINA</text>
 <text data-l="t" transform="translate(5.78 14.35) rotate(0)" y="0.0642" paint-order="stroke" stroke="#fffefa" stroke-width="0.0383" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.1917" fill="#1c3936">GARAGEM</text>

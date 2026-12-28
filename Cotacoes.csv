@@ -1,7 +1,8 @@
-﻿Etapa R21;Serviço;Unidade;Critério para comparar propostas;Folha;Quantidade medida;Preço unitário (R$);Total cotado (R$);Fornecedor;Data;Prazo;Inclui materiais e frete?
+﻿Etapa R22;Serviço;Unidade;Critério para comparar propostas;Folha;Quantidade medida;Preço unitário (R$);Total cotado (R$);Fornecedor;Data;Prazo;Inclui materiais e frete?
 1;Topografia, sondagem e nível de água;serviço;Testada, lote de 60 × 80 m e perfil até a rua;01;;;;;;;
 1;Projetos compatibilizados e aprovações;serviço;Incluir contenções, fases de obra e viabilidade de uso parcial;38;;;;;;;
 1;Canteiro, isolamento e despesas mensais;mês;Incluir água, luz, segurança e custo das pausas;38;;;;;;;
+1;Viabilidade habitacional e plano de ocupação;serviço;Uso de subsolo, iluminação, saída, alvará e ocupação parcial;39;;;;;;;
 2;Frete e mobilização da máquina;viagem;Comparar cenários com uma e com duas viagens;01;;;;;;;
 2;Escavadeira com operador e combustível;hora;Orçar produtividade por solo sem duplicar serviço por m³;02;;;;;;;
 2;Carga e transporte da terra excedente;m³;Verificar empolamento, reaproveitamento e distância;02;;;;;;;
@@ -14,16 +15,27 @@
 3;Captação e drenagem da rampa;serviço;Rampa de 6,10 × 15,00 m. Definir cota de saída e contingência própria;02;;;;;;;
 3;Interface do lago e visor de 3,60 × 1,40 m;conjunto;Comparar parede com visor e parede sem visor, com e sem água;02;;;;;;;
 3;Passagens enterradas e aterramento;serviço;Executar antes de perder acesso. Registrar cotas e testar;28;;;;;;;
-3;Cisternas e redes que ficam inacessíveis;serviço;P1 e C1. Descontar o que já for contratado na etapa 06;08;;;;;;;
-4;Estrutura de térreo, mezanino, escada e torre;serviço;Incluir ações previstas da água e equipamentos futuros;04;;;;;;;
-4;Acesso de manutenção e proteção contra queda;serviço;Compatibilizar com instalação e troca da caixa;23;;;;;;;
+3;Cisternas e redes que ficam inacessíveis;serviço;P1 e C1. Descontar o que já for contratado na etapa 04;08;;;;;;;
+3;Ancoragens e esperas para os próximos níveis;conjunto;Cotas, guias, tamponamento, proteção, registro e ensaios;40;;;;;;;
+3;Drenagem independente da rampa e poços de luz;conjunto;Cotar contingência e extravasão segura, sem reutilizar B3;39;;;;;;;
+4;Drenagem segura, inclusive na interrupção;serviço;Antecipar o essencial de B3 e do banco. Não duplicar na etapa 04;21;;;;;;;
+4;Água, reservatórios e saneamento;serviço;Somente componentes pendentes. Verificar TEvap e tilápias;09;;;;;;;
+4;Energia, central e reservas essenciais;serviço;QDG, QDE, Q3, D1, alarmes, bateria e proteções;37;;;;;;;
+4;Conexão, testes e liberação para morar;serviço;Validar instalações e ocupação parcial antes da mudança;38;;;;;;;
+4;Banho de apoio definitivo;conjunto;Vaso, ducha, cuba, acabamentos e exaustão;40;;;;;;;
+4;Recalques EN e EC;conjunto;Volumes, acessos, ventilação, bombas, reserva, manutenção, alarmes;40;;;;;;;
+4;Proteção da laje e chegada da escada;m²;Cotar solução para exposição longa e custo de desmontagem;39;;;;;;;
+4;Separação da garagem e ar exterior;conjunto;Vedações, incêndio, ventilação, detecção e adequação de janelas;39;;;;;;;
+4;Quarto e copa reversíveis;conjunto;Indução, pia, caixa de gordura, lavagem e circuitos dedicados;39;;;;;;;
+4;Abastecimento temporário;conjunto;Água potável, pressurização, aquecimento seguro, ensaios;40;;;;;;;
+5;Estrutura de térreo, mezanino, escada e torre;serviço;Incluir ações previstas da água e equipamentos futuros;04;;;;;;;
+5;Acesso de manutenção e proteção contra queda;serviço;Compatibilizar com instalação e troca da caixa;23;;;;;;;
 5;Telhado, beirais, rufos e calhas;m²;Medir área inclinada real e arremates;05;;;;;;;
-5;Vedações e esquadrias;serviço;Incluir fechamentos seguros dos trechos a adiar;03;;;;;;;
-5;Drenagem segura, inclusive na interrupção;serviço;Antecipar o essencial de B3 e do banco. Não duplicar na etapa 06;21;;;;;;;
-6;Água, reservatórios e saneamento;serviço;Somente componentes pendentes. Verificar TEvap e tilápias;09;;;;;;;
-6;Energia, central e reservas essenciais;serviço;QDG, QDE, Q3, D1, alarmes, bateria e proteções;37;;;;;;;
-6;Conexão, testes e liberação para morar;serviço;Validar instalações e ocupação parcial antes da mudança;38;;;;;;;
+5;Estadia externa e mudanças;serviço;Incluir montagem, içamentos, retomadas e inspeções de retorno;38;;;;;;;
+6;Vedações e esquadrias;serviço;Incluir fechamentos seguros dos trechos a adiar;03;;;;;;;
 6;Ambientes de uso inicial;serviço;Cozinha, lavanderia, quarto, banho, circulação e acessibilidade aplicável;03;;;;;;;
+6;Reversão e fechamento de esperas;serviço;Desmontar a copa, retirar ramais mortos e recompor depósito e oficina;39;;;;;;;
+6;Vedação seca P1, P2 ou P3;m²;Cotar separadamente três sistemas acabados e adotar só um por trecho;38;;;;;;;
 7;Dormitórios restantes, master e escritório;serviço;Isolar custos de acabamentos especiais e banheira;04;;;;;;;
 7;Climatização, geração solar e cinema;serviço;Orçar separadamente. Adequar ao consumo real e à proteção requerida;32;;;;;;;
 8;Finalização do lago e produção;serviço;Separar obra civil, deck, filtros, tanque e animais;01;;;;;;;

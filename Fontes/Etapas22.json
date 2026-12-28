@@ -1,0 +1,66 @@
+[
+ [
+  "Projeto e autorização",
+  "É permitido morar embaixo?",
+  "Verificar com a prefeitura se o subsolo pode receber quarto e cozinha e se admite ocupação parcial. Levantar topografia, sondagem, lençol, cota de cheia e esgotos. Projetar a casa completa e calcular também cada pausa.",
+  "Antes de cavar, comparar o custo da adaptação com o aluguel evitado e com a montagem imediata do aço e da cobertura. Garantir recursos para fechar, proteger e drenar o subsolo mesmo se a ocupação for negada.",
+  "Decisão inicial · Sem viabilidade de moradia inferior, levar a mudança para a etapa 06.",
+  40
+ ],
+ [
+  "Terra e contenções",
+  "Cavar por frentes",
+  "Começar por isolamento do canteiro, controle da chuva e contenções previstas. Planejar subsolo, rampa, encontro do lago com o visor e travessias sob pisos e acessos. Programar saída ou reaproveitamento da terra.",
+  "Incluir P1, C1, saneamento e valas externas na mesma diária apenas se houver equipe, peças e proteção para instalar, ensaiar e reaterrar. Manter acesso de máquinas ao fundo.",
+  "Sem pausa com valas abertas. Coordenar escavação e contenção com a etapa 03.",
+  1
+ ],
+ [
+  "Estrutura do subsolo",
+  "Deixar as ligações prontas",
+  "Concluir fundações, arrimo, drenagem, impermeabilização, proteção e laje sobre o subsolo. Compatibilizar o visor do lago e a contenção com e sem água. Prever passagens seladas, bases e ancoragens protegidas, caixas, prumadas e eletrodutos com guia.",
+  "Testar, medir e fotografar todas as esperas antes de reaterrar. Solo, rampa e poços de luz precisam de solução de drenagem com contingência. Não deixar vergalhões expostos nem pilares soltos na pausa.",
+  "Estrutura seca · Este corte omite terra e laje para mostrar o arrimo. Ainda sem ocupação.",
+  39
+ ],
+ [
+  "Morar no subsolo",
+  "A primeira mudança",
+  "Transformar a oficina em estar com copa elétrica e lavagem. Fechar o vão da garagem até a laje. O depósito vira quarto e recebe um banho permanente com entrada independente. Fechar a escada por cima. Tratar a laje como cobertura exposta, com caimentos, ralos, extravasor, arremates e proteção mecânica.",
+  "Validar o poço de luz, a rota de saída e o isolamento da garagem. Testar reservação, pressão, aquecimento, esgoto, energia, alarmes, estanqueidade e falhas de bomba ou rede. Isolar o canteiro e reservar uma área exterior segura para lazer.",
+  "Possível mudança · Depende de projeto, ensaios, vistoria, lotação e autorização municipal. O desenho mostra o acesso provisório sobre a laje.",
+  38
+ ],
+ [
+  "Aço e cobertura",
+  "Montar e travar a estrutura",
+  "Retirar a família das áreas de risco antes da montagem. Montar pórticos, contraventamento projetado, estrutura do mezanino, apoios da torre, cobertura e calhas. Considerar a caixa de 1.000 L, boiler de 500 L e futuras placas. Içar reservatórios vazios antes de fechar se necessário.",
+  "O piso do mezanino só pode esperar se o cálculo demonstrar estabilidade sem ele. Se participar do travamento, executar junto. Proteger o vão da escada e todos os bordos. Manter água e acessos seguros em cada transição.",
+  "Montagem · Perfis e ligações ilustrativos. Reavaliar o uso do subsolo antes de voltar.",
+  4
+ ],
+ [
+  "Mudar para o térreo",
+  "Terminar apenas o necessário",
+  "Executar vedações, esquadrias, água, energia e saneamento finais do térreo. Concluir cozinha, banho, dormitório, circulação, luz e lavanderia. Ensaiar a torre. Fechar e isolar o mezanino em obra.",
+  "Após a mudança, desmontar a copa provisória, isolar suas ligações e devolver quarto e estar ao depósito e à oficina. O banheiro e a infraestrutura de apoio permanecem. Registrar os fechamentos e as novas cargas.",
+  "Mudança definitiva · Condicionada à vistoria, à liberação aplicável e ao isolamento das obras futuras.",
+  2
+ ],
+ [
+  "Mezanino e energia",
+  "Completar os interiores",
+  "Concluir o mezanino, a suíte master, o cinema e o escritório. O piso estrutural pode ter sido necessário na etapa 05. Medir consumo para definir a ampliação de solar, climatização e baterias. A maquete mostra a instalação completa.",
+  "Adiar banheira, equipamentos de cinema, carpete e marcenaria especial. Manter agora os reforços, impermeabilizações e pontos que exigiriam quebrar piso ou parede.",
+  "Liberar ambiente por ambiente após ensaios e limpeza. Preservar os acessos de manutenção.",
+  3
+ ],
+ [
+  "Quintal e lago",
+  "Concluir o sítio",
+  "Completar lago, filtragem, deck, tanque de tilápias, galinheiro, pomar, praça e chafariz. A parte do lago que afeta a casa pertence à etapa 03.",
+  "Preservar um corredor de máquina até terminar o fundo. Executar agora apenas as cercas e proteções necessárias. Fazer pisos e paisagismo definitivo após o trânsito pesado.",
+  "Verificar estabilidade, impermeabilização, segurança das bordas, qualidade da água e funcionamento da aeração antes de introduzir animais.",
+  0
+ ]
+]

@@ -717,7 +717,7 @@ A-AMBIENTES
 40
 188.5
 1
-Orcamento ate a casa protegida.
+Validar o uso do subsolo para morar.
 50
 0
 7
@@ -1479,7 +1479,7 @@ A-AMBIENTES
 40
 231.478
 1
-Estrutura completa
+Subsolo para morar
 50
 0
 7
@@ -1507,7 +1507,7 @@ A-AMBIENTES
 40
 188.5
 1
-Porticos, mezanino, escada e torre.
+Banho, quarto, copa, escada e protecao.
 50
 0
 7
@@ -1535,7 +1535,7 @@ A-NOTAS
 40
 181.714
 1
-Dimensionar apoio da caixa e do boiler.
+Reservacao, quadros e esgoto em servico.
 50
 0
 7
@@ -1563,7 +1563,7 @@ A-AMBIENTES
 40
 188.5
 1
-Incluir cobertura e placas futuras.
+Apenas com testes e aprovacao local.
 50
 0
 7
@@ -1591,7 +1591,7 @@ A-NOTAS
 40
 181.714
 1
-Verificar como icar os reservatorios.
+B   /   Pausa se a moradia for liberada.
 50
 0
 7
@@ -1761,7 +1761,7 @@ A-AMBIENTES
 40
 231.478
 1
-Casa protegida
+Aco e cobertura
 50
 0
 7
@@ -1789,7 +1789,7 @@ A-AMBIENTES
 40
 188.5
 1
-Telhado, calhas, vedacoes e esquadrias.
+Desocupar para a montagem e os icamentos.
 50
 0
 7
@@ -1817,7 +1817,7 @@ A-NOTAS
 40
 181.714
 1
-Dar destino seguro a agua e testar a chuva.
+Porticos, apoios, torre, telhas e calhas.
 50
 0
 7
@@ -1845,7 +1845,7 @@ A-AMBIENTES
 40
 188.5
 1
-Fechar vaos e proteger acessos.
+Verificar estabilidade sem o mezanino.
 50
 0
 7
@@ -1873,7 +1873,7 @@ A-NOTAS
 40
 181.714
 1
-B   /   Pausa com inspecoes indicadas.
+Proteger vaos e concluir a drenagem.
 50
 0
 7
@@ -2043,7 +2043,7 @@ A-AMBIENTES
 40
 231.478
 1
-Terreo para morar
+Mudar para o terreo
 50
 0
 7
@@ -2071,7 +2071,7 @@ A-AMBIENTES
 40
 188.5
 1
-Cozinha, quarto, banho e lavanderia.
+Fechamentos, esquadrias e areas de uso.
 50
 0
 7
@@ -2325,7 +2325,7 @@ A-AMBIENTES
 40
 231.478
 1
-Outros ambientes
+Mezanino e reserva
 50
 0
 7
@@ -2353,7 +2353,7 @@ A-AMBIENTES
 40
 188.5
 1
-Terminar quartos, suite master e cinema.
+Concluir piso superior, suite e cinema.
 50
 0
 7
@@ -2795,7 +2795,7 @@ A-NOTAS
 40
 200.564
 1
-02 a 05    /    Nao interromper com valas abertas, arrimos sem protecao ou estrutura exposta sem plano tecnico.
+02 a 04    /    So interromper em situacao estavel, drenada e protegida. A etapa 04 nao garante autorizacao de uso.
 50
 0
 7

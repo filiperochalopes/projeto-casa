@@ -1,10 +1,10 @@
-"""Recria o índice de desenhos, a navegação e o memorial da pasta R21."""
+"""Recria o índice de desenhos, a navegação e o memorial da pasta R22."""
 from pathlib import Path
 import json,html
 src=Path(__file__).resolve().parent
 base=src.parent
 def get(f):return json.loads((src/(f+'.json')).read_text())
-g=get('geometria');params=get('R21');params['eletrica']=get('Cargas21');sheets=get('pranchas');etapas=get('Etapas21')
+g=get('geometria');params=get('R22');params['eletrica']=get('Cargas22');sheets=get('pranchas');etapas=get('Etapas22')
 views={'F%02d'%int(n):s.replace(' | ',' · ') for n,s in sorted(g['fotos'].items(),key=lambda row:int(row[0]))}
 views.update({'S'+k:s.replace(' | ',' · ') for k,s in sorted(g['cenas'].items()) if k not in ['01','08']})
 ai={'F07':'Casa','F17':'Banho','F14':'Cinema','F30':'Praca'}
@@ -16,13 +16,47 @@ def bullet(a):return '\n'.join('- '+i for i in a)
 idx='\n'.join('| '+a[:2]+' | '+b+' | [DXF](CAD/'+a+'.dxf) · [SVG](Plantas/'+a+'.svg) |' for a,b,*_ in sheets)
 md="""# Casa de sítio · Bahia
 
-**R21  /  28 de dezembro de 2026  /  Estudo preliminar**
+**R22  /  28 de dezembro de 2026  /  Estudo preliminar**
 
-Abra [Abrir.html](Abrir.html) na pasta do projeto. A consulta é offline. O arquivo de trabalho é [Casa-Sitio.blend](Casa-Sitio.blend) e o [caderno A3](Plantas.pdf) reúne as 38 folhas. As subpastas R10 e R11 preservam as revisões anteriores.
+Abra [Abrir.html](Abrir.html) na pasta do projeto. A consulta é offline. O arquivo de trabalho é [Casa-Sitio.blend](Casa-Sitio.blend) e o [caderno A3](Plantas.pdf) reúne as 41 folhas. As subpastas R10 e R11 preservam as revisões anteriores.
 
-## O que mudou na R21
+## O que mudou na R22
 
-A [R20](https://github.com/filiperochalopes/projeto-casa/tree/53ec7ff5d9b76b78e19f6e1d95656f88822c9640) está no histórico. A cena principal agora abre na central. O visor de água continua disponível em F20.
+A [R21](https://github.com/filiperochalopes/projeto-casa/tree/52859259b318e607447628b1a52b3dd5ba02ef01) mantém o plano anterior, com a mudança apenas no térreo. A R22 estuda morar no subsolo na etapa 04. A viabilidade legal, o custo e a lotação não estão confirmados.
+
+[Sequência ilustrada](Plantas.pdf#page=41) · [Planta de moradia](Plantas/39-Moradia.svg) · [Banho e redes](Plantas/40-Apoio.svg) · [Comparador de custos](Abrir.html#escolhas)
+
+## A primeira mudança
+
+O depósito (4,60 × 5,20 m) cede o canto junto à escada para um banheiro de 1,75 × 2,40 m entre faces de alvenaria. O chuveiro ocupa a faixa de 1,75 × 0,94 m. Há uma folha fixa, cuba, vaso e exaustão EX-S. As novas paredes e o banho ocupam 1,90 × 2,55 m. Sobram cerca de 19,08 m² em L antes dos acabamentos. A porta nova do futuro depósito fica à direita do banho. O banheiro permanece depois da mudança. A casa técnica conserva os 4,50 × 4,45 m.
+
+Na [planta provisória](Perspectivas/S42.jpg), há uma cama de casal, uma [copa e sala](Perspectivas/S47.jpg) e dois lugares para carros separados por uma vedação nova até a laje. A bicama de 0,85 × 1,97 m por leito aparece aberta no mesmo quarto. Sobram cerca de 60 cm aos pés da cama de casal, sem descontar a roupa de cama. Aferir a circulação livre, a proteção das janelas, a lotação permitida, a privacidade e eventual necessidade de outro dormitório antes de decidir. Preservar o escritório, sem considerá-lo dormitório por causa do visor do lago. Confirmar com a prefeitura o uso permitido e a ocupação parcial antes de orçar a conversão. Se a ocupação não for permitida, prever moradia somente após a conclusão e liberação do térreo.
+
+### Condições para uso residencial
+
+- Confirmar ventilação e iluminação naturais, pé-direito efetivo sob dutos, acesso, saída protegida, eventual segunda saída, acessibilidade, segurança contra incêndio e risco de radônio. A grelha atual de 80 cm sobre o poço inglês é uma hipótese. Ampliar o poço ou estudar pátio aberto caso necessário. Não contar com o visor de água como abertura de ventilação.
+- Prever separação resistente ao fogo, estanque aos gases e sem compartilhamento de ar com garagem ou central. Projetar ventilação da garagem, detecção de fumaça e CO e alarme audível. Não manter motor funcionando dentro da garagem. Estacionar ao ar livre até comprovar a separação. A rota da moradia sobe a escada e sai para o exterior pelo vestíbulo temporário.
+- Testar o conjunto enterrado contra infiltração, retorno e subida do lençol. Prever drenagem da rampa e poços com alarme e contingência para falta de rede ou falha de bomba. A laje de concreto de 22 cm é a representação geométrica existente. Confirmar armadura, cargas de construção, escoramento, caimentos, captação, extravasor, soleiras, arremates, impermeabilização protegida e ensaios de estanqueidade. A maquete mostra a intenção espacial. Não substitui detalhamento de impermeabilização.
+- Reservar no projeto as bases dos pilares, ligações, mangas seladas e prumadas. Proteger contra corrosão, quedas e perfuração. Identificar cotas, testar redes e manter o registro conforme executado. Programar a saída da família durante montagem, içamentos e todas as intervenções que comprometam a proteção, o abastecimento ou a fuga. Reavaliar antes de retornar.
+
+### Redes da primeira fase
+
+1. A entrada da CI 01 está a −0,677 m e o piso a −2,95 m. A diferença de 2,273 m impede o escoamento direto por gravidade nessa solução. A altura manométrica depende dos níveis reais dos poços, perdas e da descarga. Comparar com eventual destino legal mais baixo após o levantamento.
+2. EN recebe o vaso e propõe descarga em caixa de transição junto à CI 01. EC atende banho e lavatório, lavagem e pia com retenção de gordura prévia. Estudar descarga em transição para G07. Sem mistura de águas negras e cinzas, sem lançar nas redes de chuva ou da oficina. Validar tratamento, capacidade, destino final, interrupção em falha, acesso, ventilação até local seguro, retenção, volume de emergência, alarme e redundância. A posição dos poços, os tubos e as juntas são reservas para compatibilização com fundações e equipamentos. Não construir por estas coordenadas.
+3. Prever abastecimento potável pressurizado a partir de P1, com grupo compatível a definir, até operar a torre. Dimensionar pressão, aquecimento, comandos e proteções para os dois estados. Nenhuma comunicação com a cisterna pluvial. Remover derivações provisórias sem deixar trechos mortos após a transição.
+4. Os 36 circuitos e as simulações da R21 continuam como referência de base. Acrescentar as cargas permanentes e de partida de EN, EC, exaustão e do banheiro. Fazer balanço próprio da fase com indução, aquecimento, tomadas, geladeira e lavagem. Confirmar tensão, DR, DPS, aterramento, equipotencialização, seccionamento e alimentação de reserva. Não supor que os 10,24 kWh cubram as cargas novas. A folha 40 não é um diagrama para ligação.
+
+### Perfis, divisórias e acabamento
+
+O modelo tem subsolo em concreto, estrutura metálica, vigas com alma e mesas, mezanino em steel deck, fechamento em solo-cimento e telha metálica sanduíche. É diferente do sistema integral em perfis leves conformados a frio. As posições dos perfis I e diagonais na cena 44 ilustram a sequência. Antes de encomendar o aço, calcular o estado sem fechamento e sem laje superior. Se o piso do mezanino servir de diafragma, ele será antecipado. Pode-se deixar para depois os dormitórios, forros, marcenaria e demais acabamentos.
+
+Entre faces e encontros, o trecho transversal de 1,90 m e o retorno de 2,40 m têm 2,73 m de altura geométrica. A projeção soma cerca de 11,74 m² de parede, antes dos recortes, sem incluir a frente de portas, impermeabilização e outras faces existentes. Medir pela composição de preço adotada.
+
+O [comparador de paredes](Abrir.html#paredes22) considera a mesma área líquida e o custo integral por m². No salão, o tijolo aparente pode dispensar reboco se a alvenaria, juntas e tratamento contra umidade forem apropriados. Não adotar verniz genérico. Em closets e despensa, preservar o reboco branco. Orçar bloco cerâmico acabado, drywall com reforços em divisórias secas e reversíveis e solo-cimento aparente apenas onde fizer sentido. Incluir conforto acústico, acabamento nas duas faces, desperdício, transporte e mão de obra. O estudo do IFPB citado abaixo encontrou vedação mais cara em solo-cimento e vantagem no sistema estrutural daquele caso. Não transferir esse ganho para os pórticos de aço da casa.
+
+O modelo conserva o concreto polido nas áreas secas e microcimento com acabamento de PU no banho. Se a referência tiver fragmentos naturais aparentes, pedir uma amostra de granilite cimentício polido. Comparar com concreto de agregado exposto e granito natural em placa. O desbaste expõe os grãos, a etapa de estucamento fecha poros e o polimento produz brilho. Epóxi não é obrigatório. Avaliar juntas, selador e manutenção. No box, escolher acabamento testado para contato molhado com pé descalço sobre sistema impermeabilizado.
+
+Fontes e limites · [NR 18 vigente, Ministério do Trabalho](https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/normas-regulamentadora/normas-regulamentadoras-vigentes/NR18atualizada2026I.pdf) · [Conversão de subsolo, EPA](https://www.epa.gov/indoor-air-quality-iaq/remodeling-your-home-and-indoor-air-quality) · [Monóxido de carbono, CDC](https://www.cdc.gov/carbon-monoxide/about/index.html) · [Exemplo de impermeabilização, Viapol](https://www.viapol.com.br/media/446665/ft-viamanta-laje-multiuso-09-10-2019.pdf) · [Comparação de sistemas no sul da Bahia, Faculdade de Ilhéus](https://siga.faculdadedeilheus.com.br/ArquivosAnexos/PortalProfessor/Tcc/1/b3ddf7cb-5438-4497-aa1e-f44be0fd5969.pdf#page=10) · [Estudo de custos, IFPB](https://repositorio.ifpb.edu.br/handle/177683/4982) · [Exemplo de granilite, memorial federal](https://www.gov.br/mds/pt-br/composicao/orgaos-especificos/esporte/SNEAR/arquivos/chamada-publica-2016/memorial_de_acabamentos_de_arquitetura.pdf#page=278). As referências estrangeiras abordam riscos gerais. Consultar o código e o licenciamento do município da obra.
 
 ## Central de comando no subsolo
 
@@ -50,9 +84,9 @@ A sala mede 4,50 × 4,45 m livres no estudo, aproximadamente 20 m². Entrando pe
 
 ## Obra em oito etapas
 
-[Prancha 38](Plantas/38-Etapas.svg) · [Simulador de caixa](Abrir.html#obra) · [Critérios por etapa](Fontes/Etapas21.json)
+[Prancha 38](Plantas/38-Etapas.svg) · [Simulador de caixa](Abrir.html#obra) · [Critérios por etapa](Fontes/Etapas22.json)
 
-A ordem representa pacotes de contratação com sobreposições técnicas. Não se deve abrir todo o lote e aguardar a etapa seguinte. As contenções e a drenagem acompanham a escavação. Não fazer pausa entre 02 e 05 sem solução técnica para o estado provisório. Antes de iniciar a etapa 02, reservar recursos para alcançar a etapa 05. Antes da etapa 06, verificar a possibilidade legal e prática de ocupação parcial.
+O primeiro marco é chegar ao subsolo com laje, drenagem, saneamento e acesso protegidos. O custo de morar embaixo inclui as adequações que serão removidas. Compare esse acréscimo e a estadia durante a montagem com o aluguel evitado. Ver as [maquetes da sequência](Abrir.html#obra) e a [ficha para 41 cotações](Cotacoes.csv).
 
 @@OBRA21@@
 
@@ -162,7 +196,7 @@ A [planilha](CAD/Circuitos.csv) registra comprimentos de ida, hipóteses de pot�
 A [folha 34](Plantas.pdf#page=34) soma as frações de uso de cada cenário, sem descontar a fotovoltaica. Pressupõe fator de potência unitário para agregar correntes. Para 220/127 V, os pares AB, BC e CA usam a soma vetorial de duas correntes de ramo em cada fase. Para 380/220 V, usar a primeira fase de cada par com neutro. A rede é uma hipótese a consultar na [Neoenergia Bahia](https://www.neoenergia.com/documents/d/bahia/dis-nor-030-rev07?download=true). A coluna monofásica é apenas aritmética.
 
 - 9,27 kVA à noite e 20,79 kVA com casa ocupada. Neste último caso, cenário trifásico com máximo de 57,2 A em 220/127 V ou 33,6 A em 380/220 V. Chuva com rede e B3 contínua dá 5,73 kVA. Manutenção na torre adiciona 3,2 kVA à noite, chegando a 12,47 kVA.
-- Os circuitos terminais propostos somam 40,70 kVA. Seis reservas ficam fora, cinco delas somando 14 kVA e o salão por calcular. C34 deixa passar as cargas do QDE, já contadas. Somar a recarga efetiva, perdas e autoconsumo quando aplicáveis. Avaliar limitá-la em horários de maior consumo.
+- Sem as cargas adicionais da R22, os circuitos terminais de referência somam 40,70 kVA. Seis reservas ficam fora, cinco delas somando 14 kVA e o salão por calcular. C34 deixa passar as cargas do QDE, já contadas. Somar a recarga efetiva, perdas e autoconsumo quando aplicáveis. Avaliar limitá-la em horários de maior consumo.
 - A distância até o subsolo pesa no custo. Para testar a ordem de grandeza, usar 70 m de ida incluindo folgas, equilíbrio trifásico ideal e 1,5% reservado ao alimentador. Pela parcela resistiva, seção teórica = 100 × 0,0225 × 70 × 20.786 / (1,5 × tensão entre fases²), cerca de 45,1 mm² em 220 V ou 15,1 mm² em 380 V. A tensão disponível, o desequilíbrio, a geração no sentido inverso, a capacidade térmica, os limites de proteção e o método real podem alterar esses resultados. Não são bitolas de obra ou definição de padrão.
 
 ### Banco e reserva
@@ -207,7 +241,7 @@ A [R14](https://github.com/filiperochalopes/projeto-casa/tree/14b252bb65dd456c87
 | Produção | Tilápias nos fundos, próximas das bananeiras e do galinheiro | Local anterior liberado para o gramado |
 | Água | B1 para água potável, B2 para chuva, B3 para emergência e B4 para serviço na torre | A v9 só indicava a tampa da cisterna pluvial |
 | Cobertura | Patamar ampliado e portão oeste. Ver folhas 05, 11 e 23. | Desembarque fechado na R15 |
-| Navegação | 61 câmeras fixas e uma de percurso, com 34 trechos | As versões anteriores estão nas pastas de histórico |
+| Navegação | 62 câmeras fixas e uma de percurso, com 34 trechos | As versões anteriores estão nas pastas de histórico |
 
 ## Plantas e orientação
 
@@ -226,7 +260,7 @@ A [R14](https://github.com/filiperochalopes/projeto-casa/tree/14b252bb65dd456c87
 | Ambiente | Dimensões e decisões |
 |---|---|
 | Térreo | Corpo de 12,00 × 17,50 m com paredes externas, varanda e gourmet à parte. Piso de referência 0,00 m, terreno a −0,15 m |
-| Subsolo | −2,95 m. Rampa de 6,10 × 15,00 m, duas vagas, oficina, depósito, casa técnica e escritório com visor de 3,60 × 1,40 m para o lago |
+| Subsolo | −2,95 m. Rampa de 6,10 × 15,00 m, duas vagas, banho de apoio, oficina, depósito, casa técnica e escritório com visor de 3,60 × 1,40 m para o lago |
 | Mezanino | +2,95 m. Sofá com as costas na parede de tijolos sob a janela. Teclado e banco junto à parede do lavabo e da rouparia, com a porta livre. Ver [F40](Perspectivas/F40.jpg) |
 | Escada em U | Subsolo, térreo e mezanino. Dois desníveis de 2,95 m. Há 17 degraus por desnível e patamares intermediários. Ver [corte isolado](Perspectivas/S09.jpg), [chegada](Perspectivas/F41.jpg) e folhas 02 a 04 |
 | Social 1 · padrão C | 2,20 × 2,15 m. Entrada de correr pelo salão, vão de 0,87 m antes dos acabamentos. Uma cuba, banho de 1,10 × 1,155 m e exaustão mecânica. Sem janela. Ver [F28](Perspectivas/F28.jpg) e [exaustor no teto](Perspectivas/F46.jpg) |
@@ -413,8 +447,8 @@ A [cena 18](Perspectivas/S18.jpg) mostra a rede sem o terreno. Compare [19 · C 
 
 | Cor | Percurso no modelo | Situação |
 |---|---|---|
-| Terracota | Vasos da suíte 1, Social 1, suíte 2, lavabo e suíte master → coletor → CI 01 a CI 05 → tanque de evapotranspiração | Rede exclusiva dos vasos. Sem saída para os corpos de água |
-| Verde-azulado | Banhos, banheira de casal e lavatórios → CB 2 | Destino proposto para estudo |
+| Terracota | Vasos da suíte 1, Social 1, suíte 2, lavabo, suíte master e banho de apoio via EN → coletor → CI 01 a CI 05 → tanque de evapotranspiração | Rede exclusiva dos vasos. Sem saída para os corpos de água |
+| Verde-azulado | Banhos, banheira de casal e lavatórios, incluindo EC → CB 2 | Destino proposto para estudo |
 | Verde-azulado | Pias da cozinha e gourmet → caixa de gordura. Lavanderia entra depois → CB 1 | O círculo CB 3 junto ao lago fica sem ligação |
 | Violeta | Reservas de ventilação | Terminações acima da cobertura por resolver |
 | Âmbar | Oficina e garagem → reserva para poço e recalque | Espera isolada. Verificar contaminantes, separação e destino apropriado |
@@ -429,7 +463,7 @@ Cotas e espessuras são hipóteses para visualização. Dimensionar capacidade d
 
 ## Como navegar no Blender
 
-A cena 01 abre no quadro 57, na central. A cena 03 mostra a planta padrão. As cenas 24 e 25 são a alternativa B. Veja o banho master em F17 e F50, a escada em F41, a despensa em F47, o lago em F48 e a horta em F49. F51 e F52 mostram o jardim. F53 mostra a chave em Q3, F61 os registros, F20 o escritório e F58 a estação com três telas. F14, F23 e F59 mostram a sala de vídeo e a persiana. As cenas 27 e 28 mostram a lâmina de referência e o corte do sistema. Se necessário, use o menu **View → Cameras → Active Camera** ou o zero do teclado numérico. As setas mudam o quadro. A cena 01 é um índice de tomadas independentes. A cena 08 tem apenas uma câmera com movimento contínuo dentro de cada trecho. Use a linha do tempo para parar e observar detalhes. Entre ambientes distantes há cortes, sem atravessar paredes. Nenhum vídeo foi exportado.
+A cena 01 abre no quadro 62, no banheiro inferior. O quadro 57 mostra a central. As cenas 41 a 47 separam as fases de obra. A cena 03 mostra a planta padrão. As cenas 24 e 25 são a alternativa B. Veja o banho master em F17 e F50, a escada em F41, a despensa em F47, o lago em F48 e a horta em F49. F51 e F52 mostram o jardim. F53 mostra a chave em Q3, F61 os registros, F20 o escritório e F58 a estação com três telas. F14, F23 e F59 mostram a sala de vídeo e a persiana. As cenas 27 e 28 mostram a lâmina de referência e o corte do sistema. Se necessário, use o menu **View → Cameras → Active Camera** ou o zero do teclado numérico. As setas mudam o quadro. A cena 01 é um índice de tomadas independentes. A cena 08 tem apenas uma câmera com movimento contínuo dentro de cada trecho. Use a linha do tempo para parar e observar detalhes. Entre ambientes distantes há cortes, sem atravessar paredes. Nenhum vídeo foi exportado.
 
 | Cena | Conteúdo |
 |---|---|
@@ -458,14 +492,14 @@ Os códigos F indicam o quadro da cena 01. Os códigos S indicam a cena correspo
 
 - [R11](R11/Abrir-R11.html) conserva a configuração com social único e a banheira de casal. A [R10](R10/Abrir.html) preserva a versão anterior. O [memorial de origem](R11/Fontes/Base/Memorial-original.html) está junto da base v9.
 - Mantenha os arquivos atuais na raiz da pasta. Para alterações, confira primeiro a opção C + I. As cenas de alternativa compartilham objetos com o modelo principal. Para editar apenas uma variante, duplique a geometria específica antes de modificá-la.
-- [R21.json](Fontes/R21.json) registra as medidas de estudo. [geometria.json](Fontes/geometria.json) registra as vistas, cenas e trechos. O [script de revisão](Fontes/revisao21.py) reproduz a mudança de R20 para R21 no Blender 5.2. Os componentes paramétricos e os desenhos compartilham algumas medidas. Uma edição manual do arquivo Blender exige atualizar os desenhos e as vistas correspondentes.
-- [plantas.py](Fontes/plantas.py) recompõe PDF, DXF, SVG e o índice das folhas com Python e ReportLab. [guia.py](Fontes/guia.py) lê os desenhos e [modelo.html](Fontes/modelo.html) e gera o memorial e o site. Use os comandos a partir da raiz. O primeiro comando prepara uma árvore separada da R20. O segundo gera uma cópia em Recriacao21, sem substituir o Blender de trabalho. O parâmetro --fotos refaz as perspectivas nessa cópia em equipamento com Metal. Os três últimos comandos atualizam os documentos da raiz.
+- [R22.json](Fontes/R22.json) registra as medidas de estudo. [geometria.json](Fontes/geometria.json) registra as vistas, cenas e trechos. O [script de revisão](Fontes/revisao22.py) reproduz a mudança de R21 para R22 no Blender 5.2. Os componentes paramétricos e os desenhos compartilham algumas medidas. Uma edição manual do arquivo Blender exige atualizar os desenhos e as vistas correspondentes.
+- [plantas.py](Fontes/plantas.py) recompõe PDF, DXF, SVG e o índice das folhas com Python e ReportLab. [guia.py](Fontes/guia.py) lê os desenhos e [modelo.html](Fontes/modelo.html) e gera o memorial e o site. Use os comandos a partir da raiz. O primeiro comando prepara uma árvore separada da R21. O segundo gera uma cópia em Recriacao22, sem substituir o Blender de trabalho. O parâmetro --fotos refaz as perspectivas nessa cópia em equipamento com Metal. Os três últimos comandos atualizam os documentos da raiz.
 
 ~~~
-git worktree add --detach ../referencia-r20 53ec7ff
-/Applications/Blender.app/Contents/MacOS/Blender -b --factory-startup ../referencia-r20/Casa-Sitio.blend -P Fontes/revisao21.py -- --fotos
+git worktree add --detach ../referencia-r21 5285925
+/Applications/Blender.app/Contents/MacOS/Blender -b --factory-startup ../referencia-r21/Casa-Sitio.blend -P Fontes/revisao22.py -- --fotos
 # Depois de conferir e incorporar o modelo, as perspectivas e a geometria
-python3 Fontes/calculo21.py
+python3 Fontes/calculo22.py
 python3 Fontes/plantas.py
 python3 Fontes/guia.py
 ~~~
