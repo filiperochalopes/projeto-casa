@@ -229,12 +229,13 @@
     "20": "Escritório | mesa lateral e visor livre",
     "58": "Escritório | três monitores e carpete",
     "60": "Suíte 1 | dormitório e acesso ao banho",
-    "53": "M3 | chave de pulso na varanda",
-    "57": "Subsolo | QDG, essenciais e comando Q3",
-    "59": "Cinema | persiana e guias laterais"
+    "59": "Cinema | persiana e guias laterais",
+    "53": "M3 | chave de pulso na tampa de Q3",
+    "57": "Sala de controle | D1, QDG, QDE e Q3",
+    "61": "Registros | caixa, pressão e chuva"
   },
   "cenas": {
-    "01": "R20 PRINCIPAL | Casa de sítio | 60 vistas",
+    "01": "R21 PRINCIPAL | Casa de sítio | 61 vistas",
     "02": "Subsolo",
     "03": "Térreo C | social e suíte 2",
     "04": "Mezanino I | banho de casal",

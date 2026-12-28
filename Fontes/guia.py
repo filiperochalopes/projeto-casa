@@ -1,10 +1,10 @@
-"""Recria o índice de desenhos, a navegação e o memorial da pasta R20."""
+"""Recria o índice de desenhos, a navegação e o memorial da pasta R21."""
 from pathlib import Path
 import json,html
 src=Path(__file__).resolve().parent
 base=src.parent
 def get(f):return json.loads((src/(f+'.json')).read_text())
-g=get('geometria');params=get('R20');params['eletrica']=get('Cargas20');sheets=get('pranchas')
+g=get('geometria');params=get('R21');params['eletrica']=get('Cargas21');sheets=get('pranchas');etapas=get('Etapas21')
 views={'F%02d'%int(n):s.replace(' | ',' · ') for n,s in sorted(g['fotos'].items(),key=lambda row:int(row[0]))}
 views.update({'S'+k:s.replace(' | ',' · ') for k,s in sorted(g['cenas'].items()) if k not in ['01','08']})
 ai={'F07':'Casa','F17':'Banho','F14':'Cinema','F30':'Praca'}
@@ -16,13 +16,57 @@ def bullet(a):return '\n'.join('- '+i for i in a)
 idx='\n'.join('| '+a[:2]+' | '+b+' | [DXF](CAD/'+a+'.dxf) · [SVG](Plantas/'+a+'.svg) |' for a,b,*_ in sheets)
 md="""# Casa de sítio · Bahia
 
-**R20  /  28 de dezembro de 2026  /  Estudo preliminar**
+**R21  /  28 de dezembro de 2026  /  Estudo preliminar**
 
-Abra [Abrir.html](Abrir.html) na pasta do projeto. A consulta é offline. O arquivo de trabalho é [Casa-Sitio.blend](Casa-Sitio.blend) e o [caderno A3](Plantas.pdf) reúne as 36 folhas. As subpastas R10 e R11 preservam as revisões anteriores.
+Abra [Abrir.html](Abrir.html) na pasta do projeto. A consulta é offline. O arquivo de trabalho é [Casa-Sitio.blend](Casa-Sitio.blend) e o [caderno A3](Plantas.pdf) reúne as 38 folhas. As subpastas R10 e R11 preservam as revisões anteriores.
 
-## O que mudou na R20
+## O que mudou na R21
 
-A [R19](https://github.com/filiperochalopes/projeto-casa/tree/baa782d40956afda430533598bbfb8d7894c549e) preserva a situação anterior. A R20 separa a chamada na varanda do comando da bomba no subsolo, libera a área externa junto ao pomar e detalha a sala de vídeo na folha 36. A galeria compara o estudo do escritório com o render.
+A [R20](https://github.com/filiperochalopes/projeto-casa/tree/53ec7ff5d9b76b78e19f6e1d95656f88822c9640) está no histórico. A cena principal agora abre na central. O visor de água continua disponível em F20.
+
+## Central de comando no subsolo
+
+[Planta 37](Plantas/37-Central.svg) · [Parede seca](Perspectivas/F57.jpg) · [Chave de emergência](Perspectivas/F53.jpg) · [Volantes de água](Perspectivas/F61.jpg)
+
+A sala mede 4,50 × 4,45 m livres no estudo, aproximadamente 20 m². Entrando pela garagem, os comandos ficam à direita e a hidráulica à esquerda. Manter a porta e a faixa de circulação desimpedidas. A planta da central é um estudo de posição. As manobras elétricas, a automação e as válvulas ainda precisam de especificação profissional.
+
+| Ponto | Função proposta | O que permanece local |
+|---|---|---|
+| D1 | Indicação de carga e ajuste de reserva pelo controlador do inversor. Comando de B1, B4, B2 e RG0. Tela de 80% meramente ilustrativa | BMS, seccionamento, proteção CC e transferência intertravada no sistema de reserva. Confirmar compatibilidade e comunicação local cabeada |
+| QDG e QDE | Distribuição geral e cinco circuitos essenciais. Banco externo dedicado de 10,24 kWh nominais | Medição na entrada, proteção das fontes e cortes de serviço perto dos equipamentos |
+| Q3 com M3 | Solicitação momentânea na tampa. Automação de B3 e alarme independentes de D1 | Níveis, seccionamento e isolamento RG3 no poço. Alarme da bacia em separado |
+| RG1 | Registro do recalque B1 de P1 para a caixa superior | Boia e proteção contra operação a seco |
+| RG4 | Registro da pressurizadora B4 para H17 | Engate e proteção contra refluxo no uso |
+| RG2 | Registro de chuva B2 antes das derivações | Isolamentos setoriais, filtro, B2H tampada e gotejo condicionado à qualidade da água |
+| RG0 | Corte da água fria de consumo por comando de D1 | Válvula atuada junto à saída da caixa, com indicação de posição e recurso manual. Preservar alimentação, alívio e expansão previstos para o sistema de água quente |
+
+**Por que manter o banco fora.** O abrigo técnico existente evita concentrar baterias, inversor e registros num espaço subterrâneo sujeito à entrada de água. Conferir a cota do próprio abrigo, temperatura, proteção contra intempéries, afastamentos, ventilação e segurança contra incêndio segundo o fornecedor e o responsável local. Exemplo de [restrições de exposição à água e ventilação](https://www.tesla.com/support/energy/powerwall/install/pre-installation) para ilustrar o critério, sem escolha de equipamento. A localização dos quadros também exige demonstrar proteção contra inundação. Não acessar o subsolo alagado para manobras. Prever corte de emergência acessível a partir de área seca e segura, inclusive para fontes alternativas.
+
+**Controle e segurança.** Priorizar a interface nativa do inversor com extensão na central e seletores simples nos comandos das bombas. Não pressupor internet nem controlador industrial. A reserva, a partida automática e os alarmes devem permanecer autônomos se a tela ou a comunicação falhar. Validar a lógica de falha segura de RG0. O sinal remoto é diferente do isolamento para manutenção. Os cortes locais e proteções permanecem. O alarme deve ser perceptível fora do subsolo, inclusive durante a noite.
+
+**Parede hidráulica.** Três volantes em ramais independentes. Separação física da água pluvial, identificação, anteparos contra jatos, bandeja, detector de água e drenagem com destino seguro a projetar. Verificar risco de retorno e falha de energia. Não passar água sobre os quadros. Validar fechamento com bombas bloqueadas, alívio, retenções, intertravamento por posição e proteção contra transientes. Nenhum desvio para a água de chuva pode alimentar a rede potável. Fechar RG1 não corta o volume de água que já está na torre. RG0 atende a distribuição fria da casa. Para uma parada completa incluir H17, o circuito quente, possíveis retornos, pressões residuais e a entrada da concessionária ainda por definir.
+
+**Custo das rotas.** Os traçados do modelo medem aproximadamente 45 m de B1 até a caixa, 49 m de B4 até o patamar e 21 m no tronco de B2 até a divisão. São eixos ilustrativos. Recalcular diâmetro, perdas e ponto de operação. Orçar o desvio, juntas, selagens de passagem pelo arrimo e acesso de manutenção antes de executar. Confirmar as cotas do esgoto e prumadas em projeto coordenado.
+
+## Obra em oito etapas
+
+[Prancha 38](Plantas/38-Etapas.svg) · [Simulador de caixa](Abrir.html#obra) · [Critérios por etapa](Fontes/Etapas21.json)
+
+A ordem representa pacotes de contratação com sobreposições técnicas. Não se deve abrir todo o lote e aguardar a etapa seguinte. As contenções e a drenagem acompanham a escavação. Não fazer pausa entre 02 e 05 sem solução técnica para o estado provisório. Antes de iniciar a etapa 02, reservar recursos para alcançar a etapa 05. Antes da etapa 06, verificar a possibilidade legal e prática de ocupação parcial.
+
+@@OBRA21@@
+
+### Escavadeira e orçamento
+
+O retângulo do corpo principal tem 12 × 17,50 m. A diferença entre o terreno de referência a −0,15 e o piso a −2,95 é de 2,80 m. O prisma idealizado mede 588 m³. Este valor não é um quantitativo de escavação ou transporte. Considerar cotas reais, fundo estrutural, contenções, empolamento, rampa, reaterro, espaço de serviço, solo reutilizável e destino autorizado.
+
+- Cotar separadamente mobilização, horas produtivas, carregamento, caminhões, destinação, drenagem provisória, contenções e compactação. Comparar uma campanha com outra que preserve acesso ao fundo para a segunda viagem. Agrupar somente frentes tecnicamente liberadas e com recursos para concluir. Valas curtas devem acompanhar o assentamento e o controle de qualidade.
+- Preparar o encontro do lago com o arrimo do escritório, a moldura do visor, impermeabilização e proteções agora. Confirmar esforços em ambos os sentidos com lago cheio, vazio e lençol elevado. Se o lago depender da mesma contenção ou do acesso que será fechado, antecipar a obra civil necessária. Evitar cavas abandonadas. Se houver pausa, proteger o vão por solução calculada.
+- Reservar cotas para P1, C1, poço de B3, tratamento sanitário e drenagem. Há apenas 3,70 m no desenho entre o tratamento por evapotranspiração e o tanque das tilápias. Não abrir essas cavas antes de validar ou rever a implantação sanitária. A rampa precisa de captação e destino próprios a dimensionar. B3 atende o jardim de chuva. Não contar com ela para drenar a garagem.
+- Antes da primeira escavação, pedir preço comparativo para subsolo integral e versão reduzida que conserve o escritório, a escada e a central e passe a garagem ao terreno. Comparar também um lago sem visor. As duas economias são hipóteses a cotar. O arquivo 3D atual mantém o programa completo.
+- Estimar cada etapa por quantidades, composições e preços locais. Incluir projetos, licenças, fretes, administração, proteções, manutenção da obra parada, reajustes e imprevistos. Use a [ficha de cotações](Cotacoes.csv) para comparar o mesmo escopo. O simulador soma cotações, aplica a margem informada e calcula a diferença após o saldo disponível. O número de meses arredonda essa diferença para cima conforme o aporte mensal, sem juros ou correção. Não é uma previsão de prazo de obra.
+
+Referências · [NR 18, escavações e fundações](https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/normas-regulamentadora/normas-regulamentadoras-vigentes/NR18atualizada2026I.pdf#page=8) · [SINAPI da CAIXA](https://www.caixa.gov.br/poder-publico/modernizacao-gestao/sinapi/Paginas/default.aspx) · [Cuidados em caso de inundação](https://miniapps.saude.gov.br/guia-clima/como-podemos-contribuir/populacao-em-geral/enchentes-e-inundacoes).
 
 [Suíte 1](Perspectivas/F60.jpg) · [Quarto](Perspectivas/F12.jpg) · [Suíte 2](Perspectivas/F45.jpg) · [Suíte master](Perspectivas/F15.jpg)
 
@@ -52,7 +96,7 @@ Referências de projeto · [Caminhos de transmissão entre ambientes, NRC Canad�
 
 ### Pomar e drenagem
 
-O [jardim de chuva](Perspectivas/F51.jpg) fica depois das frutíferas, entre o pomar e a Rua Norte. Mantêm-se o fechamento com portão de serviço e o gotejo. O poço de B3 fica no setor cercado. A [chave de pulso M3](Perspectivas/F53.jpg) fica na varanda e o [quadro Q3](Perspectivas/F57.jpg) na casa técnica do subsolo. Consulte as folhas [19 a 22](Plantas.pdf#page=19), [25](Plantas.pdf#page=25), [26](Plantas.pdf#page=26), [28](Plantas.pdf#page=28) e [31](Plantas.pdf#page=31).
+O [jardim de chuva](Perspectivas/F51.jpg) fica depois das frutíferas, entre o pomar e a Rua Norte. Mantêm-se o fechamento com portão de serviço e o gotejo. O poço de B3 fica no setor cercado. A [chave de pulso M3](Perspectivas/F53.jpg) fica na porta de Q3 e o [quadro Q3](Perspectivas/F57.jpg) na casa técnica do subsolo. Consulte as folhas [19 a 22](Plantas.pdf#page=19), [25](Plantas.pdf#page=25), [26](Plantas.pdf#page=26), [28](Plantas.pdf#page=28) e [31](Plantas.pdf#page=31).
 
 ### Leitura dos quadros
 
@@ -65,7 +109,7 @@ Para ver por dentro, abra o [quadro didático](Perspectivas/S34.jpg), o [corte v
 ### Manutenção da torre
 
 - **H17** fica 0,90 m acima do piso do patamar. A proposta liga o engate à pressurizadora B4 da reserva potável P1 de 5.000 L por uma linha fria exclusiva. B1 continua enchendo a caixa de 1.000 L. Chuva e água quente ficam separadas. C18 alimenta B4. Ver [08](Plantas.pdf#page=8), [11](Plantas.pdf#page=11) e [24](Plantas.pdf#page=24).
-- **Ponto de trabalho a confirmar**. A meta de 10 L/min com 2 bar residuais no engate combina 20,4 m de pressão, 10,49 m de elevação entre nível mínimo suposto de −2,00 m e torneira a +8,49 m e 4 m de perdas estimadas. A curva de B4 deve passar por cerca de **34,9 mca a 10 L/min**. Medir no equipamento e acrescentar perdas da mangueira se a exigência for na máquina. Conferir nível de P1, diâmetro, pressão de fechamento, partida e ciclos. Como comparação, ver a [entrada de água do exemplo Kärcher](https://s1.kaercher-media.com/documents/manuals/raw/000/BTA-5780630-000-00.pdf). O equipamento definitivo pode exigir outros valores.
+- **Ponto de trabalho a confirmar**. A meta de 10 L/min com 2 bar residuais no engate combina 20,4 m de pressão, 10,49 m de elevação entre nível mínimo suposto de −2,00 m e torneira a +8,49 m mais as perdas reais. A nova linha de 49,07 m inclui o desvio para RG4. A curva de B4 deve atender a cerca de **30,9 mca mais as perdas a 10 L/min**. Medir no equipamento e acrescentar perdas da mangueira se a exigência for na máquina. Conferir nível de P1, diâmetro, pressão de fechamento, partida e ciclos. Como comparação, ver a [entrada de água do exemplo Kärcher](https://s1.kaercher-media.com/documents/manuals/raw/000/BTA-5780630-000-00.pdf). O equipamento definitivo pode exigir outros valores.
 - Prever registro, controle de pressão, proteção contra refluxo apropriada ao risco, drenagem e bloqueio por nível baixo. Preservar a reserva de consumo. A retenção na bomba é insuficiente para evitar retrossifonagem no engate.
 - **E17** fica a 1,20 m do piso interno junto ao batente. O conjunto grande de corte externo foi retirado. A projeção de 1,145 m na folha 24 mede a diferença longitudinal entre eixos. Conferir zona molhada, respingos, ventilação, vedação com plugue inserido, acesso ao boiler, manobra da porta e passagem protegida para o cabo. Não prensar sob a porta nem cruzar a circulação. Prever seccionamento bloqueável no QDG, PE e DDR individual até 30 mA em C17. Confirmar se há necessidade de comando adicional na área seca, corrente, tensão e padrão doméstico da tomada pela placa da lavadora. Os 2.200 VA são uma hipótese.
 - **Limpeza das placas**. Preferir trabalho a partir do solo. Usar água a baixa pressão e acessórios aceitos pelo fabricante do módulo efetivamente escolhido. Excluir lava-jato das placas, tomadas, caixas e conectores. O ponto é de apoio à manutenção geral. Evitar cabos e mangueiras na circulação, conectores molhados e qualquer operação simultânea que exponha a parte elétrica à água. Serviço em altura ou em equipamentos elétricos exige profissional habilitado, análise de risco e método seguro. Os módulos iluminados podem manter tensão em CC mesmo após desligar a rede.
@@ -163,7 +207,7 @@ A [R14](https://github.com/filiperochalopes/projeto-casa/tree/14b252bb65dd456c87
 | Produção | Tilápias nos fundos, próximas das bananeiras e do galinheiro | Local anterior liberado para o gramado |
 | Água | B1 para água potável, B2 para chuva, B3 para emergência e B4 para serviço na torre | A v9 só indicava a tampa da cisterna pluvial |
 | Cobertura | Patamar ampliado e portão oeste. Ver folhas 05, 11 e 23. | Desembarque fechado na R15 |
-| Navegação | 60 câmeras fixas e uma de percurso, com 34 trechos | As versões anteriores estão nas pastas de histórico |
+| Navegação | 61 câmeras fixas e uma de percurso, com 34 trechos | As versões anteriores estão nas pastas de histórico |
 
 ## Plantas e orientação
 
@@ -174,7 +218,7 @@ A [R14](https://github.com/filiperochalopes/projeto-casa/tree/14b252bb65dd456c87
 - Terreno de 60 × 80 m, com 4.800 m². Norte na parte inferior da planta, na rua. Leste à esquerda de quem entra. A referência (0,0) é o canto interno sudeste da casa.
 - O desenho adota X crescente para oeste e Y crescente para norte, para baixo na tela. Blender usa (X, −Y, Z) em metros. DXF usa (1.000 × X, −1.000 × Y) em milímetros. As plantas em coordenadas do lote têm a mesma origem. Os detalhes de corte e elevação das folhas 10 e 11 usam eixos locais.
 - DXF ASCII R12 em escala real. Se o leitor pedir unidade, selecione milímetros. A frente mede 60.000 unidades. Cotas grafadas em metros com linhas e textos independentes, sem vínculo automático. Acentos simplificados no DXF para compatibilidade. Use o PDF em A3 a 100% para conferir a escala gráfica.
-- Os desenhos são uma reconstituição vetorial da geometria e das medidas do estudo. Esquadrias, mobiliário, símbolos, folgas e giros de portas requerem conferência. As folhas 01 e 08 usam 1:400. A folha 05 usa 1:125, a 09 usa 1:200, as folhas 10 e 11 usam 1:50, as folhas 14 e 18 usam 1:25 e as folhas 17 e 20 usam 1:30. A 21 usa 1:200 e a 22 usa 1:15. As demais usam 1:100.
+- Os desenhos são uma reconstituição vetorial da geometria e das medidas do estudo. Esquadrias, mobiliário, símbolos, folgas e giros de portas requerem conferência. As folhas 01 e 08 usam 1:400. A folha 05 usa 1:125, a 09 usa 1:200, as folhas 10 e 11 usam 1:50, as folhas 14 e 18 usam 1:25 e as folhas 17 e 20 usam 1:30. A 21 usa 1:200 e a 22 usa 1:15. A folha 37 usa 1:26. A 38 é um roteiro sem escala. Para cada vista, consultar o rodapé do PDF.
 - As camadas M-EXAUSTAO, A-PAREDES, A-PORTAS, A-VIDROS, A-MOBILIARIO, A-LOUCAS, A-AMBIENTES, A-COTAS, L-VEGETACAO, H-POTAVEL, H-PLUVIAL, H-EXTRAVASOR, H-EMERGENCIA, H-RECALQUE-B3, E-ALARME, L-JARDIM-CHUVA, H-ESGOTO, H-CINZAS, H-VENT e H-ESPERA permitem alterações separadas. Sobreponha 03 e 06 ou 04 e 07 sem mover a origem.
 
 ## Ambientes e escala
@@ -239,7 +283,7 @@ A [planta 19](Plantas.pdf#page=19) mostra o trajeto proposto. Os [cortes 20](Pla
 | Grelha S1 | −0,80 | Lâmina de referência de 19 cm. Há 9,5 cm de diferença até a boca e só 4,5 cm de diferença entre a boca e S2. Verificar remanso |
 | S1 → CP2 | −1,10 a −1,16 | Trajeto de 3,29 m até a inspeção. Indicação do fundo interno dos tubos |
 
-**Pomar.** A infiltração pode favorecer a umidade perto das frutíferas, mas o alcance das raízes e a permeabilidade são desconhecidos. Para ter controle, o ramal B2P prevê 46,60 m de linha a partir de C1 até a distribuição do primeiro setor, com derivações para seis árvores. Reservar filtro, válvula de setor, regulação e gotejamento localizado. Compatibilizar uso simultâneo de B2, vazão, tratamento, destinação da água e restrições sanitárias. Manter E1 independente da irrigação. Verificar afastamentos dos troncos e passagens sob raízes em campo.
+**Pomar.** A infiltração pode favorecer a umidade perto das frutíferas, mas o alcance das raízes e a permeabilidade são desconhecidos. Para ter controle, o ramal B2P prevê 46,51 m de linha desde a derivação após RG2 até a distribuição do primeiro setor, com derivações para seis árvores. Reservar filtro, válvula de setor, regulação e gotejamento localizado. Compatibilizar uso simultâneo de B2, vazão, tratamento, destinação da água e restrições sanitárias. Manter E1 independente da irrigação. Verificar afastamentos dos troncos e passagens sob raízes em campo.
 
 **Faixa de serviço.** Manter o acesso ao portão livre e impedir a entrada de animais na bacia e junto às tampas e à irrigação.
 
@@ -249,7 +293,7 @@ Compare o [leito seco](Perspectivas/F51.jpg), a [lâmina até a grelha](Perspect
 
 ### Segunda via de drenagem
 
-[Planta da frente norte](Plantas.pdf#page=21) · [Corte de B3](Plantas.pdf#page=22) · [Chave M3 na varanda](Perspectivas/F53.jpg) · [Corte 3D](Perspectivas/S29.jpg) · [Traçado 3D](Perspectivas/S30.jpg)
+[Planta da frente norte](Plantas.pdf#page=21) · [Corte de B3](Plantas.pdf#page=22) · [Chave M3 em Q3](Perspectivas/F53.jpg) · [Corte 3D](Perspectivas/S29.jpg) · [Traçado 3D](Perspectivas/S30.jpg)
 
 A primeira saída funciona por gravidade. A segunda tem grelha, poço e tubo de recalque próprios. B3 é uma bomba pluvial submersível dedicada à emergência. A bomba B2 continua atendendo ao reaproveitamento da água da cisterna.
 
@@ -258,7 +302,7 @@ A primeira saída funciona por gravidade. A segunda tem grelha, poço e tubo de 
 | S1 → CP2 → G | A primeira grelha fica a −0,80 m. A tubulação PG cai 1% nos 1,18 m entre CP2 e G. A caixa G tem previsão de retenção contra retorno |
 | S2 → PB3 → B3 → R | Com mais 5 cm de água, a segunda grelha, a −0,75 m, alimenta o poço por tubo independente. A bomba descarrega pelo recalque RM de 1,38 m em planta entre os eixos de PB3 e R, com válvula de retenção e registro de isolamento |
 | Q3 | Comando e proteção de B3 na casa técnica seca no subsolo, ao lado do QDE. Verificar cota de inundação, acesso restrito e alimentação de emergência |
-| M3 | Chave com retorno por mola, na varanda, com indicadores Bomba e Alerta. Espelho de 95 × 145 mm. Somente sinal de comando. Especificar proteção contra intempéries e acionamento acidental |
+| M3 | Chave com retorno por mola, em Q3, com indicadores Bomba e Alerta. Espelho de 95 × 145 mm. Somente sinal de comando. Especificar proteção contra umidade e acionamento acidental |
 
 **As duas esperas ficam dentro do terreno**, a 0,65 m da divisa. A cota de fundo de G é −1,1718 m. Um prolongamento reto de 65 cm a 1% chegaria à testada a −1,1783 m. É uma hipótese geométrica. Faltam as cotas da rua e do receptor. Em R o eixo do tubo pressurizado foi representado a −0,63 m. A cota da saída real depende do receptor. Não há ligação à rua nem autorização de lançamento. Essas esperas não podem ser tratadas como descargas operacionais. Nunca ligar o recalque ao esgoto, ao lago ou ao tanque dos peixes.
 
@@ -385,7 +429,7 @@ Cotas e espessuras são hipóteses para visualização. Dimensionar capacidade d
 
 ## Como navegar no Blender
 
-A cena 01 abre no quadro 20, no escritório. A cena 03 mostra a planta padrão. As cenas 24 e 25 são a alternativa B. Veja o banho master em F17 e F50, a escada em F41, a despensa em F47, o lago em F48 e a horta em F49. F51 e F52 mostram o jardim. F53 mostra a chave na varanda, F57 os quadros e F58 a estação com três telas. F14, F23 e F59 mostram a sala de vídeo e a persiana. As cenas 27 e 28 mostram a lâmina de referência e o corte do sistema. Se necessário, use o menu **View → Cameras → Active Camera** ou o zero do teclado numérico. As setas mudam o quadro. A cena 01 é um índice de tomadas independentes. A cena 08 tem apenas uma câmera com movimento contínuo dentro de cada trecho. Use a linha do tempo para parar e observar detalhes. Entre ambientes distantes há cortes, sem atravessar paredes. Nenhum vídeo foi exportado.
+A cena 01 abre no quadro 57, na central. A cena 03 mostra a planta padrão. As cenas 24 e 25 são a alternativa B. Veja o banho master em F17 e F50, a escada em F41, a despensa em F47, o lago em F48 e a horta em F49. F51 e F52 mostram o jardim. F53 mostra a chave em Q3, F61 os registros, F20 o escritório e F58 a estação com três telas. F14, F23 e F59 mostram a sala de vídeo e a persiana. As cenas 27 e 28 mostram a lâmina de referência e o corte do sistema. Se necessário, use o menu **View → Cameras → Active Camera** ou o zero do teclado numérico. As setas mudam o quadro. A cena 01 é um índice de tomadas independentes. A cena 08 tem apenas uma câmera com movimento contínuo dentro de cada trecho. Use a linha do tempo para parar e observar detalhes. Entre ambientes distantes há cortes, sem atravessar paredes. Nenhum vídeo foi exportado.
 
 | Cena | Conteúdo |
 |---|---|
@@ -414,14 +458,14 @@ Os códigos F indicam o quadro da cena 01. Os códigos S indicam a cena correspo
 
 - [R11](R11/Abrir-R11.html) conserva a configuração com social único e a banheira de casal. A [R10](R10/Abrir.html) preserva a versão anterior. O [memorial de origem](R11/Fontes/Base/Memorial-original.html) está junto da base v9.
 - Mantenha os arquivos atuais na raiz da pasta. Para alterações, confira primeiro a opção C + I. As cenas de alternativa compartilham objetos com o modelo principal. Para editar apenas uma variante, duplique a geometria específica antes de modificá-la.
-- [R20.json](Fontes/R20.json) registra as medidas de estudo. [geometria.json](Fontes/geometria.json) registra as vistas, cenas e trechos. O [script de revisão](Fontes/revisao20.py) reproduz a mudança de R19 para R20 no Blender 5.2. Os componentes paramétricos e os desenhos compartilham algumas medidas. Uma edição manual do arquivo Blender exige atualizar os desenhos e as vistas correspondentes.
-- [plantas.py](Fontes/plantas.py) recompõe PDF, DXF, SVG e o índice das folhas com Python e ReportLab. [guia.py](Fontes/guia.py) lê os desenhos e [modelo.html](Fontes/modelo.html) e gera o memorial e o site. Use os comandos a partir da raiz. O primeiro comando prepara uma árvore separada da R19. O segundo gera uma cópia em Recriacao20, sem substituir o Blender de trabalho. O parâmetro --fotos refaz as perspectivas nessa cópia em equipamento com Metal. Os três últimos comandos atualizam os documentos da raiz.
+- [R21.json](Fontes/R21.json) registra as medidas de estudo. [geometria.json](Fontes/geometria.json) registra as vistas, cenas e trechos. O [script de revisão](Fontes/revisao21.py) reproduz a mudança de R20 para R21 no Blender 5.2. Os componentes paramétricos e os desenhos compartilham algumas medidas. Uma edição manual do arquivo Blender exige atualizar os desenhos e as vistas correspondentes.
+- [plantas.py](Fontes/plantas.py) recompõe PDF, DXF, SVG e o índice das folhas com Python e ReportLab. [guia.py](Fontes/guia.py) lê os desenhos e [modelo.html](Fontes/modelo.html) e gera o memorial e o site. Use os comandos a partir da raiz. O primeiro comando prepara uma árvore separada da R20. O segundo gera uma cópia em Recriacao21, sem substituir o Blender de trabalho. O parâmetro --fotos refaz as perspectivas nessa cópia em equipamento com Metal. Os três últimos comandos atualizam os documentos da raiz.
 
 ~~~
-git worktree add --detach ../referencia-r19 baa782d
-/Applications/Blender.app/Contents/MacOS/Blender -b --factory-startup ../referencia-r19/Casa-Sitio.blend -P Fontes/revisao20.py -- --fotos
+git worktree add --detach ../referencia-r20 53ec7ff
+/Applications/Blender.app/Contents/MacOS/Blender -b --factory-startup ../referencia-r20/Casa-Sitio.blend -P Fontes/revisao21.py -- --fotos
 # Depois de conferir e incorporar o modelo, as perspectivas e a geometria
-python3 Fontes/calculo20.py
+python3 Fontes/calculo21.py
 python3 Fontes/plantas.py
 python3 Fontes/guia.py
 ~~~
@@ -441,7 +485,7 @@ with (base/'CAD'/'Circuitos.csv').open('w',encoding='utf-8-sig',newline='') as d
     out.writerow(r+[len(c['pontos']),pf,perfis[pf],c['quadro'],220,c['va'] or '',*map(num,c['usoSim']),num(c['m']),'' if c['reserva'] else c['par'],'' if c['reserva'] else c['fase'],*map(num,[c['amp'],c['teste'],c['mm'],c['dv']]),'','','',obs])
     table.append('| '+' | '.join(r+[pf+' · '+perfis[pf]])+' |')
 md=md.replace('@@CIRCUITOS@@','\n'.join(table))
+md=md.replace('@@OBRA21@@','\n\n'.join('#### %02d · '%(i+1)+r[0]+'\n\n'+r[2]+' '+r[3]+'\n\n**'+r[4]+'**' for i,r in enumerate(etapas)))
 (base/'Projeto.md').write_text(md)
-payload={'eletrica':params['eletrica'],'cobertura':params['acesso'],'views':views,'tour':g['passeio'],'ai':ai,'sheets':sheets,'pl':[(base/'Plantas'/(x[0]+'.svg')).read_text() for x in sheets],'dxf':[(base/'CAD'/(x[0]+'.dxf')).read_text() for x in sheets]}
+payload={'etapas':etapas,'eletrica':params['eletrica'],'cobertura':params['acesso'],'views':views,'tour':g['passeio'],'ai':ai,'sheets':sheets,'pl':[(base/'Plantas'/(x[0]+'.svg')).read_text() for x in sheets],'dxf':[(base/'CAD'/(x[0]+'.dxf')).read_text() for x in sheets]}
 (base/'Abrir.html').write_text((src/'modelo.html').read_text().replace('/*PROJETO*/',json.dumps(payload,ensure_ascii=False).replace('</','<\\/')))
-

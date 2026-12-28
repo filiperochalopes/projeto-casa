@@ -57,7 +57,7 @@
 <text data-l="t" transform="translate(17.56 14.624) rotate(0)" y="0.0931"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.278" fill="#1c3936">Q3   /   SUBSOLO</text>
 <text data-l="eq" transform="translate(17.56 15.053) rotate(0)" y="0.0744"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.222" fill="#162e3b">corte, DPS, DR* e proteção de B3</text>
 <path d="M14.81 11.005 L20.31 11.005 L20.31 12.615 L14.81 12.615 Z" data-l="es" stroke="#496551" stroke-width="0.031" fill="#e4f0ed" />
-<text data-l="t" transform="translate(17.56 11.604) rotate(0)" y="0.0931"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.278" fill="#1c3936">M3   /   VARANDA</text>
+<text data-l="t" transform="translate(17.56 11.604) rotate(0)" y="0.0931"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.278" fill="#1c3936">M3   /   TAMPA Q3</text>
 <text data-l="es" transform="translate(17.56 12.033) rotate(0)" y="0.0744"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.222" fill="#496551">pulso para solicitar um ciclo</text>
 <path d="M17.56 12.616 L17.56 14.019" data-l="es" stroke="#496551" stroke-width="0.031" fill="none" stroke-dasharray="0.099 0.061" />
 <path d="M22.48 14.025 L27.44 14.025 L27.44 15.635 L22.48 15.635 Z" data-l="eq" stroke="#162e3b" stroke-width="0.043" fill="#edf1ee" />

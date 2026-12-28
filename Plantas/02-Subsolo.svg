@@ -183,10 +183,19 @@
 <path d="M11.631 19.549 L11.769 19.411" data-l="c" stroke="#79533e" stroke-width="0.016" fill="none" />
 <path d="M5.514 19.48 L11.786 19.48" data-l="c" stroke="#79533e" stroke-width="0.016" fill="none" />
 <text data-l="c" transform="translate(8.65 19.328) rotate(0)" y="0.0727" paint-order="stroke" stroke="#fffefa" stroke-width="0.0434" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.217" fill="#79533e">6,10</text>
+<path d="M4.305 6.117 L4.5 6.117 L4.5 6.843 L4.305 6.843 Z" data-l="eq" stroke="#162e3b" stroke-width="0.043" fill="#274941" />
+<text data-l="eq" transform="translate(3.84 6.48) rotate(0)" y="0.071" paint-order="stroke" stroke="#fffefa" stroke-width="0.0424" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.212" fill="#162e3b">D1</text>
+<path d="M0.015 8.056 L0.49 8.056 L0.49 8.477 L0.015 8.477 Z" data-l="b" stroke="#286aa5" stroke-width="0.053" fill="#dceceb" />
+<text data-l="a" transform="translate(0.837 8.268) rotate(0)" y="0.063" paint-order="stroke" stroke="#fffefa" stroke-width="0.0376" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.188" fill="#7a4d37">RG1</text>
+<path d="M0.015 7.306 L0.49 7.306 L0.49 7.727 L0.015 7.727 Z" data-l="b" stroke="#286aa5" stroke-width="0.053" fill="#dceceb" />
+<text data-l="a" transform="translate(0.837 7.518) rotate(0)" y="0.063" paint-order="stroke" stroke="#fffefa" stroke-width="0.0376" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.188" fill="#7a4d37">RG4</text>
+<path d="M0.015 6.286 L0.49 6.286 L0.49 6.707 L0.015 6.707 Z" data-l="g" stroke="#007662" stroke-width="0.049" fill="#dceceb" />
+<text data-l="a" transform="translate(0.837 6.498) rotate(0)" y="0.063" paint-order="stroke" stroke="#fffefa" stroke-width="0.0376" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.188" fill="#7a4d37">RG2</text>
+<path d="M0.03 5.968 L0.61 5.968 L0.61 8.91 L0.03 8.91 Z" data-l="n" stroke="#8a9a91" stroke-width="0.016" fill="none" stroke-dasharray="0.099 0.061" />
 <path d="M4.305 7.07 L4.5 7.07 L4.5 7.89 L4.305 7.89 Z" data-l="eq" stroke="#162e3b" stroke-width="0.043" fill="#244e47" />
-<text data-l="eq" transform="translate(3.84 7.48) rotate(0)" y="0.075" paint-order="stroke" stroke="#fffefa" stroke-width="0.0448" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.224" fill="#162e3b">QDG</text>
+<text data-l="eq" transform="translate(3.84 7.48) rotate(0)" y="0.0673" paint-order="stroke" stroke="#fffefa" stroke-width="0.0402" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.201" fill="#162e3b">QDG</text>
 <path d="M4.305 8.055 L4.5 8.055 L4.5 8.505 L4.305 8.505 Z" data-l="eg" stroke="#077356" stroke-width="0.037" fill="#244e47" />
-<text data-l="eg" transform="translate(3.84 8.28) rotate(0)" y="0.075" paint-order="stroke" stroke="#fffefa" stroke-width="0.0448" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.224" fill="#077356">QDE</text>
+<text data-l="eg" transform="translate(3.84 8.28) rotate(0)" y="0.0673" paint-order="stroke" stroke="#fffefa" stroke-width="0.0402" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.201" fill="#077356">QDE</text>
 <path d="M4.305 8.785 L4.5 8.785 L4.5 9.115 L4.305 9.115 Z" data-l="eu" stroke="#84489c" stroke-width="0.034" fill="#244e47" />
-<text data-l="eu" transform="translate(3.84 8.95) rotate(0)" y="0.075" paint-order="stroke" stroke="#fffefa" stroke-width="0.0448" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.224" fill="#84489c">Q3</text>
+<text data-l="eu" transform="translate(3.63 8.95) rotate(0)" y="0.0673" paint-order="stroke" stroke="#fffefa" stroke-width="0.0402" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.201" fill="#84489c">Q3/M3</text>
 </svg>

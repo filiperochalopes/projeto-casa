@@ -83,12 +83,21 @@
 <text data-l="t" transform="translate(2.22 8.82) rotate(0)" y="0.0642" paint-order="stroke" stroke="#fffefa" stroke-width="0.0383" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.1917" fill="#1c3936">TÉCNICA</text>
 <text data-l="t" transform="translate(8.32 6.48) rotate(0)" y="0.0642" paint-order="stroke" stroke="#fffefa" stroke-width="0.0383" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.1917" fill="#1c3936">OFICINA</text>
 <text data-l="t" transform="translate(5.78 14.35) rotate(0)" y="0.0642" paint-order="stroke" stroke="#fffefa" stroke-width="0.0383" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.1917" fill="#1c3936">GARAGEM</text>
+<path d="M4.305 6.117 L4.5 6.117 L4.5 6.843 L4.305 6.843 Z" data-l="eq" stroke="#162e3b" stroke-width="0.0387" fill="#274941" />
+<text data-l="eq" transform="translate(3.84 6.48) rotate(0)" y="0.0639" paint-order="stroke" stroke="#fffefa" stroke-width="0.0382" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.1908" fill="#162e3b">D1</text>
+<path d="M0.015 8.056 L0.49 8.056 L0.49 8.477 L0.015 8.477 Z" data-l="b" stroke="#286aa5" stroke-width="0.0477" fill="#dceceb" />
+<text data-l="a" transform="translate(0.837 8.268) rotate(0)" y="0.0567" paint-order="stroke" stroke="#fffefa" stroke-width="0.0338" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.1692" fill="#7a4d37">RG1</text>
+<path d="M0.015 7.306 L0.49 7.306 L0.49 7.727 L0.015 7.727 Z" data-l="b" stroke="#286aa5" stroke-width="0.0477" fill="#dceceb" />
+<text data-l="a" transform="translate(0.837 7.518) rotate(0)" y="0.0567" paint-order="stroke" stroke="#fffefa" stroke-width="0.0338" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.1692" fill="#7a4d37">RG4</text>
+<path d="M0.015 6.286 L0.49 6.286 L0.49 6.707 L0.015 6.707 Z" data-l="g" stroke="#007662" stroke-width="0.0441" fill="#dceceb" />
+<text data-l="a" transform="translate(0.837 6.498) rotate(0)" y="0.0567" paint-order="stroke" stroke="#fffefa" stroke-width="0.0338" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.1692" fill="#7a4d37">RG2</text>
+<path d="M0.03 5.968 L0.61 5.968 L0.61 8.91 L0.03 8.91 Z" data-l="n" stroke="#8a9a91" stroke-width="0.0144" fill="none" stroke-dasharray="0.0891 0.0549" />
 <path d="M4.305 7.07 L4.5 7.07 L4.5 7.89 L4.305 7.89 Z" data-l="eq" stroke="#162e3b" stroke-width="0.0387" fill="#244e47" />
-<text data-l="eq" transform="translate(3.84 7.48) rotate(0)" y="0.0675" paint-order="stroke" stroke="#fffefa" stroke-width="0.0403" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.2016" fill="#162e3b">QDG</text>
+<text data-l="eq" transform="translate(3.84 7.48) rotate(0)" y="0.0606" paint-order="stroke" stroke="#fffefa" stroke-width="0.0362" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.1809" fill="#162e3b">QDG</text>
 <path d="M4.305 8.055 L4.5 8.055 L4.5 8.505 L4.305 8.505 Z" data-l="eg" stroke="#077356" stroke-width="0.0333" fill="#244e47" />
-<text data-l="eg" transform="translate(3.84 8.28) rotate(0)" y="0.0675" paint-order="stroke" stroke="#fffefa" stroke-width="0.0403" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.2016" fill="#077356">QDE</text>
+<text data-l="eg" transform="translate(3.84 8.28) rotate(0)" y="0.0606" paint-order="stroke" stroke="#fffefa" stroke-width="0.0362" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.1809" fill="#077356">QDE</text>
 <path d="M4.305 8.785 L4.5 8.785 L4.5 9.115 L4.305 9.115 Z" data-l="eu" stroke="#84489c" stroke-width="0.0306" fill="#244e47" />
-<text data-l="eu" transform="translate(3.84 8.95) rotate(0)" y="0.0675" paint-order="stroke" stroke="#fffefa" stroke-width="0.0403" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.2016" fill="#84489c">Q3</text>
+<text data-l="eu" transform="translate(3.63 8.95) rotate(0)" y="0.0606" paint-order="stroke" stroke="#fffefa" stroke-width="0.0362" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.1809" fill="#84489c">Q3/M3</text>
 <path d="M4.5 7.48 L7.025 7.48 L7.025 2.43" data-l="eu" stroke="#84489c" stroke-width="0.0306" fill="none" stroke-dasharray="0.0891 0.0549" />
 <text data-l="eu" transform="translate(7.77 2.43) rotate(0)" y="0.0666" paint-order="stroke" stroke="#fffefa" stroke-width="0.0398" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.1989" fill="#84489c">C17</text>
 <text data-l="a" transform="translate(5.87 -1.27) rotate(0)" y="0.0663" paint-order="stroke" stroke="#fffefa" stroke-width="0.0396" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.198" fill="#7a4d37">COMANDO DA ESCADA EM C05</text>

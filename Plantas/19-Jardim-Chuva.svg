@@ -95,15 +95,14 @@
 <circle cx="-13.45" cy="59.35" r="0.26" data-l="rm" stroke="#68419a" stroke-width="0.13" fill="#fffefa" />
 <circle cx="-13.45" cy="57.97" r="0.605" data-l="rm" stroke="#68419a" stroke-width="0.13" fill="#eee7f6" />
 <text data-l="ov" transform="translate(-19.24 27.5) rotate(0)" y="0.1767" paint-order="stroke" stroke="#fffefa" stroke-width="0.1055" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.5275" fill="#057e81">E1</text>
-<path d="M-2.4 13 L-1.32 17.86 L-1.32 45.3 L-15.5 45.3" data-l="g" stroke="#007662" stroke-width="0.1225" fill="none" stroke-dasharray="0.2475 0.1525" />
+<path d="M-1.87 13 L-1.32 17.86 L-1.32 45.3 L-15.5 45.3" data-l="g" stroke="#007662" stroke-width="0.1225" fill="none" stroke-dasharray="0.2475 0.1525" />
 <path d="M-15 41.45 L-15 48.7" data-l="g" stroke="#007662" stroke-width="0.1225" fill="none" stroke-dasharray="0.2475 0.1525" />
 <path d="M-9 41.45 L-9 48.7" data-l="g" stroke="#007662" stroke-width="0.1225" fill="none" stroke-dasharray="0.2475 0.1525" />
 <path d="M-3 41.45 L-3 48.7" data-l="g" stroke="#007662" stroke-width="0.1225" fill="none" stroke-dasharray="0.2475 0.1525" />
 <text data-l="jc" transform="translate(-11.6 52.46) rotate(0)" y="0.1633" paint-order="stroke" stroke="#fffefa" stroke-width="0.0975" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.4875" fill="#557838">JC1</text>
 <path d="M4.5 8.95 L0.4 8.95 L0.4 10.66 L-0.32 10.66 L-0.32 17.64 L-17.18 17.64 L-17.18 58.05 L-14.08 58.05" data-l="qa" stroke="#bc5036" stroke-width="0.08" fill="none" stroke-dasharray="0.2475 0.1525" />
-<circle cx="-0.15" cy="10.66" r="0.18" data-l="qa" stroke="#bc5036" stroke-width="0.08" fill="#bc5036" />
-<text data-l="qa" transform="translate(1.78 10.66) rotate(0)" y="0.1876" paint-order="stroke" stroke="#fffefa" stroke-width="0.112" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.56" fill="#bc5036">M3</text>
-<text data-l="eq" transform="translate(2.83 9.69) rotate(0)" y="0.1843" paint-order="stroke" stroke="#fffefa" stroke-width="0.11" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.55" fill="#162e3b">Q3</text>
+<circle cx="4.5" cy="8.95" r="0.26" data-l="qa" stroke="#bc5036" stroke-width="0.08" fill="#bc5036" />
+<text data-l="eq" transform="translate(3.4 10.42) rotate(0)" y="0.1792" paint-order="stroke" stroke="#fffefa" stroke-width="0.107" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.535" fill="#162e3b">Q3 / M3</text>
 <text data-l="a" transform="translate(-9.52 61.69) rotate(0)" y="0.2178" paint-order="stroke" stroke="#fffefa" stroke-width="0.13" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.65" fill="#7a4d37">RUA NORTE</text>
 <text data-l="t" transform="translate(-12.4 9.51) rotate(0)" y="0.2295" paint-order="stroke" stroke="#fffefa" stroke-width="0.137" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.685" fill="#1c3936">CASA    /    FUNDOS</text>
 <text data-l="ov" transform="translate(-7.8 16.51) rotate(0)" y="0.1717" paint-order="stroke" stroke="#fffefa" stroke-width="0.1025" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.5125" fill="#057e81">CP1</text>
@@ -120,7 +119,7 @@
 <path d="M6.41 27.5 L10.53 27.5" data-l="g" stroke="#007662" stroke-width="0.1225" fill="none" stroke-dasharray="0.2475 0.1525" />
 <text data-l="g" transform="translate(21.41 27.5) rotate(0)" y="0.2454" paint-order="stroke" stroke="#fffefa" stroke-width="0.1465" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.7325" fill="#007662">B2P     /     POMAR</text>
 <text data-l="t" transform="translate(21.04 29.69) rotate(0)" y="0.2035" paint-order="stroke" stroke="#fffefa" stroke-width="0.1215" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.6075" fill="#1c3936">Gotejo setorizado proposto</text>
-<text data-l="t" transform="translate(21.04 31.24) rotate(0)" y="0.2035" paint-order="stroke" stroke="#fffefa" stroke-width="0.1215" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.6075" fill="#1c3936">46,60 m até a distribuição</text>
+<text data-l="t" transform="translate(21.04 31.24) rotate(0)" y="0.2035" paint-order="stroke" stroke="#fffefa" stroke-width="0.1215" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.6075" fill="#1c3936">46,51 m após a derivação</text>
 <text data-l="t" transform="translate(21.04 32.79) rotate(0)" y="0.2035" paint-order="stroke" stroke="#fffefa" stroke-width="0.1215" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.6075" fill="#1c3936">Seis frutíferas no setor inicial</text>
 <path d="M6.41 38.6 L10.53 38.6" data-l="qa" stroke="#bc5036" stroke-width="0.08" fill="none" stroke-dasharray="0.2475 0.1525" />
 <text data-l="qa" transform="translate(21.41 38.6) rotate(0)" y="0.2454" paint-order="stroke" stroke="#fffefa" stroke-width="0.1465" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.7325" fill="#bc5036">Q3     /     SUBSOLO</text>
@@ -128,7 +127,7 @@
 <text data-l="t" transform="translate(21.04 42.34) rotate(0)" y="0.2035" paint-order="stroke" stroke="#fffefa" stroke-width="0.1215" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.6075" fill="#1c3936">C21 no QDE   •   foto 57</text>
 <text data-l="t" transform="translate(21.04 43.89) rotate(0)" y="0.2035" paint-order="stroke" stroke="#fffefa" stroke-width="0.1215" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.6075" fill="#1c3936">Ver folhas 25, 28 e 31</text>
 <path d="M6.41 49.7 L10.53 49.7" data-l="qa" stroke="#bc5036" stroke-width="0.08" fill="none" stroke-dasharray="0.2475 0.1525" />
-<text data-l="qa" transform="translate(21.41 49.7) rotate(0)" y="0.2454" paint-order="stroke" stroke="#fffefa" stroke-width="0.1465" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.7325" fill="#bc5036">M3     /     VARANDA</text>
+<text data-l="qa" transform="translate(21.41 49.7) rotate(0)" y="0.2454" paint-order="stroke" stroke="#fffefa" stroke-width="0.1465" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.7325" fill="#bc5036">M3     /     EM Q3</text>
 <text data-l="t" transform="translate(21.04 51.89) rotate(0)" y="0.2035" paint-order="stroke" stroke="#fffefa" stroke-width="0.1215" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.6075" fill="#1c3936">Chave de impulso   •   foto 53</text>
 <text data-l="t" transform="translate(21.04 53.44) rotate(0)" y="0.2035" paint-order="stroke" stroke="#fffefa" stroke-width="0.1215" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.6075" fill="#1c3936">Solicita um ciclo com retorno a AUTO</text>
 <text data-l="t" transform="translate(21.04 54.99) rotate(0)" y="0.2035" paint-order="stroke" stroke="#fffefa" stroke-width="0.1215" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.6075" fill="#1c3936">A partida depende das proteções</text>

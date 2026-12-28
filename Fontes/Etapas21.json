@@ -1,0 +1,66 @@
+[
+ [
+  "Projetos, terreno e preços",
+  "Topografia e sondagem",
+  "Levantar níveis da Rua Norte, solo e água subterrânea. Compatibilizar estrutura, contenções, drenagem do subsolo, saneamento, água, elétrica e acessos. Obter aprovações e orçamentos por pacote.",
+  "Comparar o subsolo completo com uma opção menor antes de fechar o projeto. Pedir preço com uma e com duas viagens da máquina.",
+  "Pausa A · Terreno intacto, orçamento e projetos conferidos.",
+  0
+ ],
+ [
+  "Mobilização e cortes",
+  "Cavar por frentes",
+  "Começar por isolamento do canteiro, controle da chuva e contenções previstas. Planejar subsolo, rampa, encontro do lago com o visor e travessias sob pisos e acessos. Programar saída ou reaproveitamento da terra.",
+  "Incluir P1, C1, saneamento e valas externas na mesma diária apenas se houver equipe, peças e proteção para instalar, ensaiar e reaterrar. Manter acesso de máquinas ao fundo.",
+  "Sem pausa com valas abertas. Coordenar escavação e contenção com a etapa 03.",
+  1
+ ],
+ [
+  "Fundação e subsolo",
+  "Resolver o que fica enterrado",
+  "Executar fundações, estrutura de contenção, impermeabilização protegida, drenagem e laje do térreo. Resolver o encontro estrutural e estanque do visor de 3,60 × 1,40 m com o lago, inclusive com o lago vazio.",
+  "Instalar passagens sob a estrutura, mangas com vedação, aterramento de fundação previsto e esperas identificadas. Fotografar com medidas, testar e reaterrar por trechos liberados.",
+  "Material de fechamento do visor ou solução provisória calculada e segura. Aprovar drenagem, estanqueidade e compactação.",
+  1
+ ],
+ [
+  "Estrutura, escada e torre",
+  "Preparar a cobertura",
+  "Executar pórticos, mezanino, escada, proteções contra queda, apoios do telhado e torre. Considerar caixa de 1.000 L, boiler de 500 L e equipamentos futuros no cálculo, inclusive vento e manutenção.",
+  "Verificar içamento e futura troca. Se o reservatório não passar depois, posicioná-lo antes de fechar a torre, ainda vazio e protegido. Deixar dutos e apoios para solar.",
+  "Estrutura inspecionada. Proteger a obra da chuva até concluir a etapa 05.",
+  3
+ ],
+ [
+  "Cobertura e fechamento",
+  "Deixar a casa protegida",
+  "Fechar telhado, rufos, beirais, paredes, portas e janelas. Ligar calhas a um destino seguro e testar a drenagem antes da primeira chuva. Resolver a água que entra pela rampa.",
+  "Antecipar tudo de que a proteção contra inundação depender, inclusive energia de reserva se necessária. G e R continuam sem autorização de lançamento na rua.",
+  "Pausa B · Só com a obra fechada, estável e drenada, proteção dos vãos e plano de inspeção aprovado.",
+  4
+ ],
+ [
+  "Térreo para morar",
+  "Acabar primeiro o necessário",
+  "Entregar cozinha, lavanderia, dormitório, banho social completo, circulação, luz, ventilação e água segura. Concluir instalações essenciais, saneamento, quadros, reservação potável, drenagem e proteções.",
+  "Instalar, ligar, testar e higienizar a caixa antes do uso. Isolar áreas de obra. Testar energia, falta de rede e alarmes. Garantir abastecimento e água quente sem depender de equipamentos futuros.",
+  "Marco C · Morar só com acesso e saídas seguros, vistoria e liberação municipal aplicável. Confirmar antes se a ocupação por etapa é permitida.",
+  2
+ ],
+ [
+  "Demais ambientes e energia",
+  "Comprar por necessidade",
+  "Terminar os demais dormitórios, a suíte master, o cinema e os acabamentos do escritório. Medir o consumo para decidir quanto instalar de geração solar, climatização e ampliação da reserva.",
+  "Adiar banheira, equipamentos de cinema, carpete e marcenaria especial. Manter agora os reforços, impermeabilizações e pontos que exigiriam quebrar piso ou parede.",
+  "Liberar ambiente por ambiente após ensaios e limpeza. Preservar os acessos de manutenção.",
+  3
+ ],
+ [
+  "Lago, produção e lazer",
+  "Concluir o sítio",
+  "Completar lago, filtragem, deck, tanque de tilápias, galinheiro, pomar, praça e chafariz. A parte do lago que afeta a casa pertence à etapa 03.",
+  "Preservar um corredor de máquina até terminar o fundo. Executar agora apenas as cercas e proteções necessárias. Fazer pisos e paisagismo definitivo após o trânsito pesado.",
+  "Verificar estabilidade, impermeabilização, segurança das bordas, qualidade da água e funcionamento da aeração antes de introduzir animais.",
+  0
+ ]
+]

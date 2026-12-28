@@ -1,4 +1,4 @@
-"""R20. Gera DXF ASCII R12 em mm, SVG e caderno A3 a partir da mesma geometria."""
+"""R21. Gera DXF ASCII R12 em mm, SVG e caderno A3 a partir da mesma geometria."""
 import math,json,html,unicodedata
 from pathlib import Path
 from math import pi,sin,cos
@@ -8,7 +8,7 @@ from reportlab.lib.units import mm
 D=Path(__file__).resolve().parent
 root=D.parent
 G=json.loads((D/'geometria.json').read_text())
-P=json.loads((D/'R20.json').read_text())
+P=json.loads((D/'R21.json').read_text())
 A=P['agua']
 # camada, cor (SVG e PDF), espessura no papel, cor ACI
 style={
@@ -20,7 +20,7 @@ style.update({'ex':('M-EXAUSTAO','65528c',.31,6),'hn':('H-ESGOTO','ab4724',.54,3
 style.update({'ov':('H-EXTRAVASOR','057e81',.50,4),'so':('H-EMERGENCIA','b8592e',.46,30),'jc':('L-JARDIM-CHUVA','557838',.34,3)})
 style.update({'rm':('H-RECALQUE-B3','68419a',.52,190),'qa':('E-ALARME','bc5036',.32,10)})
 style.update({'pt':('A-PASSARELA','127363',.31,3),'po':('A-PORTAO','ba581d',.44,30)})
-EL=json.loads((D/'Cargas20.json').read_text());HS=A['servico'];circs=EL['circuitos']
+EL=json.loads((D/'Cargas21.json').read_text());HS=A['servico'];circs=EL['circuitos']
 elstyle={'el':('E-LUZ','aa580c',.32,30),'et':('E-TOMADAS','175885',.32,5),'eu':('E-ESPECIFICOS','84489c',.34,6),'es':('E-COMANDO','496551',.31,3),'eq':('E-QUADROS','162e3b',.43,7),'ef':('E-FORCA','9e4b2a',.40,30),'eg':('E-PE-BEP','077356',.37,3),'ed':('E-DPS','b04128',.44,1),'eb':('E-RESERVA','84613e',.31,32),'hb':('H-B4-TORRE','166589',.44,5)}
 style.update(elstyle)
 white='fffefa';warm='f4f0e8'; wet='e4f0ed';garden='eef3e7';wood='e8dccb';water='cae6e9'
@@ -28,7 +28,7 @@ def fmt(n):return ('%.2f'%n).replace('.',',')
 def safe(s):return unicodedata.normalize('NFKD',str(s).replace('×','x').replace('Ø','D').replace('→','>').replace('−','-').replace('•','-').replace('°',' graus')).encode('ascii','ignore').decode()
 def lim(n):return str(round(n,4))
 book=canvas.Canvas(str(root/'Plantas.pdf'),pagesize=(420*mm,297*mm))
-book.setTitle('Casa de sítio  /  Caderno de plantas  R20');book.setAuthor('Casa de sítio • Estudos de arquitetura')
+book.setTitle('Casa de sítio  /  Caderno de plantas  R21');book.setAuthor('Casa de sítio • Estudos de arquitetura')
 def ink(c):return HexColor('#'+c)
 def txt(x,y,msg,size=9,c='253b38',font='Helvetica',align='left'):
     book.setFont(font,size);book.setFillColor(ink(c))
@@ -110,7 +110,7 @@ class Sheet:
     svg=['<svg xmlns="http://www.w3.org/2000/svg" viewBox="%s" role="img" aria-label="%s" stroke-linejoin="round" stroke-linecap="round">'%(' '.join(map(lim,s.vb)),s.name)]
     panel(0,0,420,297,white);panel(308,0,112,297,'f4f4ed')
     txt(14,13,'C A S A    D E    S Í T I O      /      B A H I A',9,'455e51','Helvetica-Bold')
-    txt(296,13,'ESTUDO PRELIMINAR      /      R20',8,'697a71','Helvetica-Bold','right')
+    txt(296,13,'ESTUDO PRELIMINAR      /      R21',8,'697a71','Helvetica-Bold','right')
     txt(14,29,s.name,26,'193f37','Times-Roman')
     txt(296,28,s.sub,10,'a45733','Helvetica-Bold','right');rule(14,35,296,35)
     book.saveState();book.translate(14*mm,(297-38)*mm);book.scale(k*mm,-k*mm);book.translate(-vx,-vy)
@@ -144,7 +144,7 @@ class Sheet:
     book.restoreState();svg.append('</svg>')
     (root/'Plantas'/(s.code+'.svg')).write_text('\n'.join(svg))
     rule(14,270,296,270)
-    if s.code[:2] in ('29','30','31','32','33','34','35'):
+    if s.code[:2] in ('29','30','31','32','33','34','35','38'):
      txt(14,281,'SEM ESCALA   /   A3',9,'18372e','Helvetica-Bold')
      txt(147,281,'Estudo de viabilidade   /   Conferir no projeto executivo',9)
     else:
@@ -154,10 +154,10 @@ class Sheet:
          d=u*k;panel(61+i*d,278,d,1.4,'1d453a' if i%2==0 else 'b8c8ba')
      txt(61,283,'0',7.6);txt(61+5*d,283,('%g'%(5*u)).replace('.',',')+' m',7.6,align='center')
      txt(147,281,'Cotas em metros   /   DXF 1:1 em milímetros',9)
-    if s.code[:2] not in ('10','11','20','22','24','29','30','31','32','33','34','35'):
+    if s.code[:2] not in ('10','11','20','22','24','29','30','31','32','33','34','35','38'):
      txt(295,281,'N',10,'204436','Helvetica-Bold','right')
      for x,y in [(289,275),(287.5,280.2),(290.5,280.2)]:rule(x,y,289,283.3,'224739',.44)
-    txt(319,18,('EL   /   ' if 24<int(s.code[:2])<36 else 'H + EL   /   ' if s.code[:2]=='24' else 'ARQ   /   ')+s.code[:2],12,'a45733','Helvetica-Bold')
+    txt(319,18,('EL   /   ' if 24<int(s.code[:2])<36 else 'H + EL   /   ' if s.code[:2] in ('24','37') else 'ARQ   /   ')+s.code[:2],12,'a45733','Helvetica-Bold')
     txt(407,18,'28  DEZ  2026',8,'526457','Helvetica-Bold','right');rule(319,25,407,25)
     y=40
     for title,lines in notes:
@@ -502,7 +502,9 @@ def site(waterplan=False):
     tx(7.37,-15.04,'B2  /  REPOSIÇÃO',.21,'g');tx(1.947,20.57,'CALHA',.209,'h')
     tx(-6.88,26.221,'P1   /   POTÁVEL',.252,'b');tx(-6.88,28.139,'5.000 L + 1.000 L',.223,'b')
     tx(-6.88,33.844,'C1   /   CHUVA',.252,'g');tx(-6.88,35.697,'20.000 L',.223,'g')
-    s.path([(x,y) for x,y,z in HS['rota']][:7]+[(4.575,-.75),(4.99,-.75)],'hb',dash=True)
+    s.path([(x,y) for x,y,z in HS['rota']],'hb',dash=True)
+    s.path([(x,y) for x,y,z in P['central']['percursos']['B2']],'g')
+    s.line(.14,7.48,8.52,5.51,'qa');tx(11.33,5.51,'CENTRAL   /   37',.214,'qa')
     s.line(4.99,-.75,1.75,-2.92,'hb');tx(.83,-3.68,'H17',.21,'hb')
     notes=[('Azul   /   Água potável',['P1 · reserva inferior proposta de 5.000 L.','B1 · recalque para a caixa de 1.000 L.','B4 · serviço na torre. Ver detalhe 24.','O boiler de 500 L é de água quente.']),('Verde   /   Água de chuva',['C1 · cisterna proposta de 20.000 L.','Ocre · coleta e tratamento a definir.','B2 · saídas separadas para reposição','do lago e das tilápias, sujeitas à análise','da água para cada finalidade.','B2H · espera fechada para a horta.']),('Premissa do memorial',['210 m² × 100 mm × 0,80 = 16.800 L.','A chuva captada varia com o clima, a área','conectada e as perdas de coleta.']),('Diagrama de intenção',['Sem conexão entre P1 e C1. Não interligar','o lago, o tanque e o sistema sanitário.','Validar qualidade da água, retorno, vazão,','desníveis, escavação e distâncias sanitárias.'])]
  if hyd:notes[2]=('Quando C1 enche',['E1 conduz a sobra até o jardim JC1.','A grelha S1 marca o limite de acumulação.','S2 recebe a subida de nível e alimenta B3.','Esperas no lote. Ver ARQ 19 a 22.'])
@@ -733,16 +735,16 @@ def chuva():
  s.circ(-12.7,16,1.764,'n','f1ebe3');t(-12.7,16,'CB1',.24,'a')
  s.box(-.15,4,8.25,17.35,'w',white);t(1.95,14,'CASA',.218)
  jardim(s,True)
- s.path(Q['rota'],'qa',dash=True);s.circ(-.15,10.66,.18,'qa','bc5036');t(1.78,10.66,'M3',.224,'qa');t(2.83,9.69,'Q3',.22,'eq')
+ s.path(Q['rota'],'qa',dash=True);s.circ(4.5,8.95,.26,'qa','bc5036');t(3.4,10.42,'Q3 / M3',.214,'eq')
  t(-9.52,61.69,'RUA NORTE',.26,'a')
  t(-12.4,9.51,'CASA    /    FUNDOS',.274,'t')
  for x,y,n in [(-7.8,16.51,'CP1'),(-19.88,18.2,'B'),(-19.44,33,'C'),(-19.44,49,'D')]:t(x,y,n,.205,'ov')
  t(18.5,10.44,'C1     /     20.000 L',.395,'eq')
  t(18.5,12.14,'Duas funções para a água de chuva',.271,'a')
- for y,k,lab,lines in [(16.4,'ov','E1     /     EXCESSO',['52,14 m de percurso pela lateral','Queda de 24,5 cm até o jardim','CP1, B, C e D para inspeção']),(27.5,'g','B2P     /     POMAR',['Gotejo setorizado proposto','46,60 m até a distribuição','Seis frutíferas no setor inicial']),(38.6,'qa','Q3     /     SUBSOLO',['Comando da bomba e proteção','C21 no QDE   •   foto 57','Ver folhas 25, 28 e 31']),(49.7,'qa','M3     /     VARANDA',['Chave de impulso   •   foto 53','Solicita um ciclo com retorno a AUTO','A partida depende das proteções'])]:
+ for y,k,lab,lines in [(16.4,'ov','E1     /     EXCESSO',['52,14 m de percurso pela lateral','Queda de 24,5 cm até o jardim','CP1, B, C e D para inspeção']),(27.5,'g','B2P     /     POMAR',['Gotejo setorizado proposto','46,51 m após a derivação','Seis frutíferas no setor inicial']),(38.6,'qa','Q3     /     SUBSOLO',['Comando da bomba e proteção','C21 no QDE   •   foto 57','Ver folhas 25, 28 e 31']),(49.7,'qa','M3     /     EM Q3',['Chave de impulso   •   foto 53','Solicita um ciclo com retorno a AUTO','A partida depende das proteções'])]:
     s.line(6.41,y,10.53,y,k,k in ['qa','g']);t(21.41,y,lab,.293,k)
     for j,h in enumerate(lines):t(21.04,y+2.19+1.55*j,h,.243)
- s.write([('01   /   Gramado',['Área de jogo livre, sem painel ou bacia.','A chuva segue em E1 pela lateral.','Verificar raízes e caixas de inspeção.','A bomba B3 fica em poço fechado.']),('02   /   Água para o pomar',['Reservar filtro e setorização na linha B2P.','Avaliar pressão e vazão disponíveis em B2,','qualidade da água e usos permitidos.','O extravasor continua independente.']),('03   /   Controle',['Q3 na técnica e M3 na varanda.','Caminhos elétricos e água separados.','Rever cruzamentos em corte, comando,','proteção e parada local para serviço.']),('04   /   Rua Norte',['G e R são esperas dentro do terreno.','Só conectar após projeto e autorização.','Ver cortes 20, 22 e detalhe 21.'])])
+ s.write([('01   /   Gramado',['Área de jogo livre, sem painel ou bacia.','A chuva segue em E1 pela lateral.','Verificar raízes e caixas de inspeção.','A bomba B3 fica em poço fechado.']),('02   /   Água para o pomar',['Reservar filtro e setorização na linha B2P.','Avaliar pressão e vazão disponíveis em B2,','qualidade da água e usos permitidos.','O extravasor continua independente.']),('03   /   Controle',['M3 na tampa de Q3. Ver folha 37.','Caminhos elétricos e água separados.','Rever cruzamentos em corte, comando,','proteção e parada local para serviço.']),('04   /   Rua Norte',['G e R são esperas dentro do terreno.','Só conectar após projeto e autorização.','Ver cortes 20, 22 e detalhe 21.'])])
 def perf():
  s=Sheet('20-Cortes-Chuva','Jardim   /   perfil e cotas','COTAS DE ESTUDO    •    METROS',60,(0,6.51));t=s.text
  t(-4.82,.47,'A    /    QUEDA DE E1 EM 52,14 m',.32,'ov')
@@ -791,7 +793,7 @@ def frente():
  t(-3,58.72,'PORTAL A OESTE   →',.227,'a')
  t(-9.48,61.32,'RUA NORTE    /    SEM LIGAÇÃO À VIA',.29,'a')
  s.dim(-16.77,-6.43,53.85,49.87,lab='10,34 m')
- s.write([('01   /   Borda do pomar',['Cerca com portão de serviço travado.','Acesso reservado a manutenção.','Controlar a erosão e conferir as raízes,','a fundação do muro e a área de manobra.']),('02   /   S1 e S2',['CP2 até G com 1,18 m e queda de 1%.','A linha RM segue 1,38 m do eixo do poço','até R. As esperas ficam 65 cm para dentro.','Conferir conexões, curvas e cotas reais.']),('03   /   Acesso',['O portão lateral serve à manutenção.','Manter o entorno livre para inspeção.','Comando remoto M3 na varanda.','O painel Q3 fica no subsolo.']),('04   /   Condições',['G e R aguardam destino autorizado.','Proteger contra retorno e travar B3 se','o receptor não estiver disponível.','Ver Q3 e M3 nas folhas 25, 26 e 28.'])])
+ s.write([('01   /   Borda do pomar',['Cerca com portão de serviço travado.','Acesso reservado a manutenção.','Controlar a erosão e conferir as raízes,','a fundação do muro e a área de manobra.']),('02   /   S1 e S2',['CP2 até G com 1,18 m e queda de 1%.','A linha RM segue 1,38 m do eixo do poço','até R. As esperas ficam 65 cm para dentro.','Conferir conexões, curvas e cotas reais.']),('03   /   Acesso',['O portão lateral serve à manutenção.','Manter o entorno livre para inspeção.','Chave M3 na tampa de Q3.','O painel Q3 fica no subsolo.']),('04   /   Condições',['G e R aguardam destino autorizado.','Proteger contra retorno e travar B3 se','o receptor não estiver disponível.','Ver Q3 e M3 nas folhas 25, 28 e 37.'])])
 
 
 def bomba():
@@ -832,7 +834,7 @@ def bomba():
  t(1.24,1.766,'Ver planta 21',.209,'a')
  s.dim(-.585,.585,2.21,2.354,lab='1,17 m   /   INTERNO')
  t(0,2.61,'Cotas relativas ao térreo    •    Tubos rebatidos no corte    •    Bomba e níveis para estudo',.212,'a')
- s.write([('01   /   Água alta',['S1 recebe primeiro, na cota −0,80 m.','S2 recebe a partir de −0,75 m e desvia','água para o poço PB3 fora do jardim.','As admissões são separadas.']),('02   /   Sensores no poço',['Liga em −1,13 m e para em −1,47 m.','Avisa nível alto em −0,91 m. A sonda','do jardim alerta à parte em −0,69 m.','Rever níveis, ciclos e submergência.']),('03   /   Q3 no subsolo',['M3 na varanda solicita um ciclo a Q3.','A chave retorna ao modo automático.','Bloquear em falta de água, manutenção,','falha ou destino fechado. Alarme à parte.']),('04   /   Limites da proposta',['Dimensionar pela chuva local, vazão,','perdas, desnível e nível do receptor.','Intertravar o bombeamento sem destino','livre. B3 não elimina o risco de inundação.'])])
+ s.write([('01   /   Água alta',['S1 recebe primeiro, na cota −0,80 m.','S2 recebe a partir de −0,75 m e desvia','água para o poço PB3 fora do jardim.','As admissões são separadas.']),('02   /   Sensores no poço',['Liga em −1,13 m e para em −1,47 m.','Avisa nível alto em −0,91 m. A sonda','do jardim alerta à parte em −0,69 m.','Rever níveis, ciclos e submergência.']),('03   /   Q3 no subsolo',['M3 em Q3 solicita um ciclo.','A chave retorna ao modo automático.','Bloquear em falta de água, manutenção,','falha ou destino fechado. Alarme à parte.']),('04   /   Limites da proposta',['Dimensionar pela chuva local, vazão,','perdas, desnível e nível do receptor.','Intertravar o bombeamento sem destino','livre. B3 não elimina o risco de inundação.'])])
 
 def patamar():
  s=Sheet('23-Passarela','Patamar e telhado','PLANTA     /     SAÍDA OESTE',25,(7.34,-.41))
@@ -881,9 +883,14 @@ def patamar():
  s.write([('01   /   Chegada',['A escada técnica permanece no eixo original.','Portinhola na frente do patamar e guarda-corpo','nos lados expostos. A posição dos consoles','é indicativa. Ver elevação na folha 11.']),('02   /   Torre',['A porta abre para dentro. A extensão lateral','separa a circulação do acesso à caixa.','Cota do patamar em relação ao térreo.','Desnível até o terreno de 7,74 m.']),('03   /   Cobertura',['Portão de correr com trava. A linha tracejada','indica o recolhimento ao lado da torre.','Transição sem degrau no estudo. Confirmar','vão livre, soleira, drenagem e arremates.','Não usar o guarda-corpo como ancoragem.']),('04   /   Antes de executar',['Projetar apoios, proteção coletiva e resgate.','Prever proteção contínua desde a subida,','incluindo transição, laterais e fins de curso.','Planejar o içamento de peças separadamente.','Pontos H17 e E17 na folha 24.'])])
 
 def quadros18(s):
- for y,d,lab,k in [(7.48,.82,'QDG','eq'),(8.28,.45,'QDE','eg'),(8.95,.33,'Q3','eu')]:
+ s.box(4.305,4.5,6.117,6.843,'eq','274941');s.text(3.84,6.48,'D1',.212,'eq')
+ for l,k,n,y in P['central']['registros']:
+    s.box(.015,.49,y-.264,y+.157,'g' if k=='B2' else 'b','dceceb');s.text(.837,y-.052,l,.188,'a')
+ s.box(.03,.61,5.968,8.91,'n',None,True)
+
+ for y,d,lab,k in [(7.48,.82,'QDG','eq'),(8.28,.45,'QDE','eg'),(8.95,.33,'Q3/M3','eu')]:
     s.box(4.305,4.5,y-d/2,y+d/2,k,'244e47')
-    s.text(3.84,y,lab,.224,k)
+    s.text(3.63 if lab=='Q3/M3' else 3.84,y,lab,.201,k)
 def torre17():
  s=Sheet('24-Torre-Servico','Torre   /   água e tomada','CORTE EM PLANTA    •    +7,59 m',16,(5.82,-.22));t=s.text
  s.box(4.05,7.6,-.75,1.42,'base','faf6eb')
@@ -901,7 +908,7 @@ def torre17():
  t(6.48,-1.11,'Somente a torneira na face externa',.265,'a')
  s.dim(4.99,6.135,-1.36,-1.646,lab='1,145 m    /    PROJEÇÃO')
  t(7.013,.94,'C27*',.246,'eb');t(7.013,1.026,'RESERVA',.194,'eb')
- s.write([('Dentro da torre',['E17, tomada com tampa na face interna,','ao lado do batente. A chave externa saiu.','C17 exclusivo com PE e DDR até 30 mA','no QDG. Definir comando e seccionamento','seguro, tensão, plugue e grau IP em uso.']),('Fora da torre',['H17 alimentado por B4 na reserva P1.','10 L/min a 2 bar no engate, como meta.','Com nível a -2,00 e 4 m de perdas, a','altura estimada é de 34,9 mca. Conferir','curva, perdas, refluxo e nível mínimo.']),('Revisar em obra',['A medida entre eixos é só uma projeção.','Verificar umidade, manutenção, suporte','do tanque e abertura da porta. Não passar','cabos sob a folha nem pela rota de fuga.','Evitar respingos e conectores no piso.']),('Manutenção',['Ver vistas F56 e S33. Priorizar limpeza','a partir do solo e respeitar o manual dos','módulos. Evitar lava-jato sobre placas,','conectores, caixas e componentes elétricos.'])])
+ s.write([('Dentro da torre',['E17, tomada com tampa na face interna,','ao lado do batente. A chave externa saiu.','C17 exclusivo com PE e DDR até 30 mA','no QDG. Definir comando e seccionamento','seguro, tensão, plugue e grau IP em uso.']),('Fora da torre',['H17 alimentado por B4 na reserva P1.','10 L/min a 2 bar no engate, como meta.','Via RG4 na central do subsolo. Recalcular','perdas da rota de 49,07 m. Conferir a','curva, o refluxo e o nível mínimo.']),('Revisar em obra',['A medida entre eixos é só uma projeção.','Verificar umidade, manutenção, suporte','do tanque e abertura da porta. Não passar','cabos sob a folha nem pela rota de fuga.','Evitar respingos e conectores no piso.']),('Manutenção',['Ver vistas F56 e S33. Priorizar limpeza','a partir do solo e respeitar o manual dos','módulos. Evitar lava-jato sobre placas,','conectores, caixas e componentes elétricos.'])])
 def num18(v,d=1):
  return ('%.*f'%(d,v)).replace('.',',') if v is not None else '—'
 def row18(s,y,cells,xs,fill=None,ty='t',size=.255,left=.12,right=27.9,hh=.431):
@@ -989,7 +996,7 @@ def banco18():
     t(26.593,y,num18(h)+' h',.316,'eq')
  t(13.9,19.303,'10,24 kWh   ×   80% DE USO   ×   90% DE RENDIMENTO     =     7,37 kWh ÚTEIS EM CA',.302)
  t(13.9,20.462,'* Potências de estudo. Retorno condicionado a limite e proteção próprios. Confirmar partida, cabos e queda acumulada.',.25,'ef')
- s.write([('O que permanece ligado',['Geladeira 90 W médios, aeração 120 W,','luzes 60 W e rede 40 W. B3 a 1.100 W','enquanto ligada. Alarme com bateria','própria. Ar, oficina, B4 e E17 ficam fora.']),('Segurança',['Banco em abrigo técnico externo, seco,','sombreado e ventilado, fora de enchentes.','Ver instruções de fabricante, afastamentos,','risco de incêndio, BMS, proteção CC,','temperatura e acesso restrito.']),('Subsolo',['QDG e QDE dependem de cota segura,','parede seca e ausência de tubulações','sobre os painéis. Se houver risco de água,','rever localização. Testar B3 em ilha.']),('Limites',['Sem recarga solar na falta de rede neste','cenário. Confirmar pico, autonomia real,','neutro, PE, DR e anti-ilhamento. Integrar','com FV apenas com aparelhos compatíveis.'])])
+ s.write([('O que permanece ligado',['Geladeira 90 W médios, aeração 120 W,','luzes 60 W e rede 40 W. B3 a 1.100 W','enquanto ligada. Alarme com bateria','própria. Ar, oficina, B4 e E17 ficam fora.']),('Segurança',['Banco em abrigo técnico externo, seco,','sombreado e ventilado, fora de enchentes.','Ver instruções de fabricante, afastamentos,','risco de incêndio, BMS, proteção CC,','temperatura e acesso restrito.']),('Subsolo',['D1 controla a reserva. Exigir cota seca,','parede seca e ausência de tubulações','sobre os painéis. Se houver risco de água,','rever localização. Testar B3 em ilha.']),('Limites',['Sem recarga solar na falta de rede neste','cenário. Confirmar pico, autonomia real,','neutro, PE, DR e anti-ilhamento. Integrar','com FV apenas com aparelhos compatíveis.'])])
 
 
 def selo17(s,x,y,n,k,esc=1):
@@ -1025,8 +1032,8 @@ def pav17(n):
  if n=='S':
     quadros18(s)
     s.path([(4.5,7.48),(7.025,7.48),(7.025,2.43)],'eu',dash=True);t(7.77,2.43,'C17',.221,'eu')
- if n=='T':
-    s.circ(-.15,10.66,.125,'qa','bc5036');t(-.81,10.66,'M3',.194,'qa');s.path([(-.15,10.66),(.4,10.66),(.4,8.95)],'qa',dash=True)
+
+
  if n=='S':t(5.87,-1.27,'COMANDO DA ESCADA EM C05',.22,'a')
  t(5.78,3.55 if n=='S' else 3.31,'ESCADA',.20)
  cols=[c for c in circs if c['nivel']==n]
@@ -1043,7 +1050,7 @@ def pav17(n):
  for j,(k,lab) in enumerate([('L','Luz'),('S','Comando'),('T','Tomada'),('U','Uso específico'),('R','Previsão'),('B','Bomba')]):
     X=x+(.45+(j%2)*3.18)*u;Y=yy+.79*(j//2)*u;selo17(s,X,Y,'S' if k=='S' else '00',k);t(X+1.52*u,Y,lab,.201,'a')
  t(x+3.4*u,yy+2.48*u,'NÚMERO NO SÍMBOLO   =   CIRCUITO',.202,'t')
- spec={'T':['M3 na varanda, sinal ao Q3 no subsolo.','C17 sobe pela lateral da escada.','QFV e inversor na face oeste, em estudo.','Separar trajetos de potência e de água.'],'M':['Comando da escada compartilhado com C05.','Reservar a alimentação do exaustor EX2.','Preservar faixas de acesso à prumada.','C27 é uma reserva para o boiler, na torre.'],'S':['Confirmar ventilação, umidade e alagamento.','Manter quadros fora de áreas inundáveis.','Q3 ao lado do QDE, dedicado à B3.','Separar dados do escritório e potência.']}[n]
+ spec={'T':['Controle na casa técnica. Ver 37.','C17 sobe pela lateral da escada.','QFV e inversor na face oeste, em estudo.','Separar trajetos de potência e de água.'],'M':['Comando da escada compartilhado com C05.','Reservar a alimentação do exaustor EX2.','Preservar faixas de acesso à prumada.','C27 é uma reserva para o boiler, na torre.'],'S':['Confirmar ventilação, umidade e alagamento.','Manter quadros fora de áreas inundáveis.','Q3 ao lado do QDE, dedicado à B3.','Separar dados do escritório e potência.']}[n]
  s.write([('Leitura',['Os símbolos indicam funções e circuitos.','A posição é uma referência de estudo.','As linhas tracejadas indicam rotas gerais.','Não definem o percurso dos eletrodutos.']),('Neste nível',spec),('Tomadas e cargas',['Conferir pontos mínimos por área e perímetro,','bancadas, vãos, móveis, alturas e zonas de','banho. Ajustar às cargas reais e ao uso.','Dimensionar pontos próprios para cargas','que exigem circuitos independentes.']),('Proteções',['Ver o quadro geral nas folhas 29 e 30.','Prever PE e desligamento automático.','DR de até 30 mA onde aplicável.','Rever queda de tensão e curto-circuito.'])])
 
 def lote17():
@@ -1063,7 +1070,7 @@ def lote17():
  s.path([(4.5,8.28)]+Q['rota']+[(-13.45,57.97)],'eu')
  s.path([(4.5,7.48),(4.65,3.28),(11.85,3.28),(11.85,4.93)],'ef')
  for x,y in [(4.5,7.48),(11.85,4.93),(4.5,8.95),(18.3,59.67)]:s.box(x-.58,x+.58,y-.76,y+.76,'eq','284252')
- s.circ(-.15,10.66,.43,'qa','bc5036');t(1.77,12.16,'M3',.226,'qa')
+ s.circ(4.5,8.95,.38,'qa','bc5036');t(1.87,10.13,'M3',.226,'qa')
  for c in circs:
     if c['id'] in ['C31','C34']:
         a,b=c['pontos'][0];s.line(a,b,19,b-1,'eu');t(21.91,b-1,'C31   /   UE' if c['id']=='C31' else 'C34   /   BANCO',.224,'eu');s.box(a-.46,a+.46,b-.46,b+.46,'eu','ae8db6');continue
@@ -1073,7 +1080,7 @@ def lote17():
  s.line(18.3,59.67,21.27,57.55,'eq');s.line(18.3,40.6,19.19,40.6,'eq')
  for j,(lab,desc) in enumerate([('C18   /   B4','Serviço da torre'),('C19   /   B1','Caixa superior'),('C20   /   B2','Chuva e reposição'),('C21   /   B3','Drenagem e alarme'),('C22   /   LUZ','Caminho e jardim'),('C23   /   MOTOR','Portão e comandos'),('C24   /   LAGO','Apoio sob consulta'),('C25   /   TANQUE','Aeração'),('C26   /   PRAÇA','Chafariz'),('C36   /   APOIO','Animais · previsão')]):
     y=-7.8+5.25*j;t(50,y,lab,.23,'eq');t(50,y+1.49,desc,.21,'a')
- s.write([('Entrada a aprovar',['Local indicativo na testada norte.','Conferir distribuidora, padrão, medição','bidirecional e posição do DPS de origem.','O traço escuro chega ao QDG no subsolo.']),('Caminhos externos',['Trajetos funcionais de entrada e bombas.','Pontos isolados representam destinos.','Calcular distâncias, queda de tensão,','proteção mecânica e separação de redes.']),('B3   /   Automático',['Q3 no subsolo, M3 na varanda. A energia','de reserva passa por transferência própria.','Ver folhas 21, 22 e 31. Alarme com fonte','independente. Manter o painel acessível.']),('Áreas especiais',['Lago, fontes, tanques e instalações com','animais exigem estudo próprio de volumes,','separação, muito baixa tensão de segurança','quando aplicável e equipotencialização.','Os símbolos não são tomadas na água.'])])
+ s.write([('Entrada a aprovar',['Local indicativo na testada norte.','Conferir distribuidora, padrão, medição','bidirecional e posição do DPS de origem.','O traço escuro chega ao QDG no subsolo.']),('Caminhos externos',['Trajetos funcionais de entrada e bombas.','Pontos isolados representam destinos.','Calcular distâncias, queda de tensão,','proteção mecânica e separação de redes.']),('B3   /   Automático',['M3 em Q3 no subsolo. A energia','de reserva passa por transferência própria.','Ver folhas 21, 22 e 31. Alarme com fonte','independente. Manter o painel acessível.']),('Áreas especiais',['Lago, fontes, tanques e instalações com','animais exigem estudo próprio de volumes,','separação, muito baixa tensão de segurança','quando aplicável e equipotencialização.','Os símbolos não são tomadas na água.'])])
 def quadro(s,x,y,w,h,title,sub='',c='eq',fill='edf1ee'):
  s.box(x-w/2,x+w/2,y-h/2,y+h/2,c,fill)
  s.text(x,y-(.206 if sub else 0),title,.278,'t',False)
@@ -1161,7 +1168,7 @@ def fv17():
  b(3.22,16.41,5.51,'BANCO   /   LFP','BMS e proteção CC','eu','ebe5f4')
  b(10.26,14.83,5.86,'INVERSOR   /   QDE','transferência e saída C21','eu','ebe5f4')
  b(17.56,14.83,6.32,'Q3   /   SUBSOLO','corte, DPS, DR* e proteção de B3')
- b(17.56,11.81,5.5,'M3   /   VARANDA','pulso para solicitar um ciclo','es',wet)
+ b(17.56,11.81,5.5,'M3   /   TAMPA Q3','pulso para solicitar um ciclo','es',wet)
  s.line(17.56,12.616,17.56,14.019,'es',True)
  b(24.96,14.83,4.96,'B3   /   PB3','bomba de emergência')
  s.path([(24.96,15.64),(24.96,18.53),(17.56,18.53)],'es',dash=True)
@@ -1241,9 +1248,65 @@ def cinema20():
  s.write([('01   /   Escurecimento',['P01 cobre o vão da fachada oeste.','Caixa superior, guias laterais e barra','inferior limitam frestas de luz. Verificar','alcance, abertura e acesso para limpeza.']),('02   /   Isolamento',['P02 separa a sala da galeria. Especificar','conjunto ensaiado de folha e batente.','Conferir vedação da esquadria, vidro,','tomadas, rodapé e passagens no forro.']),('03   /   Som na sala',['Tapete, sofá e painéis reduzem reflexos.','Prever bases resilientes nas caixas.','O grave pode passar pela laje. Verificar','o quarto de baixo e a suíte master.']),('04   /   Verificação',['Prever renovação de ar com atenuação.','Medir ruído de fundo e transmissão em','obra. O desempenho acústico depende','do conjunto e ainda não foi medido.'])])
 
 
+def central21():
+ s=Sheet('37-Central','Casa técnica   /   Controle e água','SUBSOLO   •   −2,95 m',26,(2.22,7.94))
+ t=s.text;b=s.box;w=s.wall
+ b(0,4.5,5.6,10.05,'base','faf8ee')
+ w('x',5.525,0,4.5);w('x',10.2,0,4.5,[(1,1.9,'p-')],.30)
+ w('y',-.15,5.45,10.35,th=.3);w('y',4.575,5.45,10.35)
+ s.dim(0,4.5,5.45,5.168,lab='4,50 m');s.dim(5.6,10.05,-.30,-.59,True,lab='4,45 m')
+ b(3.01,4.482,5.95,9.44,'n','e9eddf',True)
+ b(.018,1.485,5.95,8.96,'n','e6f1f0',True)
+ t(3.72,9.268,'MANOBRA LIVRE',.239,'eq',False)
+ t(3.76,5.805,'01   /   COMANDOS',.281,'eq')
+ t(.848,5.805,'02   /   REGISTROS',.281,'hb')
+ for y,d,n,k in [(6.48,.726,'D1','eq'),(7.48,.82,'QDG','eq'),(8.28,.45,'QDE','eq'),(8.95,.33,'Q3 + M3','eq')]:
+    b(4.298,4.5,y-d/2,y+d/2,k,'284945');t(3.674,y-.063,n,.287,k,False)
+    t(3.674,y+.098,{'QDG':'GERAL','QDE':'ESSENCIAIS','Q3 + M3':'EMERGÊNCIA','D1':'RESERVA  /  BOMBAS'}[n],.202,'a',False)
+ for l,k,n,y in P['central']['registros']:
+    m='g' if k=='B2' else 'b'
+    b(.023,.653,y-.343,y+.26,m,'fcfcf6')
+    s.path([(-.84,y),(.236,y),(.236,y-.225),(-.84,y-.225)],m)
+    b(.312,.371,y-.039,y+.039,'w','224848')
+    s.line(.32,y,.463,y,'a');s.line(.48,y-.133,.48,y+.133,'a')
+    t(1.033,y-.117,l+'   /   '+k,.244,m,False);t(1.033,y+.045,n,.207,'a',False)
+ for y in (6.0,6.985,8.86):b(0,.65,y-.02,y+.02,'w','687976')
+ t(.974,6.118,'NÃO POTÁVEL',.189,'g',False)
+ t(.984,7.143,'POTÁVEL',.211,'b',False)
+ t(2.245,7.412,'CENTRAL',.306);t(2.245,7.581,'20,03 m²',.238,'a')
+ t(2.255,8.121,'ACESSO',.233);t(2.255,8.249,'RESTRITO',.233)
+ s.path([(1.45,10.57),(1.45,9.55),(2.245,9.55),(2.245,8.614)],'n',dash=True)
+ s.path([(2.17,8.743),(2.245,8.61),(2.32,8.743)],'a')
+ t(2.44,10.674,'ENTRADA PELA GARAGEM',.228,'a');t(.754,9.545,'DUTOS',.186,'n')
+ for y in (9.12,9.56):b(0,.15,y-.12,y+.12,'n','c9d4d1')
+ t(3.45,9.79,'FOTOS   /   53   57   61',.224,'a')
+ s.write([('01   /   Parede seca',['D1 reúne a reserva, B1, B4, B2 e RG0.','QDG geral, QDE essenciais. Em Q3,','M3 pede um ciclo sem ignorar travas.','Banco e inversor no abrigo exterior.','Preservar o comando local de segurança.']),('02   /   Volantes',['RG1 alimenta a caixa via B1.','RG4 atende H17 por B4.','RG2 isola a chuva de B2 antes da divisão.','Separar os circuitos e prever bloqueio','das bombas antes de fechar as saídas.']),('03   /   Gravidade',['RG0 na saída fria da torre, comandado','por D1 com manobra local de reserva.','Manter alívio e expansão do boiler.','RG3 permanece no poço de emergência.']),('04   /   Antes da obra',['Conferir cota de inundação e passagens.','Proteger painéis contra jatos e umidade.','Prever contenção, sensor de vazamento','e drenagem independente. Se alagar,','manter distância e cortar a montante.'])])
+def obra21():
+ s=Sheet('38-Etapas','Obra   /   O que fazer primeiro','PLANEJAMENTO   •   SEM ESCALA',100,(14,11))
+ t=s.text;b=s.box
+ t(13.96,.414,'CONTRATAR POR PACOTES    /    RESERVAR O CUSTO ATÉ O PRÓXIMO MARCO',.36,'t')
+ for x,h in [(1.08,'ETAPA'),(5.326,'PACOTE'),(14.04,'EXECUTAR'),(23.34,'CONFERIR ANTES DE AVANÇAR')]:t(x,1.38,h,.249,'a')
+ rows=[
+ ('Projetos e sondagem','Estudar solo, drenagem, preços e licenças.','Fechar cotas e passagens antes de cavar.','Orçamento até a casa protegida.','A   /   Pausa antes de abrir o terreno.'),
+ ('Terra e acesso','Subsolo, rampa e interface do visor.','Abrir valas por trechos prontos para fechar.','Proteger cavas, conter e drenar.','Reservar entrada de máquinas.'),
+ ('Subsolo e fundação','Fundar, conter, drenar e impermeabilizar.','Preparar visor, passagens e laje do térreo.','Testar antes de fechar e reaterrar.','Fotografar e medir cada espera.'),
+ ('Estrutura completa','Pórticos, mezanino, escada e torre.','Dimensionar apoio da caixa e do boiler.','Incluir cobertura e placas futuras.','Verificar como içar os reservatórios.'),
+ ('Casa protegida','Telhado, calhas, vedações e esquadrias.','Dar destino seguro à água e testar a chuva.','Fechar vãos e proteger acessos.','B   /   Pausa com inspeções indicadas.'),
+ ('Térreo para morar','Cozinha, quarto, banho e lavanderia.','Ligar redes, saneamento e proteção pluvial.','Testar, separar a obra e obter licença.','C   /   Moradia se liberada.'),
+ ('Outros ambientes','Terminar quartos, suíte master e cinema.','Completar escritório e acabamentos.','Instalar sistemas opcionais por uso.','Medir consumo antes de ampliar FV.'),
+ ('Áreas de lazer','Acabar lago, deck, pomar e tanque de peixes.','Completar a praça, paisagismo e lazer.','Proteger bordas antes de encher.','Testar filtragem antes dos animais.')]
+ for i,(tit,a,c,e,f) in enumerate(rows):
+    y=2.86+i*2.311;fill='e4eee5' if i in (0,4,5) else 'f6f4ea' if i%2==0 else 'fffefa'
+    b(.19,27.84,y-1.03,y+1.03,'base',fill);t(1.08,y,'0'+str(i+1),.406,'a',False);t(5.326,y,tit,.307,'t',False)
+    for x,a1,a2 in [(14.04,a,c),(23.34,e,f)]:
+        t(x,y-.257,a1,.25,'t',False);t(x,y+.257,a2,.241,'a',False)
+    for x in [1.99,8.95,18.83]:s.line(x,y-.727,x,y+.727,'n')
+ t(14,21.36,'02 a 05    /    Não interromper com valas abertas, arrimos sem proteção ou estrutura exposta sem plano técnico.',.266,'a')
+ s.write([('01   /   Escavadeira',['Priorizar o que ficará inacessível.','Prever travessias sob lajes e acessos.','Abrir lago completo ou cisternas somente','com contenção, instalação e proteção','contratadas. Comparar a remobilização.']),('02   /   Água de chuva',['Prever drenagem provisória desde o início.','Calhas precisam de destino já na etapa 05.','G e R não têm descarga pública liberada.','Se B3 for necessária, antecipar alarme,','alimentação de reserva e comissionamento.']),('03   /   Caixa superior',['Apoio e acesso estrutural na etapa 04.','Içar antes de fechar se o vão exigir.','Ligar e encher após liberação e ensaios.','Não confundir estrutura com equipamento.']),('04   /   Adiar com cuidado',['Deixar o lago seco se faltar orçamento.','Proteger o visor e verificar o empuxo.','Não adiar guarda-corpos, saneamento,','proteção elétrica ou passagem segura.','Marcos dependem do responsável técnico.'])])
+
 
 if __name__=='__main__':
- site();basement();ground('C');upper('I');roof();ground('A');upper('D');site(True);rede11();corte11();acesso11();interno11(False);interno11(True);banho11();ground('B');interno11(2);q3();detalhe();chuva();perf();frente();bomba();patamar();torre17();pav17("S");pav17("T");pav17("M");lote17();uni17();tabela17();fv17();ar18();cargas18();demanda18();banco18();cinema20();book.save()
+ site();basement();ground('C');upper('I');roof();ground('A');upper('D');site(True);rede11();corte11();acesso11();interno11(False);interno11(True);banho11();ground('B');interno11(2);q3();detalhe();chuva();perf();frente();bomba();patamar();torre17();pav17("S");pav17("T");pav17("M");lote17();uni17();tabela17();fv17();ar18();cargas18();demanda18();banco18();cinema20();central21();obra21();book.save()
  (D/'pranchas.json').write_text(json.dumps(index,indent=2,ensure_ascii=False))
  print('PDF, DXF e SVG:',len(index))
 

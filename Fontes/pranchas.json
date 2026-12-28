@@ -772,7 +772,7 @@
       [
         "03   /   Controle",
         [
-          "Q3 na técnica e M3 na varanda.",
+          "M3 na tampa de Q3. Ver folha 37.",
           "Caminhos elétricos e água separados.",
           "Rever cruzamentos em corte, comando,",
           "proteção e parada local para serviço."
@@ -859,7 +859,7 @@
         [
           "O portão lateral serve à manutenção.",
           "Manter o entorno livre para inspeção.",
-          "Comando remoto M3 na varanda.",
+          "Chave M3 na tampa de Q3.",
           "O painel Q3 fica no subsolo."
         ]
       ],
@@ -869,7 +869,7 @@
           "G e R aguardam destino autorizado.",
           "Proteger contra retorno e travar B3 se",
           "o receptor não estiver disponível.",
-          "Ver Q3 e M3 nas folhas 25, 26 e 28."
+          "Ver Q3 e M3 nas folhas 25, 28 e 37."
         ]
       ]
     ]
@@ -900,7 +900,7 @@
       [
         "03   /   Q3 no subsolo",
         [
-          "M3 na varanda solicita um ciclo a Q3.",
+          "M3 em Q3 solicita um ciclo.",
           "A chave retorna ao modo automático.",
           "Bloquear em falta de água, manutenção,",
           "falha ou destino fechado. Alarme à parte."
@@ -982,9 +982,9 @@
         [
           "H17 alimentado por B4 na reserva P1.",
           "10 L/min a 2 bar no engate, como meta.",
-          "Com nível a -2,00 e 4 m de perdas, a",
-          "altura estimada é de 34,9 mca. Conferir",
-          "curva, perdas, refluxo e nível mínimo."
+          "Via RG4 na central do subsolo. Recalcular",
+          "perdas da rota de 49,07 m. Conferir a",
+          "curva, o refluxo e o nível mínimo."
         ]
       ],
       [
@@ -1069,7 +1069,7 @@
       [
         "Neste nível",
         [
-          "M3 na varanda, sinal ao Q3 no subsolo.",
+          "Controle na casa técnica. Ver 37.",
           "C17 sobe pela lateral da escada.",
           "QFV e inversor na face oeste, em estudo.",
           "Separar trajetos de potência e de água."
@@ -1166,7 +1166,7 @@
       [
         "B3   /   Automático",
         [
-          "Q3 no subsolo, M3 na varanda. A energia",
+          "M3 em Q3 no subsolo. A energia",
           "de reserva passa por transferência própria.",
           "Ver folhas 21, 22 e 31. Alarme com fonte",
           "independente. Manter o painel acessível."
@@ -1480,7 +1480,7 @@
       [
         "Subsolo",
         [
-          "QDG e QDE dependem de cota segura,",
+          "D1 controla a reserva. Exigir cota seca,",
           "parede seca e ausência de tubulações",
           "sobre os painéis. Se houver risco de água,",
           "rever localização. Testar B3 em ilha."
@@ -1536,6 +1536,98 @@
           "Medir ruído de fundo e transmissão em",
           "obra. O desempenho acústico depende",
           "do conjunto e ainda não foi medido."
+        ]
+      ]
+    ]
+  ],
+  [
+    "37-Central",
+    "Casa técnica   /   Controle e água",
+    "SUBSOLO   •   −2,95 m",
+    [
+      [
+        "01   /   Parede seca",
+        [
+          "D1 reúne a reserva, B1, B4, B2 e RG0.",
+          "QDG geral, QDE essenciais. Em Q3,",
+          "M3 pede um ciclo sem ignorar travas.",
+          "Banco e inversor no abrigo exterior.",
+          "Preservar o comando local de segurança."
+        ]
+      ],
+      [
+        "02   /   Volantes",
+        [
+          "RG1 alimenta a caixa via B1.",
+          "RG4 atende H17 por B4.",
+          "RG2 isola a chuva de B2 antes da divisão.",
+          "Separar os circuitos e prever bloqueio",
+          "das bombas antes de fechar as saídas."
+        ]
+      ],
+      [
+        "03   /   Gravidade",
+        [
+          "RG0 na saída fria da torre, comandado",
+          "por D1 com manobra local de reserva.",
+          "Manter alívio e expansão do boiler.",
+          "RG3 permanece no poço de emergência."
+        ]
+      ],
+      [
+        "04   /   Antes da obra",
+        [
+          "Conferir cota de inundação e passagens.",
+          "Proteger painéis contra jatos e umidade.",
+          "Prever contenção, sensor de vazamento",
+          "e drenagem independente. Se alagar,",
+          "manter distância e cortar a montante."
+        ]
+      ]
+    ]
+  ],
+  [
+    "38-Etapas",
+    "Obra   /   O que fazer primeiro",
+    "PLANEJAMENTO   •   SEM ESCALA",
+    [
+      [
+        "01   /   Escavadeira",
+        [
+          "Priorizar o que ficará inacessível.",
+          "Prever travessias sob lajes e acessos.",
+          "Abrir lago completo ou cisternas somente",
+          "com contenção, instalação e proteção",
+          "contratadas. Comparar a remobilização."
+        ]
+      ],
+      [
+        "02   /   Água de chuva",
+        [
+          "Prever drenagem provisória desde o início.",
+          "Calhas precisam de destino já na etapa 05.",
+          "G e R não têm descarga pública liberada.",
+          "Se B3 for necessária, antecipar alarme,",
+          "alimentação de reserva e comissionamento."
+        ]
+      ],
+      [
+        "03   /   Caixa superior",
+        [
+          "Apoio e acesso estrutural na etapa 04.",
+          "Içar antes de fechar se o vão exigir.",
+          "Ligar e encher após liberação e ensaios.",
+          "Não confundir estrutura com equipamento."
+        ]
+      ],
+      [
+        "04   /   Adiar com cuidado",
+        [
+          "Deixar o lago seco se faltar orçamento.",
+          "Proteger o visor e verificar o empuxo.",
+          "Não adiar guarda-corpos, saneamento,",
+          "proteção elétrica ou passagem segura.",
+          "Marcos dependem do responsável técnico."
         ]
       ]
     ]

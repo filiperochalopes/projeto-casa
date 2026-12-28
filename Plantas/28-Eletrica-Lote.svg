@@ -28,8 +28,8 @@
 <path d="M11.27 4.17 L12.43 4.17 L12.43 5.69 L11.27 5.69 Z" data-l="eq" stroke="#162e3b" stroke-width="0.172" fill="#284252" />
 <path d="M3.92 8.19 L5.08 8.19 L5.08 9.71 L3.92 9.71 Z" data-l="eq" stroke="#162e3b" stroke-width="0.172" fill="#284252" />
 <path d="M17.72 58.91 L18.88 58.91 L18.88 60.43 L17.72 60.43 Z" data-l="eq" stroke="#162e3b" stroke-width="0.172" fill="#284252" />
-<circle cx="-0.15" cy="10.66" r="0.43" data-l="qa" stroke="#bc5036" stroke-width="0.128" fill="#bc5036" />
-<text data-l="qa" transform="translate(1.77 12.16) rotate(0)" y="0.3028" paint-order="stroke" stroke="#fffefa" stroke-width="0.1808" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.904" fill="#bc5036">M3</text>
+<circle cx="4.5" cy="8.95" r="0.38" data-l="qa" stroke="#bc5036" stroke-width="0.128" fill="#bc5036" />
+<text data-l="qa" transform="translate(1.87 10.13) rotate(0)" y="0.3028" paint-order="stroke" stroke="#fffefa" stroke-width="0.1808" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.904" fill="#bc5036">M3</text>
 <circle cx="5.63" cy="53.82" r="0.9094" data-l="el" stroke="#aa580c" stroke-width="0.128" fill="#fff1d9" />
 <text data-l="el" transform="translate(5.63 53.82) rotate(0)" y="0.2551"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.7616" fill="#aa580c">22</text>
 <circle cx="11.67" cy="53.82" r="0.9094" data-l="el" stroke="#aa580c" stroke-width="0.128" fill="#fff1d9" />
