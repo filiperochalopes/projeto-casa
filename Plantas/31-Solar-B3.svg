@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-0.15 -0.45 28.3 22.9" role="img" aria-label="Solar e alimentação de emergência" stroke-linejoin="round" stroke-linecap="round">
+<text data-l="a" transform="translate(4.81 0.39) rotate(0)" y="0.1079" paint-order="stroke" stroke="#fffefa" stroke-width="0.0644" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.322" fill="#7a4d37">01   /   ENERGIA FOTOVOLTAICA</text>
+<path d="M2.83 2.43 L25.03 2.43" data-l="ef" stroke="#9e4b2a" stroke-width="0.04" fill="none" />
+<path d="M0.385 1.625 L5.275 1.625 L5.275 3.235 L0.385 3.235 Z" data-l="ef" stroke="#9e4b2a" stroke-width="0.04" fill="#f8ead3" />
+<text data-l="t" transform="translate(2.83 2.224) rotate(0)" y="0.0931"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.278" fill="#1c3936">CAMPO FV</text>
+<text data-l="ef" transform="translate(2.83 2.653) rotate(0)" y="0.0744"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.222" fill="#9e4b2a">51 × 600 Wp   /   estudo</text>
+<path d="M5.47 2.294 L5.72 2.43 L5.47 2.566" data-l="ef" stroke="#9e4b2a" stroke-width="0.04" fill="none" />
+<path d="M5.935 1.625 L10.825 1.625 L10.825 3.235 L5.935 3.235 Z" data-l="ef" stroke="#9e4b2a" stroke-width="0.04" fill="#f8ead3" />
+<text data-l="t" transform="translate(8.38 2.224) rotate(0)" y="0.0931"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.278" fill="#1c3936">PROTEÇÃO CC</text>
+<text data-l="ef" transform="translate(8.38 2.653) rotate(0)" y="0.0744"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.222" fill="#9e4b2a">gPV* + corte sob carga</text>
+<path d="M11.02 2.294 L11.27 2.43 L11.02 2.566" data-l="ef" stroke="#9e4b2a" stroke-width="0.04" fill="none" />
+<path d="M11.485 1.625 L16.375 1.625 L16.375 3.235 L11.485 3.235 Z" data-l="ef" stroke="#9e4b2a" stroke-width="0.04" fill="#e5eeec" />
+<text data-l="t" transform="translate(13.93 2.224) rotate(0)" y="0.0931"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.278" fill="#1c3936">INVERSOR</text>
+<text data-l="ef" transform="translate(13.93 2.653) rotate(0)" y="0.0744"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.222" fill="#9e4b2a">anti-ilhamento</text>
+<path d="M16.57 2.294 L16.82 2.43 L16.57 2.566" data-l="ef" stroke="#9e4b2a" stroke-width="0.04" fill="none" />
+<path d="M17.035 1.625 L21.925 1.625 L21.925 3.235 L17.035 3.235 Z" data-l="ef" stroke="#9e4b2a" stroke-width="0.04" fill="#e5eeec" />
+<text data-l="t" transform="translate(19.48 2.224) rotate(0)" y="0.0931"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.278" fill="#1c3936">QUADRO FV   /   CA</text>
+<text data-l="ef" transform="translate(19.48 2.653) rotate(0)" y="0.0744"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.222" fill="#9e4b2a">DJ + seccionamento</text>
+<path d="M22.12 2.294 L22.37 2.43 L22.12 2.566" data-l="ef" stroke="#9e4b2a" stroke-width="0.04" fill="none" />
+<path d="M22.585 1.625 L27.475 1.625 L27.475 3.235 L22.585 3.235 Z" data-l="ef" stroke="#9e4b2a" stroke-width="0.04" fill="#e5eeec" />
+<text data-l="t" transform="translate(25.03 2.224) rotate(0)" y="0.0931"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.278" fill="#1c3936">QDG   /   GERAÇÃO</text>
+<text data-l="ef" transform="translate(25.03 2.653) rotate(0)" y="0.0744"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.222" fill="#9e4b2a">DJ próprio no barramento</text>
+<path d="M5.6 2.43 L5.6 5.35" data-l="ed" stroke="#b04128" stroke-width="0.044" fill="none" />
+<circle cx="5.6" cy="2.43" r="0.074" data-l="ed" stroke="#b04128" stroke-width="0.044" fill="#ac4b33" />
+<path d="M3.12 4.545 L8.08 4.545 L8.08 6.155 L3.12 6.155 Z" data-l="ed" stroke="#b04128" stroke-width="0.044" fill="#fbe3da" />
+<text data-l="t" transform="translate(5.6 5.144) rotate(0)" y="0.0931"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.278" fill="#1c3936">DPS FV   /   CC</text>
+<text data-l="ed" transform="translate(5.6 5.573) rotate(0)" y="0.0744"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.222" fill="#b04128">específico fotovoltaico</text>
+<path d="M5.6 6.155 L5.6 6.99" data-l="eg" stroke="#077356" stroke-width="0.037" fill="none" />
+<circle cx="5.6" cy="6.99" r="0.069" data-l="eg" stroke="#077356" stroke-width="0.037" fill="#00785c" />
+<path d="M16.7 2.43 L16.7 5.35" data-l="ed" stroke="#b04128" stroke-width="0.044" fill="none" />
+<circle cx="16.7" cy="2.43" r="0.074" data-l="ed" stroke="#b04128" stroke-width="0.044" fill="#ac4b33" />
+<path d="M14.22 4.545 L19.18 4.545 L19.18 6.155 L14.22 6.155 Z" data-l="ed" stroke="#b04128" stroke-width="0.044" fill="#fbe3da" />
+<text data-l="t" transform="translate(16.7 5.144) rotate(0)" y="0.0931"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.278" fill="#1c3936">DPS   /   CA</text>
+<text data-l="ed" transform="translate(16.7 5.573) rotate(0)" y="0.0744"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.222" fill="#b04128">coordenar com QDG</text>
+<path d="M16.7 6.155 L16.7 6.99" data-l="eg" stroke="#077356" stroke-width="0.037" fill="none" />
+<circle cx="16.7" cy="6.99" r="0.069" data-l="eg" stroke="#077356" stroke-width="0.037" fill="#00785c" />
+<path d="M2.83 6.99 L23.53 6.99" data-l="eg" stroke="#077356" stroke-width="0.037" fill="none" />
+<text data-l="eg" transform="translate(12.34 7.55) rotate(0)" y="0.0871" paint-order="stroke" stroke="#fffefa" stroke-width="0.052" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.26" fill="#077356">PE   /   BEP      •      ESTRUTURA FV, MASSAS E SPDA A COMPATIBILIZAR</text>
+<text data-l="a" transform="translate(23.44 4.94) rotate(0)" y="0.0771" paint-order="stroke" stroke="#fffefa" stroke-width="0.046" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.23" fill="#7a4d37">* Fusíveis de série se exigidos</text>
+<text data-l="a" transform="translate(23.44 5.53) rotate(0)" y="0.0764" paint-order="stroke" stroke="#fffefa" stroke-width="0.0456" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.228" fill="#7a4d37">por corrente reversa e fabricante.</text>
+<text data-l="t" transform="translate(13.92 8.55) rotate(0)" y="0.0834" paint-order="stroke" stroke="#fffefa" stroke-width="0.0498" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.249" fill="#1c3936">Separar os trajetos CA e CC. Avaliar proteção nas duas pontas das linhas longas. A parte CC pode estar energizada sob luz.</text>
+<path d="M0.17 9.69 L27.8 9.69" data-l="base" stroke="#bdb7a7" stroke-width="0.015" fill="none" />
+<text data-l="a" transform="translate(5.36 10.68) rotate(0)" y="0.1045" paint-order="stroke" stroke="#fffefa" stroke-width="0.0624" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.312" fill="#7a4d37">02   /   DRENAGEM   •   C21 INDEPENDENTE</text>
+<path d="M3.22 13 L6.53 13 L6.53 14.68 L10.26 14.68" data-l="et" stroke="#175885" stroke-width="0.032" fill="none" />
+<path d="M3.22 16.41 L6.53 16.41 L6.53 14.95 L10.26 14.95" data-l="eu" stroke="#84489c" stroke-width="0.034" fill="none" />
+<path d="M10.26 14.83 L24.96 14.83" data-l="eq" stroke="#162e3b" stroke-width="0.043" fill="none" />
+<path d="M0.465 12.195 L5.975 12.195 L5.975 13.805 L0.465 13.805 Z" data-l="et" stroke="#175885" stroke-width="0.032" fill="#e4edf4" />
+<text data-l="t" transform="translate(3.22 12.794) rotate(0)" y="0.0931"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.278" fill="#1c3936">REDE   /   C21</text>
+<text data-l="et" transform="translate(3.22 13.223) rotate(0)" y="0.0744"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.222" fill="#175885">proteção própria no QDG</text>
+<path d="M0.465 15.605 L5.975 15.605 L5.975 17.215 L0.465 17.215 Z" data-l="eu" stroke="#84489c" stroke-width="0.034" fill="#ebe5f4" />
+<text data-l="t" transform="translate(3.22 16.204) rotate(0)" y="0.0931"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.278" fill="#1c3936">FONTE AUXILIAR</text>
+<text data-l="eu" transform="translate(3.22 16.633) rotate(0)" y="0.0744"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.222" fill="#84489c">proteção e autonomia a definir</text>
+<path d="M7.33 14.025 L13.19 14.025 L13.19 15.635 L7.33 15.635 Z" data-l="eu" stroke="#84489c" stroke-width="0.034" fill="#ebe5f4" />
+<text data-l="t" transform="translate(10.26 14.624) rotate(0)" y="0.0931"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.278" fill="#1c3936">TRANSFERÊNCIA</text>
+<text data-l="eu" transform="translate(10.26 15.053) rotate(0)" y="0.0744"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.222" fill="#84489c">intertravada   /   sem paralelismo</text>
+<path d="M14.4 14.025 L20.72 14.025 L20.72 15.635 L14.4 15.635 Z" data-l="eq" stroke="#162e3b" stroke-width="0.043" fill="#edf1ee" />
+<text data-l="t" transform="translate(17.56 14.624) rotate(0)" y="0.0931"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.278" fill="#1c3936">Q3   /   COMANDO E MOTOR</text>
+<text data-l="eq" transform="translate(17.56 15.053) rotate(0)" y="0.0744"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.222" fill="#162e3b">corte, DPS, DR* e proteção de B3</text>
+<path d="M22.48 14.025 L27.44 14.025 L27.44 15.635 L22.48 15.635 Z" data-l="eq" stroke="#162e3b" stroke-width="0.043" fill="#edf1ee" />
+<text data-l="t" transform="translate(24.96 14.624) rotate(0)" y="0.0931"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.278" fill="#1c3936">B3   /   PB3</text>
+<text data-l="eq" transform="translate(24.96 15.053) rotate(0)" y="0.0744"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.222" fill="#162e3b">bomba de emergência</text>
+<path d="M24.96 15.64 L24.96 18.53 L17.56 18.53" data-l="es" stroke="#496551" stroke-width="0.031" fill="none" stroke-dasharray="0.099 0.061" />
+<path d="M14.4 17.725 L20.72 17.725 L20.72 19.335 L14.4 19.335 Z" data-l="es" stroke="#496551" stroke-width="0.031" fill="#e4f0ed" />
+<text data-l="t" transform="translate(17.56 18.324) rotate(0)" y="0.0931"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.278" fill="#1c3936">ALARME AUTÔNOMO</text>
+<text data-l="es" transform="translate(17.56 18.753) rotate(0)" y="0.0744"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.222" fill="#496551">níveis, falha e falta de energia</text>
+<text data-l="es" transform="translate(23.41 19.094) rotate(0)" y="0.0794" paint-order="stroke" stroke="#fffefa" stroke-width="0.0474" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.237" fill="#496551">Sinais do poço e jardim</text>
+<text data-l="t" transform="translate(13.95 20.74) rotate(0)" y="0.0797" paint-order="stroke" stroke="#fffefa" stroke-width="0.0476" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.238" fill="#1c3936">* DR compatível com a carga e o aterramento em cada fonte. O sistema fotovoltaico conectado à rede não garante energia na falta da rua.</text>
+</svg>

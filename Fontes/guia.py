@@ -1,10 +1,10 @@
-"""Recria o índice de desenhos, a navegação e o memorial da pasta R16."""
+"""Recria o índice de desenhos, a navegação e o memorial da pasta R17."""
 from pathlib import Path
 import json,html
 src=Path(__file__).resolve().parent
 base=src.parent
 def get(f):return json.loads((src/(f+'.json')).read_text())
-g=get('geometria');params=get('R16');sheets=get('pranchas')
+g=get('geometria');params=get('R17');sheets=get('pranchas')
 views={'F%02d'%int(n):s.replace(' | ',' · ') for n,s in sorted(g['fotos'].items(),key=lambda row:int(row[0]))}
 views.update({'S'+k:s.replace(' | ',' · ') for k,s in sorted(g['cenas'].items()) if k not in ['01','08']})
 ai={'F07':'Casa','F17':'Banho','F14':'Cinema','F30':'Praca'}
@@ -16,11 +16,59 @@ def bullet(a):return '\n'.join('- '+i for i in a)
 idx='\n'.join('| '+a[:2]+' | '+b+' | [DXF](CAD/'+a+'.dxf) · [SVG](Plantas/'+a+'.svg) |' for a,b,*_ in sheets)
 md="""# Casa de sítio · Bahia
 
-**R16  /  28 de dezembro de 2026  /  Estudo preliminar**
+**R17  /  28 de dezembro de 2026  /  Estudo preliminar**
 
-Abra [Abrir.html](Abrir.html) na pasta do projeto. A consulta é offline. O arquivo de trabalho é [Casa-Sitio.blend](Casa-Sitio.blend) e o [caderno A3](Plantas.pdf) reúne as 23 folhas. As subpastas R10 e R11 preservam as revisões anteriores.
+Abra [Abrir.html](Abrir.html) na pasta do projeto. A consulta é offline. O arquivo de trabalho é [Casa-Sitio.blend](Casa-Sitio.blend) e o [caderno A3](Plantas.pdf) reúne as 31 folhas. As subpastas R10 e R11 preservam as revisões anteriores.
 
-## O que mudou
+## O que mudou na R17
+
+A [R16](https://github.com/filiperochalopes/projeto-casa/tree/c0e29b34a06ed91dc7c92fe5838240e8aaed6b71) já ligava o patamar à cobertura. A R17 leva até ali água fria pressurizada e uma tomada externa, e reúne o estudo elétrico nas folhas **24 a 31**. Veja [o conjunto na torre](Perspectivas/F56.jpg), [a posição do quadro](Perspectivas/F57.jpg), [os pontos isolados](Perspectivas/S33.jpg), [a identificação do quadro](Perspectivas/S34.jpg) e [os trajetos de serviço](Perspectivas/S35.jpg).
+
+### Manutenção da torre
+
+- **H17** fica a 0,90 m do piso metálico. Como a caixa de 1.000 L está próxima da altura de uso, a proposta inclui uma pressurizadora B4 submersível na reserva potável P1 de 5.000 L. B1 continua enchendo a caixa. B4 tem alimentação própria C18 e uma linha fria exclusiva. Não há ligação com a cisterna de chuva nem com o boiler. Ver [08](Plantas.pdf#page=8), [11](Plantas.pdf#page=11) e [24](Plantas.pdf#page=24).
+- Prever registro acessível, controle de pressão, proteção contra retorno de água contaminada compatível com o risco da mangueira, drenagem e bloqueio por nível baixo antes de prejudicar o abastecimento da casa. Determinar vazão e pressão de serviço no engate, desnível no nível mínimo, perdas e pressão máxima admissível antes de escolher a bomba. Avaliar partida, ciclos curtos e golpe de aríete. A retenção da bomba sozinha não resolve o risco de retrossifonagem no engate.
+- **E17** tem centro da caixa a 1,39 m do piso, tampa da tomada a cerca de 1,28 m, comando local, cobertura, anteparo e eletroduto próprio. Os eixos de H17 e E17 estão a 1,01 m na horizontal. É uma posição de estudo. Verificar respingos com a mangueira em uso, escoamento do patamar, alcance seguro, abertura da porta, proteção mecânica e contra UV e grau IP também **com o plugue inserido**. Relocar E17 se a zona molhada não puder ser separada. Prever seccionamento bloqueável em local seco e protegido, PE contínuo e disjuntor diferencial residual (DDR) exclusivo de sensibilidade de até 30 mA no C17. Confirmar tensão, plugue, corrente e partida do equipamento.
+- **Limpeza das placas**. Preferir trabalho a partir do solo. Usar água a baixa pressão e acessórios aceitos pelo fabricante do módulo efetivamente escolhido. Excluir lava-jato das placas, tomadas, caixas e conectores. O ponto é de apoio à manutenção geral. Evitar cabos e mangueiras na circulação, conectores molhados e qualquer operação simultânea que exponha a parte elétrica à água. Serviço em altura ou em equipamentos elétricos exige profissional habilitado, análise de risco e método seguro. Os módulos iluminados podem manter tensão em CC mesmo após desligar a rede.
+
+### Distribuição e proteção
+
+A hipótese de implantação coloca a medição na testada da Rua Norte, o quadro geral (QDG) no corredor do térreo junto à despensa e o conjunto inversor e quadro solar (QFV) na face oeste, em área técnica protegida. Confirmar acesso, insolação, ventilação, umidade, inundação, afastamentos, portas e espaço livre para manutenção. Compatibilizar eletrodutos e tubulações hidráulicas em percursos independentes. As rotas tracejadas e a maquete são indicativas. As plantas elétricas correspondem à arquitetura principal C + I. Revisar pontos, circuitos, cargas e zonas molhadas antes de usar qualquer alternativa.
+
+| Desenho | Conteúdo |
+|---|---|
+| [25](Plantas.pdf#page=25) · [26](Plantas.pdf#page=26) · [27](Plantas.pdf#page=27) | Subsolo, térreo e mezanino. Pontos de luz, comandos, tomadas e cargas específicas |
+| [28](Plantas.pdf#page=28) | Entrada, portão, casa, bombas, jardim e criação |
+| [29](Plantas.pdf#page=29) · [30](Plantas.pdf#page=30) | Unifilar funcional e quadro de circuitos. Os blocos agrupam funções e cada saída pede sua própria proteção |
+| [31](Plantas.pdf#page=31) | Fotovoltaica e alimentação de emergência da B3 |
+
+**Surtos e descargas atmosféricas.** Estudar DPS em derivação na origem e no QDG, coordenados entre si e com os dispositivos junto aos equipamentos distantes, incluindo Q3, inversor e linhas externas de controle e dados. Verificar se a origem e o QDG coincidem eletricamente para evitar duplicação sem função. Avaliar risco e necessidade de SPDA. Onde houver corrente parcial de raio, especificar tipo 1 ou combinado 1+2 conforme cálculo. Prever tipo 2 coordenado nos quadros conforme a exposição e tipo 3 perto de equipamento sensível se necessário. Definir topologia, Uc, Up, In, Imax ou Iimp, suportabilidade ao curto e proteção de retaguarda pelo esquema de rede e fichas dos fabricantes. Minimizar comprimentos de ligação e prever indicação de estado e acesso para troca.
+
+**Choque e sobrecorrente.** Dimensionar seccionamento, proteção geral e por circuito contra curto e sobrecarga. Prever proteção diferencial de alta sensibilidade nos casos exigidos, inclusive tomadas externas, com divisão que preserve a continuidade dos serviços críticos. Selecionar tipo de DR segundo corrente residual e eletrônica de cada carga. Não compartilhar neutro após DR distintos. Prever barramento de equipotencialização principal (BEP), PE contínuo, identificação dos condutores e ligação das massas aplicáveis. Avaliar torre, patamar, passarelas, suportes solares e estruturas metálicas em conjunto com o SPDA. Definir esquema de aterramento com a distribuidora. Não unir novamente N e PE após a separação.
+
+**Geração.** A potência nominal prevista é de 30,6 kWp em corrente contínua para 51 módulos. A potência do inversor está em aberto. Projetar agrupamento por MPPT, polaridade, tensão máxima a frio e proteção por série quando necessária. Prever seccionamento e DPS específicos para CC fotovoltaica, proteção CA no ramal de geração e DPS coordenado com o QDG, proteção anti-ilhamento, sinalização de múltiplas fontes e procedimento de emergência. Avaliar detecção de arco, desligamento rápido, distâncias e exigências de incêndio vigentes. Validar compatibilidade do inversor com o DR, inclusive componente contínua. A geração conectada à rede não assegura energia durante apagão.
+
+**Drenagem.** C21 alimenta o painel Q3 da B3, com proteção própria, comando de nível e alarme independente com bateria. C17, C18 e C21 não compartilham DR terminal. Validar seletividade a montante. A fonte auxiliar e a transferência intertravada ainda dependem de dimensionamento e ensaio, inclusive partida do motor, autonomia, neutro, aterramento e desligamento automático nas duas fontes. Impedir paralelismo e retorno à rede. Manter a via passiva e a restrição de descarga a destino livre e autorizado.
+
+### Relação de circuitos do QDG
+
+As 36 posições funcionais incluem 10 previsões. A quantidade de símbolos representa grupos de uso, não o mínimo de tomadas ou a quantidade de módulos DIN. A [planilha de levantamento](CAD/Circuitos.csv) traz campos vazios para projeto executivo. Salve uma cópia de trabalho antes de regerar o guia. Considerar EX1 em C05 e EX2 em C14. Rever iluminação, interruptores paralelos da escada, comandos, pontos por área e perímetro, bancadas, distâncias de banhos, motores, cargas dedicadas e equipamentos de cozinha após definir modelos.
+
+@@CIRCUITOS@@
+
+**Antes de executar**, exigir projeto elétrico por profissional habilitado com responsabilidade técnica. Faltam padrão de fornecimento, fases, tensão, potências de placa, demanda, simultaneidade, equilíbrio entre fases, método de instalação, temperatura, agrupamento, comprimentos, seções, queda de tensão, curto presumido, poder de interrupção, tempos de atuação, seletividade, esquema de aterramento, cálculo de DPS e SPDA e reserva térmica e física. Prever inspeção e ensaios de continuidade, isolamento, DR, aterramento, fontes, bombas e alarmes. A prancha e a frente 3D do quadro não servem para compra ou montagem.
+
+### Referências para o projeto executivo
+
+Conferir edições vigentes das ABNT NBR 5410, 5419, 16690, 17193 e 5626, normas de produto, requisitos da distribuidora local e do Corpo de Bombeiros. Confirmar município e concessionária.
+
+- [Instalações de baixa tensão · cópia de consulta, seção 5.1.3.2.2](https://ipaam.am.gov.br/wp-content/uploads/2021/01/NBR-05410-05-Instala%C3%A7%C3%B5es-El%C3%A9tricas-de-baixa-Tens%C3%A3o.pdf)
+- [Neoenergia Bahia · entrada e geração distribuída](https://www.neoenergia.com/web/bahia/sua-casa/normas-tecnicas)
+- [ABB · proteção de sistemas fotovoltaicos](https://library.e.abb.com/public/97ae120e31014fb7a8b510d85062341b/Technical%20Application%20Paper%20-%20Centrais%20Fotovoltaicas.pdf)
+- [Sunova · exemplo de restrição a lavadoras de alta pressão](https://genyx.com.br/novo-site/wp-content/uploads/2021/11/MANUAL-PORTUGUES-MODULO-SUNOVA.pdf#page=9). A marca dos módulos ainda está em aberto.
+
+## Acesso à cobertura e drenagem das revisões anteriores
+
 
 O patamar da [R15](https://github.com/filiperochalopes/projeto-casa/tree/da12282f809f3d3773d77910b5f464adcd0c65e7) terminava em um guarda-corpo. Na R16, passa de **2,94 para 5,50 m de comprimento**, com os mesmos 1,49 m de profundidade. A porta da caixa permanece independente. Um portão de correr dá para uma passarela com três travessas. A proteção contra quedas, os apoios, a retirada de módulos e os recuos do campo solar dependem de projeto executivo.
 
@@ -34,9 +82,9 @@ A [R14](https://github.com/filiperochalopes/projeto-casa/tree/14b252bb65dd456c87
 | Entrada | Duas folhas curvas de madeira, ferragens escuras, dois pilares de pedra e duas lanternas. Vão aberto acima do portão | Solução única |
 | Jardim | Três ciprestes à direita, clareira circular, área livre para brincar | Situação anterior no arquivo-base v9 |
 | Produção | Tilápias nos fundos, próximas das bananeiras e do galinheiro | Local anterior liberado para o gramado |
-| Água | B1 para água potável, B2 para chuva e B3 para emergência | A v9 só indicava a tampa da cisterna pluvial |
+| Água | B1 para água potável, B2 para chuva, B3 para emergência e B4 para serviço na torre | A v9 só indicava a tampa da cisterna pluvial |
 | Cobertura | Patamar ampliado e portão oeste. Ver folhas 05, 11 e 23. | Desembarque fechado na R15 |
-| Navegação | 55 câmeras fixas e uma de percurso, com 34 trechos | As versões anteriores estão nas pastas de histórico |
+| Navegação | 57 câmeras fixas e uma de percurso, com 34 trechos | As versões anteriores estão nas pastas de histórico |
 
 ## Plantas e orientação
 
@@ -175,7 +223,7 @@ Fontes — [coleção de chuva, CDC](https://www.cdc.gov/drinking-water/about/co
 |---|---:|---|
 | Caixa superior | 1.000 L | Prevista no memorial original. Distribuição de água fria |
 | Boiler | 500 L | Previsto no memorial. Acumulação de água quente |
-| P1 | 5.000 L | Proposta de reserva inferior exclusiva para água potável. B1 recalca para a caixa superior |
+| P1 | 5.000 L | Proposta de reserva inferior exclusiva para água potável. B1 recalca para a caixa superior e B4 alimenta H17 |
 | C1 | 20.000 L | Proposta de cisterna de chuva. B2 atende ao lago e ao tanque sob condição de qualidade. B2H fica tampado |
 | Tanque de tilápias | ≈ 9.000 L | Água do cultivo. Não integra a reserva da casa |
 
@@ -276,18 +324,31 @@ Os códigos F indicam o quadro da cena 01. Os códigos S indicam a cena correspo
 
 - [R11](R11/Abrir-R11.html) conserva a configuração com social único e a banheira de casal. A [R10](R10/Abrir.html) preserva a versão anterior. O [memorial de origem](R11/Fontes/Base/Memorial-original.html) está junto da base v9.
 - Mantenha os arquivos atuais na raiz da pasta. Para alterações, confira primeiro a opção C + I. As cenas de alternativa compartilham objetos com o modelo principal. Para editar apenas uma variante, duplique a geometria específica antes de modificá-la.
-- [R16.json](Fontes/R16.json) registra as medidas de estudo. [geometria.json](Fontes/geometria.json) registra as vistas, cenas e trechos. O [script de revisão](Fontes/revisao16.py) reproduz a mudança de R15 para R16 no Blender 5.2. Os componentes paramétricos e os desenhos compartilham algumas medidas. Uma edição manual do arquivo Blender exige atualizar os desenhos e as vistas correspondentes.
-- [plantas.py](Fontes/plantas.py) recompõe PDF, DXF, SVG e o índice das folhas com Python e ReportLab. [guia.py](Fontes/guia.py) lê os desenhos e [modelo.html](Fontes/modelo.html) e gera o memorial e o site. Use os comandos a partir da raiz. O primeiro comando prepara uma árvore separada da R15. O segundo gera uma cópia em Recriacao16, sem substituir o Blender de trabalho. O parâmetro --fotos refaz as perspectivas nessa cópia em equipamento com Metal. Os outros dois comandos atualizam os documentos da raiz.
+- [R17.json](Fontes/R17.json) registra as medidas de estudo. [geometria.json](Fontes/geometria.json) registra as vistas, cenas e trechos. O [script de revisão](Fontes/revisao17.py) reproduz a mudança de R16 para R17 no Blender 5.2. Os componentes paramétricos e os desenhos compartilham algumas medidas. Uma edição manual do arquivo Blender exige atualizar os desenhos e as vistas correspondentes.
+- [plantas.py](Fontes/plantas.py) recompõe PDF, DXF, SVG e o índice das folhas com Python e ReportLab. [guia.py](Fontes/guia.py) lê os desenhos e [modelo.html](Fontes/modelo.html) e gera o memorial e o site. Use os comandos a partir da raiz. O primeiro comando prepara uma árvore separada da R16. O segundo gera uma cópia em Recriacao17, sem substituir o Blender de trabalho. O parâmetro --fotos refaz as perspectivas nessa cópia em equipamento com Metal. Os outros dois comandos atualizam os documentos da raiz.
 
 ~~~
-git worktree add --detach ../referencia-r15 da12282
-/Applications/Blender.app/Contents/MacOS/Blender -b --factory-startup ../referencia-r15/Casa-Sitio.blend -P Fontes/revisao16.py -- --fotos
+git worktree add --detach ../referencia-r16 c0e29b3
+/Applications/Blender.app/Contents/MacOS/Blender -b --factory-startup ../referencia-r16/Casa-Sitio.blend -P Fontes/revisao17.py -- --fotos
 # Depois de conferir e incorporar o modelo, as perspectivas e a geometria
 python3 Fontes/plantas.py
 python3 Fontes/guia.py
 ~~~
 """
+import csv
+cs=params['eletrica']['circuitos']
+perfis={'A':'Sobrecorrente, PE e DR conforme uso','B':'Sobrecorrente, PE e DR até 30 mA','C':'DDR exclusivo até 30 mA, PE e corte local','M':'Motor, comando, PE, DR aplicável e seccionamento','E':'Q3, proteção de motor e transferência independente','X':'Área especial. Estudar zonas e proteção específica'}
+table=['| Circuito | Uso | Estado | Folha | Perfil de proteção |','|---|---|---|---|---|']
+with (base/'CAD'/'Circuitos.csv').open('w',encoding='utf-8-sig',newline='') as dest:
+ out=csv.writer(dest,delimiter=';')
+ campos=['Modelo','Tensão (V)','Fases','Carga (VA)','Demanda (VA)','Corrente (A)','Distância (m)','Método de instalação','Fase (mm²)','N (mm²)','PE (mm²)','Queda (%)','Icc (kA)','Disjuntor e curva','Polos','Capacidade de interrupção (kA)','DR tipo e sensibilidade','Observações']
+ out.writerow(['ID','Uso','Estado','Folha','Símbolos','Perfil','Proteção preliminar']+campos)
+ for c in cs:
+    pf=c['perfil'];r=[c['id'],c['uso'],'A confirmar' if c['reserva'] else 'Proposto',str(c['folha'])]
+    out.writerow(r+[len(c['pontos']),pf,perfis[pf]]+['']*len(campos))
+    table.append('| '+' | '.join(r+[pf+' · '+perfis[pf]])+' |')
+md=md.replace('@@CIRCUITOS@@','\n'.join(table))
 (base/'Projeto.md').write_text(md)
-payload={'cobertura':params['acesso'],'views':views,'tour':g['passeio'],'ai':ai,'sheets':sheets,'pl':[(base/'Plantas'/(x[0]+'.svg')).read_text() for x in sheets],'dxf':[(base/'CAD'/(x[0]+'.dxf')).read_text() for x in sheets]}
+payload={'eletrica':params['eletrica'],'cobertura':params['acesso'],'views':views,'tour':g['passeio'],'ai':ai,'sheets':sheets,'pl':[(base/'Plantas'/(x[0]+'.svg')).read_text() for x in sheets],'dxf':[(base/'CAD'/(x[0]+'.dxf')).read_text() for x in sheets]}
 (base/'Abrir.html').write_text((src/'modelo.html').read_text().replace('/*PROJETO*/',json.dumps(payload,ensure_ascii=False).replace('</','<\\/')))
 

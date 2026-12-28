@@ -296,6 +296,7 @@
         [
           "P1 · reserva inferior proposta de 5.000 L.",
           "B1 · recalque para a caixa de 1.000 L.",
+          "B4 · serviço na torre. Ver detalhe 24.",
           "O boiler de 500 L é de água quente."
         ]
       ],
@@ -956,7 +957,363 @@
           "Prever proteção contínua desde a subida,",
           "incluindo transição, laterais e fins de curso.",
           "Planejar o içamento de peças separadamente.",
-          "Ver cenas 31, 32 e vistas F54 e F55."
+          "Pontos H17 e E17 na folha 24."
+        ]
+      ]
+    ]
+  ],
+  [
+    "24-Torre-Servico",
+    "Torre   /   água e energia",
+    "FACHADA SUL    •    PATAMAR +7,59",
+    [
+      [
+        "H17   /   Água fria",
+        [
+          "P1 de 5.000 L com bomba B4 dedicada.",
+          "Prever registro, controle de pressão e",
+          "proteção contra refluxo junto ao engate.",
+          "Confirmar consumo, vazão e altura útil.",
+          "Sem ligação com C1 ou com o boiler."
+        ]
+      ],
+      [
+        "E17   /   Tomada de serviço",
+        [
+          "Circuito C17 exclusivo, PE e proteção",
+          "diferencial de até 30 mA com proteção",
+          "contra sobrecorrente. Prever corte local",
+          "e invólucro adequado mesmo em uso.",
+          "Tensão, plugue e grau IP a confirmar."
+        ]
+      ],
+      [
+        "Separação física",
+        [
+          "Anteparo e eletroduto independente.",
+          "O intervalo de 1,01 m é uma proposta,",
+          "sem valor de afastamento normativo.",
+          "Verificar respingos, drenagem e metais.",
+          "Manter mangueira longe da energia."
+        ]
+      ],
+      [
+        "Limpeza dos módulos",
+        [
+          "Priorizar limpeza sem subir ao telhado.",
+          "Não prever lava-jato sobre os módulos.",
+          "Seguir manual, plano elétrico e de altura.",
+          "Ver F56 e cenas 33 a 35."
+        ]
+      ]
+    ]
+  ],
+  [
+    "25-Eletrica-S",
+    "Elétrica   /   Subsolo",
+    "PONTOS DE USO    •    C + I",
+    [
+      [
+        "Leitura",
+        [
+          "Os símbolos indicam funções e circuitos.",
+          "A posição é uma referência de estudo.",
+          "As linhas tracejadas indicam rotas gerais.",
+          "Não definem o percurso dos eletrodutos."
+        ]
+      ],
+      [
+        "Neste nível",
+        [
+          "Confirmar ventilação, umidade e alagamento.",
+          "Manter quadros fora de áreas inundáveis.",
+          "Definir máquinas e tomadas da oficina.",
+          "Separar dados do escritório e potência."
+        ]
+      ],
+      [
+        "Tomadas e cargas",
+        [
+          "Conferir pontos mínimos por área e perímetro,",
+          "bancadas, vãos, móveis, alturas e zonas de",
+          "banho. Ajustar às cargas reais e ao uso.",
+          "Dimensionar pontos próprios para cargas",
+          "que exigem circuitos independentes."
+        ]
+      ],
+      [
+        "Proteções",
+        [
+          "Ver o quadro geral nas folhas 29 e 30.",
+          "Prever PE e desligamento automático.",
+          "DR de até 30 mA onde aplicável.",
+          "Rever queda de tensão e curto-circuito."
+        ]
+      ]
+    ]
+  ],
+  [
+    "26-Eletrica-T",
+    "Elétrica   /   Térreo",
+    "PONTOS DE USO    •    C + I",
+    [
+      [
+        "Leitura",
+        [
+          "Os símbolos indicam funções e circuitos.",
+          "A posição é uma referência de estudo.",
+          "As linhas tracejadas indicam rotas gerais.",
+          "Não definem o percurso dos eletrodutos."
+        ]
+      ],
+      [
+        "Neste nível",
+        [
+          "QDG no corredor junto à despensa.",
+          "C17 sobe pela lateral da escada.",
+          "QFV e inversor na face oeste, em estudo.",
+          "Separar trajetos de potência e de água."
+        ]
+      ],
+      [
+        "Tomadas e cargas",
+        [
+          "Conferir pontos mínimos por área e perímetro,",
+          "bancadas, vãos, móveis, alturas e zonas de",
+          "banho. Ajustar às cargas reais e ao uso.",
+          "Dimensionar pontos próprios para cargas",
+          "que exigem circuitos independentes."
+        ]
+      ],
+      [
+        "Proteções",
+        [
+          "Ver o quadro geral nas folhas 29 e 30.",
+          "Prever PE e desligamento automático.",
+          "DR de até 30 mA onde aplicável.",
+          "Rever queda de tensão e curto-circuito."
+        ]
+      ]
+    ]
+  ],
+  [
+    "27-Eletrica-M",
+    "Elétrica   /   Mezanino",
+    "PONTOS DE USO    •    C + I",
+    [
+      [
+        "Leitura",
+        [
+          "Os símbolos indicam funções e circuitos.",
+          "A posição é uma referência de estudo.",
+          "As linhas tracejadas indicam rotas gerais.",
+          "Não definem o percurso dos eletrodutos."
+        ]
+      ],
+      [
+        "Neste nível",
+        [
+          "Comando da escada compartilhado com C05.",
+          "Reservar a alimentação do exaustor EX2.",
+          "Preservar faixas de acesso à prumada.",
+          "C27 é uma reserva para o boiler, na torre."
+        ]
+      ],
+      [
+        "Tomadas e cargas",
+        [
+          "Conferir pontos mínimos por área e perímetro,",
+          "bancadas, vãos, móveis, alturas e zonas de",
+          "banho. Ajustar às cargas reais e ao uso.",
+          "Dimensionar pontos próprios para cargas",
+          "que exigem circuitos independentes."
+        ]
+      ],
+      [
+        "Proteções",
+        [
+          "Ver o quadro geral nas folhas 29 e 30.",
+          "Prever PE e desligamento automático.",
+          "DR de até 30 mA onde aplicável.",
+          "Rever queda de tensão e curto-circuito."
+        ]
+      ]
+    ]
+  ],
+  [
+    "28-Eletrica-Lote",
+    "Entrada e instalações externas",
+    "RUA NORTE    /    LOTE",
+    [
+      [
+        "Entrada a aprovar",
+        [
+          "Local indicativo na testada norte.",
+          "Conferir distribuidora, padrão, medição",
+          "bidirecional e posição do DPS de origem.",
+          "O traço escuro chega ao quadro do térreo."
+        ]
+      ],
+      [
+        "Caminhos externos",
+        [
+          "Trajetos funcionais de entrada e bombas.",
+          "Pontos isolados representam destinos.",
+          "Calcular distâncias, queda de tensão,",
+          "proteção mecânica e separação de redes."
+        ]
+      ],
+      [
+        "Emergência no pomar",
+        [
+          "C21 segue até Q3, em roxo. A alimentação",
+          "de reserva passa por transferência própria.",
+          "Ver folhas 21, 22 e 31. Alarme com fonte",
+          "independente. Manter o painel acessível."
+        ]
+      ],
+      [
+        "Áreas especiais",
+        [
+          "Lago, fontes, tanques e instalações com",
+          "animais exigem estudo próprio de volumes,",
+          "separação, muito baixa tensão de segurança",
+          "quando aplicável e equipotencialização.",
+          "Os símbolos não são tomadas na água."
+        ]
+      ]
+    ]
+  ],
+  [
+    "29-Unifilar",
+    "Quadro geral   /   unifilar",
+    "QDG    •    ESQUEMA FUNCIONAL",
+    [
+      [
+        "01   /   Origem",
+        [
+          "Confirmar rede, tensão, fases, esquema de",
+          "aterramento e corrente de curto-circuito.",
+          "Coordenar proteção de entrada, medição,",
+          "DG e proteção do ramal de geração."
+        ]
+      ],
+      [
+        "02   /   Surtos",
+        [
+          "DPS em paralelo. Avaliar tipo 1 ou 1+2",
+          "na origem se houver corrente de raio.",
+          "Coordenar tipo 2 no QDG e nos painéis",
+          "afastados. Verificar sinal e automação.",
+          "O DPS não substitui o SPDA."
+        ]
+      ],
+      [
+        "03   /   Choque e sobrecarga",
+        [
+          "DDR até 30 mA em C17. Prever alta",
+          "sensibilidade nos demais casos exigidos.",
+          "Compatibilizar tipo com corrente residual,",
+          "inversores e comandos eletrônicos.",
+          "Sem neutro comum após DRs distintos."
+        ]
+      ],
+      [
+        "04   /   Continuidade",
+        [
+          "Setores agrupados apenas no desenho.",
+          "C17 e C21 não compartilham DR terminal.",
+          "Validar seletividade, atuação e reserva.",
+          "Ver folhas 30 e 31 antes de especificar."
+        ]
+      ]
+    ]
+  ],
+  [
+    "30-Circuitos",
+    "Quadro de circuitos",
+    "QDG    •    ESTUDO DE CARGAS",
+    [
+      [
+        "Leitura",
+        [
+          "A numeração acompanha as plantas.",
+          "A lista inclui previsões. Rever quantidades,",
+          "potências e necessidade de novos circuitos.",
+          "O painel 3D é uma referência de setores."
+        ]
+      ],
+      [
+        "A   /   B   /   C",
+        [
+          "A · sobrecorrente, PE e DR conforme uso.",
+          "B · incluir DR de até 30 mA. Avaliar DDR",
+          "individual para iluminação e tomadas.",
+          "C · C17 exclusivo com DDR de até 30 mA,",
+          "PE, comando local e invólucro adequado."
+        ]
+      ],
+      [
+        "M   /   E   /   X",
+        [
+          "M · proteção do motor, seccionamento,",
+          "sobrecarga, curto, DR aplicável e comando.",
+          "E · Q3 com transferência e alarme próprio.",
+          "X · área especial. Exige projeto específico.",
+          "Nenhum perfil dispensa DPS coordenados."
+        ]
+      ],
+      [
+        "Antes da montagem",
+        [
+          "Conferir tensão e equipamentos. Calcular",
+          "correntes, cabos, curto, seletividade e",
+          "proteção diferencial. Manter espaço para",
+          "expansão, aquecimento e manutenção."
+        ]
+      ]
+    ]
+  ],
+  [
+    "31-Solar-B3",
+    "Solar e alimentação de emergência",
+    "QFV E Q3    /    FONTES",
+    [
+      [
+        "Fotovoltaico",
+        [
+          "30,6 kWp é potência nominal em CC.",
+          "Dimensionar séries, MPPT, tensão a frio,",
+          "corrente reversa, cabos, retaguarda e",
+          "poder de interrupção nos dois lados.",
+          "O desenho não fixa o número de inversores."
+        ]
+      ],
+      [
+        "Proteções e manutenção",
+        [
+          "Avaliar detecção de arco e desligamento de",
+          "emergência conforme equipamento e regras",
+          "locais. Confirmar DR e monitor de corrente",
+          "residual do inversor. Identificar fontes."
+        ]
+      ],
+      [
+        "Drenagem",
+        [
+          "A transferência evita retorno à rede.",
+          "Verificar partida de B3, autonomia, neutro,",
+          "aterramento, seletividade e falha da fonte.",
+          "Manter o alarme fora do circuito de força."
+        ]
+      ],
+      [
+        "Condições de liberação",
+        [
+          "A transferência e a fonte são propostas.",
+          "Manter S1 por gravidade. B3 só opera",
+          "com destino livre e autorizado. Validar as",
+          "proteções em cada modo de operação."
         ]
       ]
     ]

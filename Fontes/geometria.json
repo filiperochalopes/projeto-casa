@@ -226,10 +226,12 @@
     "52": "Jardim de chuva | entrada protegida",
     "53": "Jardim | painel e acesso à bomba",
     "54": "Torre | extensão oeste e portão",
-    "55": "Passarela | primeira travessa e coletores"
+    "55": "Passarela | primeira travessa e coletores",
+    "56": "Torre | água e tomada de serviço",
+    "57": "Térreo | quadro geral no corredor"
   },
   "cenas": {
-    "01": "R16 PRINCIPAL | Social + Suíte 3 | 55 vistas",
+    "01": "R17 PRINCIPAL | Social + Suíte 3 | 57 vistas",
     "02": "Subsolo",
     "03": "Térreo C | social e suíte 3",
     "04": "Mezanino I | banho de casal",
@@ -260,7 +262,10 @@
     "29": "B3 | corte da estação de emergência",
     "30": "Rua Norte | duas esperas no lote",
     "31": "Cobertura | acesso e três travessas",
-    "32": "Patamar | torre e saída oeste"
+    "32": "Patamar | torre e saída oeste",
+    "33": "H17 e E17 | pontos de serviço",
+    "34": "QDG | identificação dos setores",
+    "35": "Torre | dois percursos independentes"
   },
   "lago": [
     [
