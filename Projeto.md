@@ -1,23 +1,26 @@
 # Casa de sítio · Bahia
 
-**R17  /  28 de dezembro de 2026  /  Estudo preliminar**
+**R18  /  28 de dezembro de 2026  /  Estudo preliminar**
 
-Abra [Abrir.html](Abrir.html) na pasta do projeto. A consulta é offline. O arquivo de trabalho é [Casa-Sitio.blend](Casa-Sitio.blend) e o [caderno A3](Plantas.pdf) reúne as 31 folhas. As subpastas R10 e R11 preservam as revisões anteriores.
+Abra [Abrir.html](Abrir.html) na pasta do projeto. A consulta é offline. O arquivo de trabalho é [Casa-Sitio.blend](Casa-Sitio.blend) e o [caderno A3](Plantas.pdf) reúne as 35 folhas. As subpastas R10 e R11 preservam as revisões anteriores.
 
-## O que mudou na R17
+## O que mudou na R18
 
-A [R16](https://github.com/filiperochalopes/projeto-casa/tree/c0e29b34a06ed91dc7c92fe5838240e8aaed6b71) já ligava o patamar à cobertura. A R17 leva até ali água fria pressurizada e uma tomada externa, e reúne o estudo elétrico nas folhas **24 a 31**. Veja [o conjunto na torre](Perspectivas/F56.jpg), [a posição do quadro](Perspectivas/F57.jpg), [os pontos isolados](Perspectivas/S33.jpg), [a identificação do quadro](Perspectivas/S34.jpg) e [os trajetos de serviço](Perspectivas/S35.jpg).
+O [quadro geral](Perspectivas/F57.jpg) passou para a casa técnica do subsolo. A escada leva ao patamar com a [torneira externa](Perspectivas/F56.jpg). Abra a porta para usar a [tomada interna](Perspectivas/S33.jpg). A [R17](https://github.com/filiperochalopes/projeto-casa/tree/d84af3846a1bcceac030a1330c0a315b0fc41939) registra a posição anterior.
+
+Para ver por dentro, abra o [quadro didático](Perspectivas/S34.jpg), o [corte vertical](Perspectivas/S35.jpg) e os níveis [subsolo](Perspectivas/S36.jpg), [térreo](Perspectivas/S37.jpg) e [mezanino](Perspectivas/S38.jpg). Veja também [climatização](Perspectivas/S39.jpg) e [banco de baterias](Perspectivas/S40.jpg). As linhas representam caminhos de estudo. Confira ligações e dimensionamento no projeto executivo.
 
 ### Manutenção da torre
 
-- **H17** fica a 0,90 m do piso metálico. Como a caixa de 1.000 L está próxima da altura de uso, a proposta inclui uma pressurizadora B4 submersível na reserva potável P1 de 5.000 L. B1 continua enchendo a caixa. B4 tem alimentação própria C18 e uma linha fria exclusiva. Não há ligação com a cisterna de chuva nem com o boiler. Ver [08](Plantas.pdf#page=8), [11](Plantas.pdf#page=11) e [24](Plantas.pdf#page=24).
-- Prever registro acessível, controle de pressão, proteção contra retorno de água contaminada compatível com o risco da mangueira, drenagem e bloqueio por nível baixo antes de prejudicar o abastecimento da casa. Determinar vazão e pressão de serviço no engate, desnível no nível mínimo, perdas e pressão máxima admissível antes de escolher a bomba. Avaliar partida, ciclos curtos e golpe de aríete. A retenção da bomba sozinha não resolve o risco de retrossifonagem no engate.
-- **E17** tem centro da caixa a 1,39 m do piso, tampa da tomada a cerca de 1,28 m, comando local, cobertura, anteparo e eletroduto próprio. Os eixos de H17 e E17 estão a 1,01 m na horizontal. É uma posição de estudo. Verificar respingos com a mangueira em uso, escoamento do patamar, alcance seguro, abertura da porta, proteção mecânica e contra UV e grau IP também **com o plugue inserido**. Relocar E17 se a zona molhada não puder ser separada. Prever seccionamento bloqueável em local seco e protegido, PE contínuo e disjuntor diferencial residual (DDR) exclusivo de sensibilidade de até 30 mA no C17. Confirmar tensão, plugue, corrente e partida do equipamento.
+- **H17** fica 0,90 m acima do piso do patamar. A proposta liga o engate à pressurizadora B4 da reserva potável P1 de 5.000 L por uma linha fria exclusiva. B1 continua enchendo a caixa de 1.000 L. Chuva e água quente ficam separadas. C18 alimenta B4. Ver [08](Plantas.pdf#page=8), [11](Plantas.pdf#page=11) e [24](Plantas.pdf#page=24).
+- **Ponto de trabalho a confirmar**. A meta de 10 L/min com 2 bar residuais no engate combina 20,4 m de pressão, 10,49 m de elevação entre nível mínimo suposto de −2,00 m e torneira a +8,49 m e 4 m de perdas estimadas. A curva de B4 deve passar por cerca de **34,9 mca a 10 L/min**. Medir no equipamento e acrescentar perdas da mangueira se a exigência for na máquina. Conferir nível de P1, diâmetro, pressão de fechamento, partida e ciclos. Como comparação, ver a [entrada de água do exemplo Kärcher](https://s1.kaercher-media.com/documents/manuals/raw/000/BTA-5780630-000-00.pdf). O equipamento definitivo pode exigir outros valores.
+- Prever registro, controle de pressão, proteção contra refluxo apropriada ao risco, drenagem e bloqueio por nível baixo. Preservar a reserva de consumo. A retenção na bomba é insuficiente para evitar retrossifonagem no engate.
+- **E17** fica a 1,20 m do piso interno junto ao batente. O conjunto grande de corte externo foi retirado. A projeção de 1,145 m na folha 24 mede a diferença longitudinal entre eixos. Conferir zona molhada, respingos, ventilação, vedação com plugue inserido, acesso ao boiler, manobra da porta e passagem protegida para o cabo. Não prensar sob a porta nem cruzar a circulação. Prever seccionamento bloqueável no QDG, PE e DDR individual até 30 mA em C17. Confirmar se há necessidade de comando adicional na área seca, corrente, tensão e padrão doméstico da tomada pela placa da lavadora. Os 2.200 VA são uma hipótese.
 - **Limpeza das placas**. Preferir trabalho a partir do solo. Usar água a baixa pressão e acessórios aceitos pelo fabricante do módulo efetivamente escolhido. Excluir lava-jato das placas, tomadas, caixas e conectores. O ponto é de apoio à manutenção geral. Evitar cabos e mangueiras na circulação, conectores molhados e qualquer operação simultânea que exponha a parte elétrica à água. Serviço em altura ou em equipamentos elétricos exige profissional habilitado, análise de risco e método seguro. Os módulos iluminados podem manter tensão em CC mesmo após desligar a rede.
 
 ### Distribuição e proteção
 
-A hipótese de implantação coloca a medição na testada da Rua Norte, o quadro geral (QDG) no corredor do térreo junto à despensa e o conjunto inversor e quadro solar (QFV) na face oeste, em área técnica protegida. Confirmar acesso, insolação, ventilação, umidade, inundação, afastamentos, portas e espaço livre para manutenção. Compatibilizar eletrodutos e tubulações hidráulicas em percursos independentes. As rotas tracejadas e a maquete são indicativas. As plantas elétricas correspondem à arquitetura principal C + I. Revisar pontos, circuitos, cargas e zonas molhadas antes de usar qualquer alternativa.
+A medição fica na testada da Rua Norte. QDG e quadro de essenciais (QDE) ficam na casa técnica do subsolo. Manter livres a circulação, a frente de manobra e o acesso à proteção de entrada. Condicionar a posição à cota segura de inundação, estanqueidade, ventilação e ausência de condensação. Separar o shaft hidráulico pelo lado da oficina, com barreira física, sem juntas ou ramais de água sobre os quadros. Compatibilizar as rotas esquemáticas antes de abrir paredes. Se a condição seca não for demonstrada, realocar acima da cota de risco. QFV e inversor solar ficam no setor técnico oeste. Base arquitetônica C + I. Rever pontos e zonas molhadas ao mudar de variante.
 
 | Desenho | Conteúdo |
 |---|---|
@@ -25,6 +28,8 @@ A hipótese de implantação coloca a medição na testada da Rua Norte, o quadr
 | [28](Plantas.pdf#page=28) | Entrada, portão, casa, bombas, jardim e criação |
 | [29](Plantas.pdf#page=29) · [30](Plantas.pdf#page=30) | Unifilar funcional e quadro de circuitos. Os blocos agrupam funções e cada saída pede sua própria proteção |
 | [31](Plantas.pdf#page=31) | Fotovoltaica e alimentação de emergência da B3 |
+| [32](Plantas.pdf#page=32) · [33](Plantas.pdf#page=33) | Climatização, áreas e pré-dimensionamento elétrico |
+| [34](Plantas.pdf#page=34) · [35](Plantas.pdf#page=35) | Demanda, fases, alimentação de reserva e autonomia |
 
 **Surtos e descargas atmosféricas.** Estudar DPS em derivação na origem e no QDG, coordenados entre si e com os dispositivos junto aos equipamentos distantes, incluindo Q3, inversor e linhas externas de controle e dados. Verificar se a origem e o QDG coincidem eletricamente para evitar duplicação sem função. Avaliar risco e necessidade de SPDA. Onde houver corrente parcial de raio, especificar tipo 1 ou combinado 1+2 conforme cálculo. Prever tipo 2 coordenado nos quadros conforme a exposição e tipo 3 perto de equipamento sensível se necessário. Definir topologia, Uc, Up, In, Imax ou Iimp, suportabilidade ao curto e proteção de retaguarda pelo esquema de rede e fichas dos fabricantes. Minimizar comprimentos de ligação e prever indicação de estado e acesso para troca.
 
@@ -34,9 +39,49 @@ A hipótese de implantação coloca a medição na testada da Rua Norte, o quadr
 
 **Drenagem.** C21 alimenta o painel Q3 da B3, com proteção própria, comando de nível e alarme independente com bateria. C17, C18 e C21 não compartilham DR terminal. Validar seletividade a montante. A fonte auxiliar e a transferência intertravada ainda dependem de dimensionamento e ensaio, inclusive partida do motor, autonomia, neutro, aterramento e desligamento automático nas duas fontes. Impedir paralelismo e retorno à rede. Manter a via passiva e a restrição de descarga a destino livre e autorizado.
 
-### Relação de circuitos do QDG
+### Climatização por ambiente
 
-As 36 posições funcionais incluem 10 previsões. A quantidade de símbolos representa grupos de uso, não o mínimo de tomadas ou a quantidade de módulos DIN. A [planilha de levantamento](CAD/Circuitos.csv) traz campos vazios para projeto executivo. Salve uma cópia de trabalho antes de regerar o guia. Considerar EX1 em C05 e EX2 em C14. Rever iluminação, interruptores paralelos da escada, comandos, pontos por área e perímetro, bancadas, distâncias de banhos, motores, cargas dedicadas e equipamentos de cozinha após definir modelos.
+A expressão “sala de vida” foi interpretada como sala de vídeo fechada. O salão de pé-direito duplo é uma reserva C35, sem potência atribuída. A estimativa geométrica exclui banhos e closets. As medidas são da planta, sujeitas ao desconto dos acabamentos. Ver [folha 32](Plantas.pdf#page=32).
+
+| Ambiente | Cálculo em m | m² | Pessoas + eletrônicos | Fator por m² | Carga em BTU/h | Evaporadora em BTU/h |
+|---|---|---:|---|---:|---:|---:|
+| Quarto 1 | 4,50 × 3,25 | 14,625 | 2 + 0 | 600 | 9.375 | 12.000 |
+| Quarto 2 | 4,60 × 4,30 − 1,60 × 3,31 | 14,484 | 2 + 0 | 700 | 10.739 | 12.000 |
+| Suíte 3 | 4,60 × 3,30 − 1,60 × 2,25 | 11,580 | 1 + 1 | 700 | 8.706 | 9.000 |
+| Suíte master | 4,50 × 3,90 | 17,550 | 2 + 0 | 600 | 11.130 | 12.000 |
+| Sala de vídeo | 4,60 × 5,90 | 27,140 | 4 + 2 | 700 | 21.998 | 24.000 |
+
+Multiplicar área pelo fator e somar 600 por ocupante adicional ao primeiro e por eletrônico relevante. Usei 600 para sombra, 700 como interpolação própria para oeste com sombreamento parcial e 800 no ensaio de sol forte. Base de triagem em [áreas e sol](https://www.lg.com/br/sobre-a-lg/press-media/como-calcular-a-potencia-ideal-do-ar-condicionado/) e [ocupação e equipamentos](https://www.lg.com/br/sobre-a-lg/press-media/quantos-btus-o-ar-condicionado-precisa-ter-para-cada-ambiente/). Conferir ocupação, clima local, pé-direito, ventilação, umidade, vidro, orientação, ganhos reais e horários conforme cálculo de carga térmica. Se a sala ficar aberta ao mezanino, recalcular a zona inteira.
+
+**Uma condensadora.** A [LG Z5UW48GFB1](https://www.lg.com/br/business/ar-condicionado/multi-split/unidades-externas-multi-split/z5uw48gfb1/) serve de referência numérica. As evaporadoras somam 69.000 BTU/h dentro do limite agregado de 72.000. Exigir tabela de combinações para os cinco modelos, capacidade por ambiente, correções por temperatura, carga de refrigerante e comprimentos. Cada unidade interna recircula o ar localmente. Reservar pares de tubos frigorígenos isolados, comunicação e alimentação conforme fabricante, drenagem com caimento, inspeção e destino definido. Renovação de ar à parte. O traçado soma 67,32 m frente ao limite de 85 m. Com 23,73 m dos 25 m de referência na suíte master, conferir desvios e conexões antes de fixar a condensadora. Avaliar ruído, ventilação, vibração, acesso e afastamentos.
+
+Os quartos pedem 39.950 BTU/h. Os cinco ambientes juntos pedem 61.948, acima dos 47.800 nominais e dos 50.000 máximos. A diferença nominal de 14.148 é um alerta de conforto. A opção compartilhada depende de uso alternado. Para uso simultâneo, orçar uma máquina para os quatro quartos com capacidade corrigida suficiente e um split de 24.000 para o vídeo. Comparar com cinco splits individuais, incluindo cobre, drenos, alimentação, manutenção e perda de todos os ambientes com uma falha comum. Ao separar, recalcular os circuitos, as fases e a entrada.
+
+**Energia.** A unidade compartilhada modula de 0,44 a 5,64 kW no frio, com 4,67 kW nominais. Exemplos individuais da LG somam 6,10 kW nominais com [9 mil](https://www.lg.com/br/ar-condicionado-residencial/dual-inverter-split/s4-q09wa5ac1/), três de [12 mil](https://www.lg.com/br/ar-condicionado-residencial/dual-inverter-split/s3-w12ja33d/) e [24 mil](https://www.lg.com/br/ar-condicionado-residencial/dual-inverter-split/s3-w24k2r7a/). Entregam capacidades diferentes. Comparar máximos com máximos, partidas, uso parcial e [eficiência sazonal no Inmetro](https://www.gov.br/inmetro/pt-br/assuntos/regulamentacao/avaliacao-da-conformidade/programa-brasileiro-de-etiquetagem/tabelas-de-eficiencia-energetica/condicionadores-de-ar/) para o mesmo conforto. Potência instantânea em kW multiplicada pelo tempo em horas só estima kWh se a potência for constante ou média no período.
+
+### Demanda e condutores em estudo
+
+A [folha 33](Plantas.pdf#page=33) usa tensão de trabalho de 220 V e cargas em VA. Para cada circuito, Ib = VA / 220. C31 adota 26,2 A máximos de refrigeração, ou 5.764 VA, em vez dos BTU/h térmicos. A referência indica MCA 29,1 A e MFA 32 A. A simulação de 6 mm² com 32 A é apenas uma verificação térmica inicial. Recalcular se aquecer, mudar de máquina ou instalar 127 V. Confirmar a compatibilidade de motores, plugues, controles e eletrônicos.
+
+A [planilha](CAD/Circuitos.csv) registra comprimentos de ida, hipóteses de potência e frações. Base de comparação em cobre PVC, método B1 com dois condutores carregados, 30 °C, tabela 36 da NBR 5410, redução suposta de 0,80. Testar Ib ≤ In ≤ Iz corrigida e queda resistiva percentual = 100 × 2 × 0,0225 × L × Ib / (seção × 220). Metas internas de 2,5% em circuito comum ou 1,05% na ida C34, 0,65% no retorno de reserva e 1,4% após QDE. Rever cumulativamente desde a origem, inclusive com inversor em carga e por fase. Os valores não se aplicam automaticamente a percursos enterrados, fases agrupadas, sol, motores ou cabos CC. Não comprar cabos ou disjuntores por esta tabela.
+
+A [folha 34](Plantas.pdf#page=34) soma as frações de uso de cada cenário, sem descontar a fotovoltaica. Pressupõe fator de potência unitário para agregar correntes. Para 220/127 V, os pares AB, BC e CA usam a soma vetorial de duas correntes de ramo em cada fase. Para 380/220 V, usar a primeira fase de cada par com neutro. A rede é uma hipótese a consultar na [Neoenergia Bahia](https://www.neoenergia.com/documents/d/bahia/dis-nor-030-rev07?download=true). A coluna monofásica é apenas aritmética.
+
+- 9,27 kVA à noite e 20,79 kVA com casa ocupada. Neste último caso, cenário trifásico com máximo de 57,2 A em 220/127 V ou 33,6 A em 380/220 V. Chuva com rede e B3 contínua dá 5,73 kVA. Manutenção na torre adiciona 3,2 kVA à noite, chegando a 12,47 kVA.
+- Os circuitos terminais propostos somam 40,70 kVA. Seis reservas ficam fora, cinco delas somando 14 kVA e o salão por calcular. C34 deixa passar as cargas do QDE, já contadas. Somar a recarga efetiva, perdas e autoconsumo quando aplicáveis. Avaliar limitá-la em horários de maior consumo.
+- A distância até o subsolo pesa no custo. Para testar a ordem de grandeza, usar 70 m de ida incluindo folgas, equilíbrio trifásico ideal e 1,5% reservado ao alimentador. Pela parcela resistiva, seção teórica = 100 × 0,0225 × 70 × 20.786 / (1,5 × tensão entre fases²), cerca de 45,1 mm² em 220 V ou 15,1 mm² em 380 V. A tensão disponível, o desequilíbrio, a geração no sentido inverso, a capacidade térmica, os limites de proteção e o método real podem alterar esses resultados. Não são bitolas de obra ou definição de padrão.
+
+### Banco e reserva
+
+A [folha 35](Plantas.pdf#page=35) propõe dois módulos LiFePO₄ de 5,12 kWh. Com 80% de janela e 90% de rendimento, restam 7,37 kWh em CA. O QDE atende C21, C25, C28, C32 e C33. Luz 60 W, rede 40 W, geladeira em média 90 W e aeração 120 W totalizam 310 W. Acrescentar 1.100 W vezes a fração de funcionamento da B3. Com bateria inicialmente carregada, sem recarga ou envelhecimento, 7.372,8 Wh / 585 W dá 12,6 h a 25% e 7.372,8 / 1.410 dá 5,2 h a 100%. Medir potências reais, duração da chuva, frequência de partida, perdas em espera e reserva mínima. Alarme independente. A via passiva continua necessária.
+
+Inversor de referência de 5 kW com entrada C34 e saída exclusiva intertravada para o QDE. A soma de placa estimada do QDE é 2.640 VA. Teste do retorno a 12 A e 21 m, sujeito à limitação e proteção da saída. Validar pico de partida simultânea de motor e geladeira, sobrecorrente em ilha, tempo de transferência e corrente máxima da rede durante recarga. Comandar corte de cargas de menor prioridade antes de perder B3. Não contar com produção solar na falta de rede sem topologia compatível.
+
+Prever armário técnico externo sombreado, drenado e protegido de colisão e acesso infantil. Confirmar temperatura, ventilação, afastamentos, segurança contra incêndio, BMS e compatibilidade entre módulos e inversor. Dimensionar proteção e seccionamento CC, barramentos e condutores por tensão mínima, corrente de curto e manual do fabricante. Ensaiar transferência e proteção em ambas as fontes. A integração ao inversor solar existente é uma alternativa a estudar se evitar duplicação de equipamento.
+
+### Relação de circuitos do QDG e do QDE
+
+As 36 posições funcionais incluem 6 previsões. A quantidade de símbolos representa grupos de uso, não o mínimo de tomadas ou a quantidade de módulos DIN. A [planilha de levantamento](CAD/Circuitos.csv) traz hipóteses editáveis e campos para conferência executiva. Salve uma cópia de trabalho antes de regerar o guia. Considerar EX1 em C05 e EX2 em C14. Rever iluminação, interruptores paralelos da escada, comandos, pontos por área e perímetro, bancadas, distâncias de banhos, motores, cargas dedicadas e equipamentos de cozinha após definir modelos.
 
 | Circuito | Uso | Estado | Folha | Perfil de proteção |
 |---|---|---|---|---|
@@ -56,7 +101,7 @@ As 36 posições funcionais incluem 10 previsões. A quantidade de símbolos rep
 | C14 | Luz do mezanino | Proposto | 27 | B · Sobrecorrente, PE e DR até 30 mA |
 | C15 | Suíte e galeria | Proposto | 27 | A · Sobrecorrente, PE e DR conforme uso |
 | C16 | Lavatórios superiores | Proposto | 27 | B · Sobrecorrente, PE e DR até 30 mA |
-| C17 | E17 · tomada da torre | Proposto | 24 | C · DDR exclusivo até 30 mA, PE e corte local |
+| C17 | E17 · tomada interna | Proposto | 24 | C · DDR exclusivo até 30 mA, PE e corte no QDG |
 | C18 | B4 · pressão para H17 | Proposto | 28 | M · Motor, comando, PE, DR aplicável e seccionamento |
 | C19 | B1 · caixa superior | Proposto | 28 | M · Motor, comando, PE, DR aplicável e seccionamento |
 | C20 | B2 · água de chuva | Proposto | 28 | M · Motor, comando, PE, DR aplicável e seccionamento |
@@ -70,11 +115,11 @@ As 36 posições funcionais incluem 10 previsões. A quantidade de símbolos rep
 | C28 | Refrigerador | Proposto | 26 | B · Sobrecorrente, PE e DR até 30 mA |
 | C29 | Forno a confirmar | A confirmar | 26 | B · Sobrecorrente, PE e DR até 30 mA |
 | C30 | Sala de vídeo | Proposto | 27 | A · Sobrecorrente, PE e DR conforme uso |
-| C31 | Climatização Q1 | A confirmar | 26 | A · Sobrecorrente, PE e DR conforme uso |
-| C32 | Climatização Q2 | A confirmar | 26 | A · Sobrecorrente, PE e DR conforme uso |
-| C33 | Climatização Q3 | A confirmar | 26 | A · Sobrecorrente, PE e DR conforme uso |
-| C34 | Climatização master | A confirmar | 27 | A · Sobrecorrente, PE e DR conforme uso |
-| C35 | Climatização do salão | A confirmar | 26 | A · Sobrecorrente, PE e DR conforme uso |
+| C31 | UE · multi-split | Proposto | 28 | A · Sobrecorrente, PE e DR conforme uso |
+| C32 | Luz essencial | Proposto | 26 | B · Sobrecorrente, PE e DR até 30 mA |
+| C33 | Rede e controle | Proposto | 25 | B · Sobrecorrente, PE e DR até 30 mA |
+| C34 | Inversor do banco | Proposto | 28 | A · Sobrecorrente, PE e DR conforme uso |
+| C35 | Salão · estudo à parte | A confirmar | 26 | A · Sobrecorrente, PE e DR conforme uso |
 | C36 | Apoio aos animais | A confirmar | 28 | X · Área especial. Estudar zonas e proteção específica |
 
 **Antes de executar**, exigir projeto elétrico por profissional habilitado com responsabilidade técnica. Faltam padrão de fornecimento, fases, tensão, potências de placa, demanda, simultaneidade, equilíbrio entre fases, método de instalação, temperatura, agrupamento, comprimentos, seções, queda de tensão, curto presumido, poder de interrupção, tempos de atuação, seletividade, esquema de aterramento, cálculo de DPS e SPDA e reserva térmica e física. Prever inspeção e ensaios de continuidade, isolamento, DR, aterramento, fontes, bombas e alarmes. A prancha e a frente 3D do quadro não servem para compra ou montagem.
@@ -134,7 +179,7 @@ A [R14](https://github.com/filiperochalopes/projeto-casa/tree/14b252bb65dd456c87
 | 21 | Drenagem de emergência | [DXF](CAD/21-Rua-Norte.dxf) · [SVG](Plantas/21-Rua-Norte.svg) |
 | 22 | Bomba de emergência | [DXF](CAD/22-Bomba-B3.dxf) · [SVG](Plantas/22-Bomba-B3.svg) |
 | 23 | Patamar e telhado | [DXF](CAD/23-Passarela.dxf) · [SVG](Plantas/23-Passarela.svg) |
-| 24 | Torre   /   água e energia | [DXF](CAD/24-Torre-Servico.dxf) · [SVG](Plantas/24-Torre-Servico.svg) |
+| 24 | Torre   /   água e tomada | [DXF](CAD/24-Torre-Servico.dxf) · [SVG](Plantas/24-Torre-Servico.svg) |
 | 25 | Elétrica   /   Subsolo | [DXF](CAD/25-Eletrica-S.dxf) · [SVG](Plantas/25-Eletrica-S.svg) |
 | 26 | Elétrica   /   Térreo | [DXF](CAD/26-Eletrica-T.dxf) · [SVG](Plantas/26-Eletrica-T.svg) |
 | 27 | Elétrica   /   Mezanino | [DXF](CAD/27-Eletrica-M.dxf) · [SVG](Plantas/27-Eletrica-M.svg) |
@@ -142,6 +187,10 @@ A [R14](https://github.com/filiperochalopes/projeto-casa/tree/14b252bb65dd456c87
 | 29 | Quadro geral   /   unifilar | [DXF](CAD/29-Unifilar.dxf) · [SVG](Plantas/29-Unifilar.svg) |
 | 30 | Quadro de circuitos | [DXF](CAD/30-Circuitos.dxf) · [SVG](Plantas/30-Circuitos.svg) |
 | 31 | Solar e alimentação de emergência | [DXF](CAD/31-Solar-B3.dxf) · [SVG](Plantas/31-Solar-B3.svg) |
+| 32 | Climatização   /   cinco ambientes | [DXF](CAD/32-Climatizacao.dxf) · [SVG](Plantas/32-Climatizacao.svg) |
+| 33 | Cargas por circuito | [DXF](CAD/33-Cargas.dxf) · [SVG](Plantas/33-Cargas.svg) |
+| 34 | Demanda e entrada | [DXF](CAD/34-Demanda.dxf) · [SVG](Plantas/34-Demanda.svg) |
+| 35 | Reserva   /   cargas essenciais | [DXF](CAD/35-Banco.dxf) · [SVG](Plantas/35-Banco.svg) |
 
 - Terreno de 60 × 80 m, com 4.800 m². Norte na parte inferior da planta, na rua. Leste à esquerda de quem entra. A referência (0,0) é o canto interno sudeste da casa.
 - O desenho adota X crescente para oeste e Y crescente para norte, para baixo na tela. Blender usa (X, −Y, Z) em metros. DXF usa (1.000 × X, −1.000 × Y) em milímetros. As plantas em coordenadas do lote têm a mesma origem. Os detalhes de corte e elevação das folhas 10 e 11 usam eixos locais.
@@ -346,11 +395,11 @@ Cotas e espessuras são hipóteses para visualização. Dimensionar capacidade d
 
 ## Como navegar no Blender
 
-A cena 01 abre no quadro 45, na entrada do banho privativo da suíte 3. A cena 03 mostra a planta padrão. As cenas 24 e 25 são a alternativa B. Veja o banho master em F17 e F50, a escada em F41, a despensa em F47, o lago em F48 e a horta em F49. F51 e F52 mostram o jardim. F53 mostra a manutenção da bomba. As cenas 27 e 28 mostram a lâmina de referência e o corte do sistema. Se necessário, use o menu **View → Cameras → Active Camera** ou o zero do teclado numérico. As setas mudam o quadro. A cena 01 é um índice de tomadas independentes. A cena 08 tem apenas uma câmera com movimento contínuo dentro de cada trecho. Use a linha do tempo para parar e observar detalhes. Entre ambientes distantes há cortes, sem atravessar paredes. Nenhum vídeo foi exportado.
+A cena 01 abre no quadro 57, na casa técnica do subsolo. A cena 03 mostra a planta padrão. As cenas 24 e 25 são a alternativa B. Veja o banho master em F17 e F50, a escada em F41, a despensa em F47, o lago em F48 e a horta em F49. F51 e F52 mostram o jardim. F53 mostra a manutenção da bomba. As cenas 27 e 28 mostram a lâmina de referência e o corte do sistema. Se necessário, use o menu **View → Cameras → Active Camera** ou o zero do teclado numérico. As setas mudam o quadro. A cena 01 é um índice de tomadas independentes. A cena 08 tem apenas uma câmera com movimento contínuo dentro de cada trecho. Use a linha do tempo para parar e observar detalhes. Entre ambientes distantes há cortes, sem atravessar paredes. Nenhum vídeo foi exportado.
 
 | Cena | Conteúdo |
 |---|---|
-| 01 | R17 PRINCIPAL · Social + Suíte 3 · 57 vistas |
+| 01 | R18 PRINCIPAL · Casa e instalações · 57 vistas |
 | 02 | Subsolo |
 | 03 | Térreo C · social e suíte 3 |
 | 04 | Mezanino I · banho de casal |
@@ -382,9 +431,14 @@ A cena 01 abre no quadro 45, na entrada do banho privativo da suíte 3. A cena 0
 | 30 | Rua Norte · duas esperas no lote |
 | 31 | Cobertura · acesso e três travessas |
 | 32 | Patamar · torre e saída oeste |
-| 33 | H17 e E17 · pontos de serviço |
-| 34 | QDG · identificação dos setores |
-| 35 | Torre · dois percursos independentes |
+| 33 | Torre · lado de dentro da porta |
+| 34 | Quadros abertos · circuitos e proteção |
+| 35 | Prumada da torre · serviço e alimentação |
+| 36 | Elétrica · Subsolo |
+| 37 | Elétrica · Térreo |
+| 38 | Elétrica · Mezanino |
+| 39 | Climatização · cinco ambientes |
+| 40 | Reserva · banco e inversor dedicados |
 
 ### Percurso manual · cena 08
 
@@ -488,8 +542,8 @@ Os códigos F indicam o quadro da cena 01. Os códigos S indicam a cena correspo
 | F53 | Jardim · painel e acesso à bomba | [Blender](Perspectivas/F53.jpg) |
 | F54 | Torre · extensão oeste e portão | [Blender](Perspectivas/F54.jpg) |
 | F55 | Passarela · primeira travessa e coletores | [Blender](Perspectivas/F55.jpg) |
-| F56 | Torre · água e tomada de serviço | [Blender](Perspectivas/F56.jpg) |
-| F57 | Térreo · quadro geral no corredor | [Blender](Perspectivas/F57.jpg) |
+| F56 | Patamar · somente água na fachada | [Blender](Perspectivas/F56.jpg) |
+| F57 | Subsolo · quadros na casa técnica | [Blender](Perspectivas/F57.jpg) |
 | S02 | Subsolo | [Blender](Perspectivas/S02.jpg) |
 | S03 | Térreo C · social e suíte 3 | [Blender](Perspectivas/S03.jpg) |
 | S04 | Mezanino I · banho de casal | [Blender](Perspectivas/S04.jpg) |
@@ -520,9 +574,14 @@ Os códigos F indicam o quadro da cena 01. Os códigos S indicam a cena correspo
 | S30 | Rua Norte · duas esperas no lote | [Blender](Perspectivas/S30.jpg) |
 | S31 | Cobertura · acesso e três travessas | [Blender](Perspectivas/S31.jpg) |
 | S32 | Patamar · torre e saída oeste | [Blender](Perspectivas/S32.jpg) |
-| S33 | H17 e E17 · pontos de serviço | [Blender](Perspectivas/S33.jpg) |
-| S34 | QDG · identificação dos setores | [Blender](Perspectivas/S34.jpg) |
-| S35 | Torre · dois percursos independentes | [Blender](Perspectivas/S35.jpg) |
+| S33 | Torre · lado de dentro da porta | [Blender](Perspectivas/S33.jpg) |
+| S34 | Quadros abertos · circuitos e proteção | [Blender](Perspectivas/S34.jpg) |
+| S35 | Prumada da torre · serviço e alimentação | [Blender](Perspectivas/S35.jpg) |
+| S36 | Elétrica · Subsolo | [Blender](Perspectivas/S36.jpg) |
+| S37 | Elétrica · Térreo | [Blender](Perspectivas/S37.jpg) |
+| S38 | Elétrica · Mezanino | [Blender](Perspectivas/S38.jpg) |
+| S39 | Climatização · cinco ambientes | [Blender](Perspectivas/S39.jpg) |
+| S40 | Reserva · banco e inversor dedicados | [Blender](Perspectivas/S40.jpg) |
 
 ## Histórico e manutenção
 
@@ -531,13 +590,14 @@ Os códigos F indicam o quadro da cena 01. Os códigos S indicam a cena correspo
 
 - [R11](R11/Abrir-R11.html) conserva a configuração com social único e a banheira de casal. A [R10](R10/Abrir.html) preserva a versão anterior. O [memorial de origem](R11/Fontes/Base/Memorial-original.html) está junto da base v9.
 - Mantenha os arquivos atuais na raiz da pasta. Para alterações, confira primeiro a opção C + I. As cenas de alternativa compartilham objetos com o modelo principal. Para editar apenas uma variante, duplique a geometria específica antes de modificá-la.
-- [R17.json](Fontes/R17.json) registra as medidas de estudo. [geometria.json](Fontes/geometria.json) registra as vistas, cenas e trechos. O [script de revisão](Fontes/revisao17.py) reproduz a mudança de R16 para R17 no Blender 5.2. Os componentes paramétricos e os desenhos compartilham algumas medidas. Uma edição manual do arquivo Blender exige atualizar os desenhos e as vistas correspondentes.
-- [plantas.py](Fontes/plantas.py) recompõe PDF, DXF, SVG e o índice das folhas com Python e ReportLab. [guia.py](Fontes/guia.py) lê os desenhos e [modelo.html](Fontes/modelo.html) e gera o memorial e o site. Use os comandos a partir da raiz. O primeiro comando prepara uma árvore separada da R16. O segundo gera uma cópia em Recriacao17, sem substituir o Blender de trabalho. O parâmetro --fotos refaz as perspectivas nessa cópia em equipamento com Metal. Os outros dois comandos atualizam os documentos da raiz.
+- [R18.json](Fontes/R18.json) registra as medidas de estudo. [geometria.json](Fontes/geometria.json) registra as vistas, cenas e trechos. O [script de revisão](Fontes/revisao18.py) reproduz a mudança de R17 para R18 no Blender 5.2. Os componentes paramétricos e os desenhos compartilham algumas medidas. Uma edição manual do arquivo Blender exige atualizar os desenhos e as vistas correspondentes.
+- [plantas.py](Fontes/plantas.py) recompõe PDF, DXF, SVG e o índice das folhas com Python e ReportLab. [guia.py](Fontes/guia.py) lê os desenhos e [modelo.html](Fontes/modelo.html) e gera o memorial e o site. Use os comandos a partir da raiz. O primeiro comando prepara uma árvore separada da R17. O segundo gera uma cópia em Recriacao18, sem substituir o Blender de trabalho. O parâmetro --fotos refaz as perspectivas nessa cópia em equipamento com Metal. Os três últimos comandos atualizam os documentos da raiz.
 
 ~~~
-git worktree add --detach ../referencia-r16 c0e29b3
-/Applications/Blender.app/Contents/MacOS/Blender -b --factory-startup ../referencia-r16/Casa-Sitio.blend -P Fontes/revisao17.py -- --fotos
+git worktree add --detach ../referencia-r17 d84af38
+/Applications/Blender.app/Contents/MacOS/Blender -b --factory-startup ../referencia-r17/Casa-Sitio.blend -P Fontes/revisao18.py -- --fotos
 # Depois de conferir e incorporar o modelo, as perspectivas e a geometria
+python3 Fontes/calculo18.py
 python3 Fontes/plantas.py
 python3 Fontes/guia.py
 ~~~

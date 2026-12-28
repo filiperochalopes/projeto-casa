@@ -1,65 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="3.842 -9.834 3.396 2.748" role="img" aria-label="Torre   /   água e energia" stroke-linejoin="round" stroke-linecap="round">
-<path d="M7.01 -9.677 L3.95 -9.677 L3.95 -7.59 L7.01 -7.59 Z" data-l="r" stroke="#415356" stroke-width="0.0031" fill="#f5f3ee" />
-<path d="M7.0 -9.65 L4.73 -9.65" data-l="base" stroke="#bdb7a7" stroke-width="0.0018" fill="none" />
-<path d="M7.0 -9.502 L4.73 -9.502" data-l="base" stroke="#bdb7a7" stroke-width="0.0018" fill="none" />
-<path d="M7.0 -9.354 L4.73 -9.354" data-l="base" stroke="#bdb7a7" stroke-width="0.0018" fill="none" />
-<path d="M7.0 -9.206 L4.73 -9.206" data-l="base" stroke="#bdb7a7" stroke-width="0.0018" fill="none" />
-<path d="M7.0 -9.058 L4.73 -9.058" data-l="base" stroke="#bdb7a7" stroke-width="0.0018" fill="none" />
-<path d="M7.0 -8.91 L4.73 -8.91" data-l="base" stroke="#bdb7a7" stroke-width="0.0018" fill="none" />
-<path d="M7.0 -8.762 L4.73 -8.762" data-l="base" stroke="#bdb7a7" stroke-width="0.0018" fill="none" />
-<path d="M7.0 -8.614 L4.73 -8.614" data-l="base" stroke="#bdb7a7" stroke-width="0.0018" fill="none" />
-<path d="M7.0 -8.466 L4.73 -8.466" data-l="base" stroke="#bdb7a7" stroke-width="0.0018" fill="none" />
-<path d="M7.0 -8.318 L4.73 -8.318" data-l="base" stroke="#bdb7a7" stroke-width="0.0018" fill="none" />
-<path d="M7.0 -8.17 L4.73 -8.17" data-l="base" stroke="#bdb7a7" stroke-width="0.0018" fill="none" />
-<path d="M7.0 -8.022 L4.73 -8.022" data-l="base" stroke="#bdb7a7" stroke-width="0.0018" fill="none" />
-<path d="M7.0 -7.874 L4.73 -7.874" data-l="base" stroke="#bdb7a7" stroke-width="0.0018" fill="none" />
-<path d="M7.0 -7.726 L4.73 -7.726" data-l="base" stroke="#bdb7a7" stroke-width="0.0018" fill="none" />
-<path d="M4.73 -9.664 L3.95 -9.664 L3.95 -7.59 L4.73 -7.59 Z" data-l="w" stroke="#273433" stroke-width="0.0034" fill="#e8dccb" />
-<text data-l="eq" transform="translate(4.325 -8.305) rotate(0)" y="0.0109" paint-order="stroke" stroke="#fffefa" stroke-width="0.0065" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.0324" fill="#162e3b">PORTA</text>
-<path d="M6.475 -7.59 L3.95 -7.59 L3.95 -7.46 L6.475 -7.46 Z" data-l="eq" stroke="#162e3b" stroke-width="0.0052" fill="#cdd7d3" />
-<path d="M6.475 -7.59 L6.475 -8.71" data-l="n" stroke="#8a9a91" stroke-width="0.0019" fill="none" stroke-dasharray="0.0119 0.0073" />
-<path d="M5.24 -9.223 L4.92 -9.223 L4.92 -8.737 L5.24 -8.737 Z" data-l="eu" stroke="#84489c" stroke-width="0.0041" fill="#eee5f1" />
-<circle cx="5.08" cy="-8.873" r="0.085" data-l="eu" stroke="#84489c" stroke-width="0.0041" fill="#fffefa" />
-<circle cx="5.08" cy="-9.034" r="0.054" data-l="ed" stroke="#b04128" stroke-width="0.0053" fill="#f8ca9c" />
-<path d="M5.08 -9.073 L5.08 -8.99" data-l="ed" stroke="#b04128" stroke-width="0.0053" fill="none" />
-<path d="M5.29 -9.289 L4.87 -9.289 L4.87 -9.271 L5.29 -9.271 Z" data-l="eq" stroke="#162e3b" stroke-width="0.0052" fill="#2b4853" />
-<path d="M5.28 -9.27 L5.28 -8.684" data-l="eq" stroke="#162e3b" stroke-width="0.0052" fill="none" />
-<path d="M4.88 -9.27 L4.88 -8.684" data-l="eq" stroke="#162e3b" stroke-width="0.0052" fill="none" />
-<text data-l="eu" transform="translate(5.08 -9.147) rotate(0)" y="0.0094" paint-order="stroke" stroke="#fffefa" stroke-width="0.0056" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.0282" fill="#84489c">E17   /   C17</text>
-<path d="M6.25 -8.727 L5.93 -8.727 L5.93 -8.253 L6.25 -8.253 Z" data-l="hb" stroke="#166589" stroke-width="0.0053" fill="#d5ebef" />
-<text data-l="hb" transform="translate(6.09 -8.637) rotate(0)" y="0.0096" paint-order="stroke" stroke="#fffefa" stroke-width="0.0057" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.0287" fill="#166589">H17   /   B4</text>
-<circle cx="6.09" cy="-8.49" r="0.061" data-l="hb" stroke="#166589" stroke-width="0.0053" fill="#fffefa" />
-<path d="M6.112 -8.47 L6.068 -8.47 L6.068 -8.303 L6.112 -8.303 Z" data-l="hb" stroke="#166589" stroke-width="0.0053" fill="#8bb2bc" />
-<path d="M6.175 -8.576 L6.005 -8.576" data-l="hb" stroke="#166589" stroke-width="0.0053" fill="none" />
-<path d="M5.619 -9.18 L5.619 -8.234" data-l="eq" stroke="#162e3b" stroke-width="0.0052" fill="none" />
-<text data-l="eq" transform="translate(5.56 -8.7) rotate(-90)" y="0.0088" paint-order="stroke" stroke="#fffefa" stroke-width="0.0053" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.0264" fill="#162e3b">ANTEPARO</text>
-<path d="M6.09 -9.3324 L6.09 -9.507" data-l="c" stroke="#79533e" stroke-width="0.0019" fill="none" />
-<path d="M6.0983 -9.4827 L6.0817 -9.4993" data-l="c" stroke="#79533e" stroke-width="0.0019" fill="none" />
-<path d="M5.08 -9.3324 L5.08 -9.507" data-l="c" stroke="#79533e" stroke-width="0.0019" fill="none" />
-<path d="M5.0883 -9.4827 L5.0717 -9.4993" data-l="c" stroke="#79533e" stroke-width="0.0019" fill="none" />
-<path d="M6.1003 -9.491 L5.0697 -9.491" data-l="c" stroke="#79533e" stroke-width="0.0019" fill="none" />
-<text data-l="c" transform="translate(5.585 -9.5092) rotate(0)" y="0.0087" paint-order="stroke" stroke="#fffefa" stroke-width="0.0052" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.026" fill="#79533e">1,01 m    /    EIXOS</text>
-<path d="M6.2954 -8.49 L6.707 -8.49" data-l="c" stroke="#79533e" stroke-width="0.0019" fill="none" />
-<path d="M6.6827 -8.4983 L6.6993 -8.4817" data-l="c" stroke="#79533e" stroke-width="0.0019" fill="none" />
-<path d="M6.2954 -7.59 L6.707 -7.59" data-l="c" stroke="#79533e" stroke-width="0.0019" fill="none" />
-<path d="M6.6827 -7.5983 L6.6993 -7.5817" data-l="c" stroke="#79533e" stroke-width="0.0019" fill="none" />
-<path d="M6.691 -8.5003 L6.691 -7.5797" data-l="c" stroke="#79533e" stroke-width="0.0019" fill="none" />
-<text data-l="c" transform="translate(6.7092 -8.04) rotate(-90)" y="0.0087" paint-order="stroke" stroke="#fffefa" stroke-width="0.0052" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.026" fill="#79533e">0,90 m</text>
-<path d="M4.8226 -8.98 L4.59 -8.98" data-l="c" stroke="#79533e" stroke-width="0.0019" fill="none" />
-<path d="M4.5977 -8.9883 L4.6143 -8.9717" data-l="c" stroke="#79533e" stroke-width="0.0019" fill="none" />
-<path d="M4.8226 -7.59 L4.59 -7.59" data-l="c" stroke="#79533e" stroke-width="0.0019" fill="none" />
-<path d="M4.5977 -7.5983 L4.6143 -7.5817" data-l="c" stroke="#79533e" stroke-width="0.0019" fill="none" />
-<path d="M4.606 -8.9903 L4.606 -7.5797" data-l="c" stroke="#79533e" stroke-width="0.0019" fill="none" />
-<text data-l="c" transform="translate(4.6242 -8.285) rotate(-90)" y="0.0087" paint-order="stroke" stroke="#fffefa" stroke-width="0.0052" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.026" fill="#79533e">1,39 m   /   CENTRO DA CAIXA</text>
-<path d="M6.09 -8.253 L6.09 -7.59" data-l="hb" stroke="#166589" stroke-width="0.0053" fill="none" stroke-dasharray="0.0119 0.0073" />
-<text data-l="hb" transform="translate(6.09 -7.981) rotate(0)" y="0.0117" paint-order="stroke" stroke="#fffefa" stroke-width="0.007" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.0348" fill="#166589">P1  /  B4</text>
-<text data-l="hb" transform="translate(6.09 -7.871) rotate(0)" y="0.0088" paint-order="stroke" stroke="#fffefa" stroke-width="0.0052" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.0262" fill="#166589">ÁGUA FRIA</text>
-<path d="M5.08 -8.736 L5.08 -7.59" data-l="eu" stroke="#84489c" stroke-width="0.0041" fill="none" stroke-dasharray="0.0119 0.0073" />
-<text data-l="eu" transform="translate(5.08 -7.981) rotate(0)" y="0.0117" paint-order="stroke" stroke="#fffefa" stroke-width="0.007" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.0348" fill="#84489c">QDG  /  C17</text>
-<text data-l="eu" transform="translate(5.08 -7.871) rotate(0)" y="0.0088" paint-order="stroke" stroke="#fffefa" stroke-width="0.0052" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.0262" fill="#84489c">ENERGIA</text>
-<text data-l="eb" transform="translate(4.3 -9.15) rotate(0)" y="0.0101" paint-order="stroke" stroke="#fffefa" stroke-width="0.006" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.0302" fill="#84613e">C27*</text>
-<text data-l="eb" transform="translate(4.3 -9.043) rotate(0)" y="0.0072" paint-order="stroke" stroke="#fffefa" stroke-width="0.0043" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.0214" fill="#84613e">BOILER INTERNO</text>
-<text data-l="eb" transform="translate(4.3 -8.956) rotate(0)" y="0.0071" paint-order="stroke" stroke="#fffefa" stroke-width="0.0042" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.0211" fill="#84613e">* RESERVA</text>
-<text data-l="eq" transform="translate(5.23 -7.52) rotate(0)" y="0.0098"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.0293" fill="#162e3b">PISO METÁLICO   +7,59 m</text>
-<text data-l="a" transform="translate(5.54 -7.298) rotate(0)" y="0.0102" paint-order="stroke" stroke="#fffefa" stroke-width="0.0061" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.0305" fill="#7a4d37">Cotas propostas a partir do patamar    /    Ver folha 23 para o portão e a escada.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="3.556 -2.052 4.528 3.664" role="img" aria-label="Torre   /   água e tomada" stroke-linejoin="round" stroke-linecap="round">
+<path d="M4.05 -0.75 L7.6 -0.75 L7.6 1.42 L4.05 1.42 Z" data-l="base" stroke="#bdb7a7" stroke-width="0.0024" fill="#faf6eb" />
+<path d="M4.05 -0.75 L4.2 -0.75 L4.2 1.43 L4.05 1.43 Z" data-l="w" stroke="#273433" stroke-width="0.0045" fill="#354840" />
+<path d="M7.45 -0.75 L7.6 -0.75 L7.6 1.43 L7.45 1.43 Z" data-l="w" stroke="#273433" stroke-width="0.0045" fill="#354840" />
+<path d="M4.2 -0.75 L6.35 -0.75 L6.35 -0.6 L4.2 -0.6 Z" data-l="w" stroke="#273433" stroke-width="0.0045" fill="#354840" />
+<path d="M7.38 -0.75 L7.45 -0.75 L7.45 -0.6 L7.38 -0.6 Z" data-l="w" stroke="#273433" stroke-width="0.0045" fill="#354840" />
+<path d="M4.605 -1.909 L7.6 -1.909 L7.6 -0.75 L4.605 -0.75 Z" data-l="n" stroke="#8a9a91" stroke-width="0.0026" fill="#ebf1ed" />
+<path d="M7.304 -0.61 L7.372 -0.61 L7.372 0.318 L7.304 0.318 Z" data-l="po" stroke="#ba581d" stroke-width="0.007" fill="#e8dccb" />
+<path d="M6.408 -0.61 L6.4109 -0.5372 L6.4194 -0.4648 L6.4336 -0.3934 L6.4534 -0.3232 L6.4786 -0.2549 L6.5091 -0.1887 L6.5447 -0.1251 L6.5852 -0.0645 L6.6303 -0.0073 L6.6798 0.0462 L6.7333 0.0957 L6.7905 0.1408 L6.8511 0.1812 L6.9147 0.2168 L6.9809 0.2474 L7.0492 0.2726 L7.1194 0.2924 L7.1908 0.3066 L7.2632 0.3151 L7.336 0.318" data-l="n" stroke="#8a9a91" stroke-width="0.0026" fill="none" stroke-dasharray="0.0158 0.0098" />
+<path d="M4.72 0.557 L6.84 0.557 L6.84 1.223 L4.72 1.223 Z" data-l="h" stroke="#ad682d" stroke-width="0.0067" fill="#d5e3e8" />
+<text data-l="t" transform="translate(5.78 0.88) rotate(0)" y="0.0169" paint-order="stroke" stroke="#fffefa" stroke-width="0.0101" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.0504" fill="#1c3936">BOILER   /   500 L</text>
+<path d="M6.071 -0.6 L6.199 -0.6 L6.199 -0.525 L6.071 -0.525 Z" data-l="eu" stroke="#84489c" stroke-width="0.0054" fill="#aa83bb" />
+<path d="M6.135 -0.524 L5.89 -0.235" data-l="eu" stroke="#84489c" stroke-width="0.0054" fill="none" />
+<text data-l="eu" transform="translate(5.8 -0.18) rotate(0)" y="0.0168" paint-order="stroke" stroke="#fffefa" stroke-width="0.01" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.0502" fill="#84489c">E17    /    C17</text>
+<text data-l="eu" transform="translate(5.8 -0.082) rotate(0)" y="0.012" paint-order="stroke" stroke="#fffefa" stroke-width="0.0071" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.0357" fill="#84489c">1,20 m SOBRE O PISO</text>
+<text data-l="eq" transform="translate(5.05 0.231) rotate(0)" y="0.0142" paint-order="stroke" stroke="#fffefa" stroke-width="0.0084" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.0422" fill="#162e3b">INTERIOR   /   ABRIR A PORTA</text>
+<text data-l="a" transform="translate(6.857 -0.424) rotate(0)" y="0.0129" paint-order="stroke" stroke="#fffefa" stroke-width="0.0077" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.0384" fill="#7a4d37">PORTA</text>
+<circle cx="4.99" cy="-0.94" r="0.056" data-l="hb" stroke="#166589" stroke-width="0.007" fill="#b7dcf3" />
+<path d="M4.968 -0.915 L5.012 -0.915 L5.012 -0.75 L4.968 -0.75 Z" data-l="hb" stroke="#166589" stroke-width="0.007" fill="#94cade" />
+<text data-l="hb" transform="translate(4.99 -1.18) rotate(0)" y="0.0176" paint-order="stroke" stroke="#fffefa" stroke-width="0.0105" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.0525" fill="#166589">H17    /    B4</text>
+<text data-l="hb" transform="translate(4.99 -1.29) rotate(0)" y="0.0116" paint-order="stroke" stroke="#fffefa" stroke-width="0.0069" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.0347" fill="#166589">0,90 m SOBRE O PISO</text>
+<text data-l="t" transform="translate(6.48 -1.245) rotate(0)" y="0.0154" paint-order="stroke" stroke="#fffefa" stroke-width="0.0092" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.0459" fill="#1c3936">PATAMAR    /    SUL</text>
+<text data-l="a" transform="translate(6.48 -1.11) rotate(0)" y="0.0142" paint-order="stroke" stroke="#fffefa" stroke-width="0.0085" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.0424" fill="#7a4d37">Somente a torneira na face externa</text>
+<path d="M4.99 -1.3725 L4.99 -1.6673" data-l="c" stroke="#79533e" stroke-width="0.0026" fill="none" />
+<path d="M4.979 -1.635 L5.001 -1.657" data-l="c" stroke="#79533e" stroke-width="0.0026" fill="none" />
+<path d="M6.135 -1.3725 L6.135 -1.6673" data-l="c" stroke="#79533e" stroke-width="0.0026" fill="none" />
+<path d="M6.124 -1.635 L6.146 -1.657" data-l="c" stroke="#79533e" stroke-width="0.0026" fill="none" />
+<path d="M4.9762 -1.646 L6.1488 -1.646" data-l="c" stroke="#79533e" stroke-width="0.0026" fill="none" />
+<text data-l="c" transform="translate(5.5625 -1.6703) rotate(0)" y="0.0116" paint-order="stroke" stroke="#fffefa" stroke-width="0.0069" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.0347" fill="#79533e">1,145 m    /    PROJEÇÃO</text>
+<text data-l="eb" transform="translate(7.013 0.94) rotate(0)" y="0.0132" paint-order="stroke" stroke="#fffefa" stroke-width="0.0079" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.0394" fill="#84613e">C27*</text>
+<text data-l="eb" transform="translate(7.013 1.026) rotate(0)" y="0.0104" paint-order="stroke" stroke="#fffefa" stroke-width="0.0062" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.031" fill="#84613e">RESERVA</text>
 </svg>

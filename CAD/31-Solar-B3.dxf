@@ -2081,7 +2081,7 @@ A-AMBIENTES
 40
 209.612
 1
-REDE   /   C21
+REDE   /   C34
 50
 0
 7
@@ -2109,7 +2109,7 @@ E-TOMADAS
 40
 167.388
 1
-protecao propria no QDG
+QDG no subsolo
 50
 0
 7
@@ -2203,7 +2203,7 @@ A-AMBIENTES
 40
 209.612
 1
-FONTE AUXILIAR
+BANCO   /   LFP
 50
 0
 7
@@ -2231,7 +2231,7 @@ E-ESPECIFICOS
 40
 167.388
 1
-protecao e autonomia a definir
+BMS e protecao CC
 50
 0
 7
@@ -2325,7 +2325,7 @@ A-AMBIENTES
 40
 209.612
 1
-TRANSFERENCIA
+INVERSOR   /   QDE
 50
 0
 7
@@ -2353,7 +2353,7 @@ E-ESPECIFICOS
 40
 167.388
 1
-intertravada   /   sem paralelismo
+transferencia e saida C21
 50
 0
 7

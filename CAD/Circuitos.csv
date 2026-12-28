@@ -1,37 +1,37 @@
-﻿ID;Uso;Estado;Folha;Símbolos;Perfil;Proteção preliminar;Modelo;Tensão (V);Fases;Carga (VA);Demanda (VA);Corrente (A);Distância (m);Método de instalação;Fase (mm²);N (mm²);PE (mm²);Queda (%);Icc (kA);Disjuntor e curva;Polos;Capacidade de interrupção (kA);DR tipo e sensibilidade;Observações
-C01;Luz do subsolo;Proposto;25;9;B;Sobrecorrente, PE e DR até 30 mA;;;;;;;;;;;;;;;;;;
-C02;Escritório;Proposto;25;6;B;Sobrecorrente, PE e DR até 30 mA;;;;;;;;;;;;;;;;;;
-C03;Bancada da oficina;Proposto;25;4;B;Sobrecorrente, PE e DR até 30 mA;;;;;;;;;;;;;;;;;;
-C04;Garagem e apoio técnico;Proposto;25;6;B;Sobrecorrente, PE e DR até 30 mA;;;;;;;;;;;;;;;;;;
-C05;Luz do térreo e escada;Proposto;26;20;B;Sobrecorrente, PE e DR até 30 mA;;;;;;;;;;;;;;;;;;
-C06;Quartos 1 e 2;Proposto;26;8;A;Sobrecorrente, PE e DR conforme uso;;;;;;;;;;;;;;;;;;
-C07;Quarto 3 e salão;Proposto;26;11;A;Sobrecorrente, PE e DR conforme uso;;;;;;;;;;;;;;;;;;
-C08;Lavatórios do térreo;Proposto;26;3;B;Sobrecorrente, PE e DR até 30 mA;;;;;;;;;;;;;;;;;;
-C09;Bancada da cozinha;Proposto;26;5;B;Sobrecorrente, PE e DR até 30 mA;;;;;;;;;;;;;;;;;;
-C10;Cooktop a confirmar;A confirmar;26;1;B;Sobrecorrente, PE e DR até 30 mA;;;;;;;;;;;;;;;;;;
-C11;Lavanderia e apoio;Proposto;26;3;B;Sobrecorrente, PE e DR até 30 mA;;;;;;;;;;;;;;;;;;
-C12;Varanda gourmet;Proposto;26;4;B;Sobrecorrente, PE e DR até 30 mA;;;;;;;;;;;;;;;;;;
-C13;Lavadora de roupas;Proposto;26;1;B;Sobrecorrente, PE e DR até 30 mA;;;;;;;;;;;;;;;;;;
-C14;Luz do mezanino;Proposto;27;9;B;Sobrecorrente, PE e DR até 30 mA;;;;;;;;;;;;;;;;;;
-C15;Suíte e galeria;Proposto;27;9;A;Sobrecorrente, PE e DR conforme uso;;;;;;;;;;;;;;;;;;
-C16;Lavatórios superiores;Proposto;27;3;B;Sobrecorrente, PE e DR até 30 mA;;;;;;;;;;;;;;;;;;
-C17;E17 · tomada da torre;Proposto;24;1;C;DDR exclusivo até 30 mA, PE e corte local;;;;;;;;;;;;;;;;;;
-C18;B4 · pressão para H17;Proposto;28;1;M;Motor, comando, PE, DR aplicável e seccionamento;;;;;;;;;;;;;;;;;;
-C19;B1 · caixa superior;Proposto;28;1;M;Motor, comando, PE, DR aplicável e seccionamento;;;;;;;;;;;;;;;;;;
-C20;B2 · água de chuva;Proposto;28;1;M;Motor, comando, PE, DR aplicável e seccionamento;;;;;;;;;;;;;;;;;;
-C21;Q3 e B3 · emergência;Proposto;28;1;E;Q3, proteção de motor e transferência independente;;;;;;;;;;;;;;;;;;
-C22;Iluminação do caminho;Proposto;28;6;B;Sobrecorrente, PE e DR até 30 mA;;;;;;;;;;;;;;;;;;
-C23;Portão e controle;Proposto;28;1;M;Motor, comando, PE, DR aplicável e seccionamento;;;;;;;;;;;;;;;;;;
-C24;Lago · apoio a estudar;A confirmar;28;1;X;Área especial. Estudar zonas e proteção específica;;;;;;;;;;;;;;;;;;
-C25;Tilápias · aeração;Proposto;28;1;X;Área especial. Estudar zonas e proteção específica;;;;;;;;;;;;;;;;;;
-C26;Praça · chafariz;Proposto;28;1;X;Área especial. Estudar zonas e proteção específica;;;;;;;;;;;;;;;;;;
-C27;Boiler · apoio opcional;A confirmar;24;1;B;Sobrecorrente, PE e DR até 30 mA;;;;;;;;;;;;;;;;;;
-C28;Refrigerador;Proposto;26;1;B;Sobrecorrente, PE e DR até 30 mA;;;;;;;;;;;;;;;;;;
-C29;Forno a confirmar;A confirmar;26;1;B;Sobrecorrente, PE e DR até 30 mA;;;;;;;;;;;;;;;;;;
-C30;Sala de vídeo;Proposto;27;5;A;Sobrecorrente, PE e DR conforme uso;;;;;;;;;;;;;;;;;;
-C31;Climatização Q1;A confirmar;26;1;A;Sobrecorrente, PE e DR conforme uso;;;;;;;;;;;;;;;;;;
-C32;Climatização Q2;A confirmar;26;1;A;Sobrecorrente, PE e DR conforme uso;;;;;;;;;;;;;;;;;;
-C33;Climatização Q3;A confirmar;26;1;A;Sobrecorrente, PE e DR conforme uso;;;;;;;;;;;;;;;;;;
-C34;Climatização master;A confirmar;27;1;A;Sobrecorrente, PE e DR conforme uso;;;;;;;;;;;;;;;;;;
-C35;Climatização do salão;A confirmar;26;1;A;Sobrecorrente, PE e DR conforme uso;;;;;;;;;;;;;;;;;;
-C36;Apoio aos animais;A confirmar;28;2;X;Área especial. Estudar zonas e proteção específica;;;;;;;;;;;;;;;;;;
+﻿ID;Uso;Estado;Folha;Símbolos;Perfil;Proteção preliminar;Quadro;V (hipótese);VA previstos;Fração noite;Fração casa ocupada;Fração chuva;Ida m;Par em rede 220/127;Fase em rede 380/220;Ib A;DJ teste A;Fase teste mm²;Queda trecho %;Modelo definitivo;Icc kA;Proteção validada;Observações
+C01;Luz do subsolo;Proposto;25;9;B;Sobrecorrente, PE e DR até 30 mA;QDG;220;1400;0,25;0,4;0,5;26;BC;B;6,36;10;1,5;2,26;;;;Hipóteses. Rever pelo trajeto e cargas reais.
+C02;Escritório;Proposto;25;6;B;Sobrecorrente, PE e DR até 30 mA;QDG;220;1200;0,2;0,2;0,15;18;AB;A;5,45;10;2,5;0,8;;;;Hipóteses. Rever pelo trajeto e cargas reais.
+C03;Bancada da oficina;Proposto;25;4;B;Sobrecorrente, PE e DR até 30 mA;QDG;220;2200;0;0,4;0;18;CA;C;10,0;10;2,5;1,47;;;;Hipóteses. Rever pelo trajeto e cargas reais.
+C04;Garagem e apoio técnico;Proposto;25;6;B;Sobrecorrente, PE e DR até 30 mA;QDG;220;1200;0,1;0,1;0,05;24;BC;B;5,45;10;2,5;1,07;;;;Hipóteses. Rever pelo trajeto e cargas reais.
+C05;Luz do térreo e escada;Proposto;26;20;B;Sobrecorrente, PE e DR até 30 mA;QDG;220;2600;0,45;0,65;0,25;32;BC;B;11,82;16;4;1,93;;;;Hipóteses. Rever pelo trajeto e cargas reais.
+C06;Quartos 1 e 2;Proposto;26;8;A;Sobrecorrente, PE e DR conforme uso;QDG;220;800;0,25;0,2;0,25;23;BC;B;3,64;10;2,5;0,68;;;;Hipóteses. Rever pelo trajeto e cargas reais.
+C07;Quarto 3 e salão;Proposto;26;11;A;Sobrecorrente, PE e DR conforme uso;QDG;220;1200;0,25;0,35;0,2;30;CA;C;5,45;10;2,5;1,34;;;;Hipóteses. Rever pelo trajeto e cargas reais.
+C08;Lavatórios do térreo;Proposto;26;3;B;Sobrecorrente, PE e DR até 30 mA;QDG;220;1800;0,15;0,1;0,05;21;AB;A;8,18;10;2,5;1,41;;;;Hipóteses. Rever pelo trajeto e cargas reais.
+C09;Bancada da cozinha;Proposto;26;5;B;Sobrecorrente, PE e DR até 30 mA;QDG;220;2000;0,1;0,85;0,2;16;CA;C;9,09;10;2,5;1,19;;;;Hipóteses. Rever pelo trajeto e cargas reais.
+C10;Cooktop a confirmar;A confirmar;26;1;B;Sobrecorrente, PE e DR até 30 mA;QDG;220;6500;0;0;0;19;;;;;;;;;;Reserva fora da soma
+C11;Lavanderia e apoio;Proposto;26;3;B;Sobrecorrente, PE e DR até 30 mA;QDG;220;1800;0,05;0,5;0;25;BC;B;8,18;10;2,5;1,67;;;;Hipóteses. Rever pelo trajeto e cargas reais.
+C12;Varanda gourmet;Proposto;26;4;B;Sobrecorrente, PE e DR até 30 mA;QDG;220;1900;0,05;0,5;0;24;BC;B;8,64;10;2,5;1,7;;;;Hipóteses. Rever pelo trajeto e cargas reais.
+C13;Lavadora de roupas;Proposto;26;1;B;Sobrecorrente, PE e DR até 30 mA;QDG;220;1800;0;1;0;22;CA;C;8,18;10;2,5;1,47;;;;Hipóteses. Rever pelo trajeto e cargas reais.
+C14;Luz do mezanino;Proposto;27;9;B;Sobrecorrente, PE e DR até 30 mA;QDG;220;1100;0,35;0,55;0,15;26;AB;A;5,0;10;1,5;1,77;;;;Hipóteses. Rever pelo trajeto e cargas reais.
+C15;Suíte e galeria;Proposto;27;9;A;Sobrecorrente, PE e DR conforme uso;QDG;220;900;0,25;0,3;0,15;31;BC;B;4,09;10;2,5;1,04;;;;Hipóteses. Rever pelo trajeto e cargas reais.
+C16;Lavatórios superiores;Proposto;27;3;B;Sobrecorrente, PE e DR até 30 mA;QDG;220;1800;0,1;0,1;0;23;CA;C;8,18;10;2,5;1,54;;;;Hipóteses. Rever pelo trajeto e cargas reais.
+C17;E17 · tomada interna;Proposto;24;1;C;DDR exclusivo até 30 mA, PE e corte no QDG;QDG;220;2200;0;0;0;24;CA;C;10,0;10;2,5;1,96;;;;Hipóteses. Rever pelo trajeto e cargas reais.
+C18;B4 · pressão para H17;Proposto;28;1;M;Motor, comando, PE, DR aplicável e seccionamento;QDG;220;1000;0;0;0;23;AB;A;4,55;10;2,5;0,86;;;;Hipóteses. Rever pelo trajeto e cargas reais.
+C19;B1 · caixa superior;Proposto;28;1;M;Motor, comando, PE, DR aplicável e seccionamento;QDG;220;1200;0,25;1;0;24;BC;B;5,45;10;2,5;1,07;;;;Hipóteses. Rever pelo trajeto e cargas reais.
+C20;B2 · água de chuva;Proposto;28;1;M;Motor, comando, PE, DR aplicável e seccionamento;QDG;220;1000;0;0,25;0;21;BC;B;4,55;10;2,5;0,78;;;;Hipóteses. Rever pelo trajeto e cargas reais.
+C21;Q3 e B3 · emergência;Proposto;28;1;E;Q3, proteção de motor e transferência independente;QDE;220;1500;0;0;1;54;BC;B;6,82;10;6;1,26;;;;Hipóteses. Rever pelo trajeto e cargas reais.
+C22;Iluminação do caminho;Proposto;28;6;B;Sobrecorrente, PE e DR até 30 mA;QDG;220;600;1;0,5;1;77;AB;A;2,73;10;2,5;1,72;;;;Hipóteses. Rever pelo trajeto e cargas reais.
+C23;Portão e controle;Proposto;28;1;M;Motor, comando, PE, DR aplicável e seccionamento;QDG;220;800;0;0,2;0,2;62;CA;C;3,64;10;2,5;1,84;;;;Hipóteses. Rever pelo trajeto e cargas reais.
+C24;Lago · apoio a estudar;A confirmar;28;1;X;Área especial. Estudar zonas e proteção específica;QDG;220;600;0;0;0;36;;;;;;;;;;Reserva fora da soma
+C25;Tilápias · aeração;Proposto;28;1;X;Área especial. Estudar zonas e proteção específica;QDE;220;200;1;1;1;55;BC;B;0,91;10;2,5;0,41;;;;Hipóteses. Rever pelo trajeto e cargas reais.
+C26;Praça · chafariz;Proposto;28;1;X;Área especial. Estudar zonas e proteção específica;QDG;220;300;0;1;0;60;AB;A;1,36;10;2,5;0,67;;;;Hipóteses. Rever pelo trajeto e cargas reais.
+C27;Boiler · apoio opcional;A confirmar;24;1;B;Sobrecorrente, PE e DR até 30 mA;QDG;220;3500;0;0;0;25;;;;;;;;;;Reserva fora da soma
+C28;Refrigerador;Proposto;26;1;B;Sobrecorrente, PE e DR até 30 mA;QDE;220;600;0,5;1;0,5;15;BC;B;2,73;10;2,5;0,33;;;;Hipóteses. Rever pelo trajeto e cargas reais.
+C29;Forno a confirmar;A confirmar;26;1;B;Sobrecorrente, PE e DR até 30 mA;QDG;220;3000;0;0;0;20;;;;;;;;;;Reserva fora da soma
+C30;Sala de vídeo;Proposto;27;5;A;Sobrecorrente, PE e DR conforme uso;QDG;220;1500;0,1;0,75;0;27;CA;C;6,82;10;2,5;1,51;;;;Hipóteses. Rever pelo trajeto e cargas reais.
+C31;UE · multi-split;Proposto;28;1;A;Sobrecorrente, PE e DR conforme uso;QDG;220;5764;0,65;1;0;22;AB;A;26,2;32;6;1,96;;;;Hipóteses. Rever pelo trajeto e cargas reais.
+C32;Luz essencial;Proposto;26;2;B;Sobrecorrente, PE e DR até 30 mA;QDE;220;160;0,5;1;0,5;25;BC;B;0,73;10;1,5;0,25;;;;Hipóteses. Rever pelo trajeto e cargas reais.
+C33;Rede e controle;Proposto;25;1;B;Sobrecorrente, PE e DR até 30 mA;QDE;220;180;0,4;0,4;0,4;12;BC;B;0,82;10;2,5;0,08;;;;Hipóteses. Rever pelo trajeto e cargas reais.
+C34;Inversor do banco;Proposto;28;1;A;Sobrecorrente, PE e DR conforme uso;QDG;220;5000;0;0;0;21;BC;B;22,73;25;10;0,98;;;;Trânsito do QDE. Somar recarga à parte.
+C35;Salão · estudo à parte;A confirmar;26;1;A;Sobrecorrente, PE e DR conforme uso;QDG;220;;0;0;0;32;;;;;;;;;;Reserva fora da soma
+C36;Apoio aos animais;A confirmar;28;2;X;Área especial. Estudar zonas e proteção específica;QDG;220;400;0;0;0;65;;;;;;;;;;Reserva fora da soma

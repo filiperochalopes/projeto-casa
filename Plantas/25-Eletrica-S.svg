@@ -82,6 +82,12 @@
 <text data-l="t" transform="translate(2.22 8.82) rotate(0)" y="0.0642" paint-order="stroke" stroke="#fffefa" stroke-width="0.0383" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.1917" fill="#1c3936">TÉCNICA</text>
 <text data-l="t" transform="translate(8.32 6.48) rotate(0)" y="0.0642" paint-order="stroke" stroke="#fffefa" stroke-width="0.0383" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.1917" fill="#1c3936">OFICINA</text>
 <text data-l="t" transform="translate(5.78 14.35) rotate(0)" y="0.0642" paint-order="stroke" stroke="#fffefa" stroke-width="0.0383" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.1917" fill="#1c3936">GARAGEM</text>
+<path d="M4.305 7.07 L4.5 7.07 L4.5 7.89 L4.305 7.89 Z" data-l="eq" stroke="#162e3b" stroke-width="0.0387" fill="#244e47" />
+<text data-l="eq" transform="translate(3.84 7.48) rotate(0)" y="0.0675" paint-order="stroke" stroke="#fffefa" stroke-width="0.0403" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.2016" fill="#162e3b">QDG</text>
+<path d="M4.305 8.055 L4.5 8.055 L4.5 8.505 L4.305 8.505 Z" data-l="eg" stroke="#077356" stroke-width="0.0333" fill="#244e47" />
+<text data-l="eg" transform="translate(3.84 8.28) rotate(0)" y="0.0675" paint-order="stroke" stroke="#fffefa" stroke-width="0.0403" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.2016" fill="#077356">QDE</text>
+<path d="M4.5 7.48 L7.025 7.48 L7.025 2.43" data-l="eu" stroke="#84489c" stroke-width="0.0306" fill="none" stroke-dasharray="0.0891 0.0549" />
+<text data-l="eu" transform="translate(7.77 2.43) rotate(0)" y="0.0666" paint-order="stroke" stroke="#fffefa" stroke-width="0.0398" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.1989" fill="#84489c">C17</text>
 <text data-l="a" transform="translate(5.87 -1.27) rotate(0)" y="0.0663" paint-order="stroke" stroke="#fffefa" stroke-width="0.0396" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.198" fill="#7a4d37">COMANDO DA ESCADA EM C05</text>
 <text data-l="t" transform="translate(5.78 3.55) rotate(0)" y="0.0603" paint-order="stroke" stroke="#fffefa" stroke-width="0.036" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.18" fill="#1c3936">ESCADA</text>
 <circle cx="2.2" cy="2.4" r="0.1827" data-l="el" stroke="#aa580c" stroke-width="0.0288" fill="#fff1d9" />
@@ -134,6 +140,8 @@
 <text data-l="et" transform="translate(4.14 17.2286) rotate(0)" y="0.0437"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.1305" fill="#175885">04</text>
 <path d="M8.5807 5.3147 L9.0793 5.3147 L8.83 4.8773 Z" data-l="et" stroke="#175885" stroke-width="0.0288" fill="#fffefa" />
 <text data-l="et" transform="translate(8.83 5.1986) rotate(0)" y="0.0437"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.1305" fill="#175885">04</text>
+<path d="M4.1507 9.4047 L4.6493 9.4047 L4.4 8.9673 Z" data-l="et" stroke="#175885" stroke-width="0.0288" fill="#fffefa" />
+<text data-l="et" transform="translate(4.4 9.2886) rotate(0)" y="0.0437"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.1305" fill="#175885">33</text>
 <circle cx="1.99" cy="9.97" r="0.1251" data-l="es" stroke="#496551" stroke-width="0.0279" fill="#deecdf" />
 <text data-l="es" transform="translate(1.99 9.97) rotate(0)" y="0.0513"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.153" fill="#496551">S</text>
 <circle cx="5.34" cy="9.82" r="0.1251" data-l="es" stroke="#496551" stroke-width="0.0279" fill="#deecdf" />
@@ -157,23 +165,26 @@
 <path d="M13.69 3.0038 L19.855 3.0038 L19.855 3.5438 L13.69 3.5438 Z" data-l="base" stroke="#bdb7a7" stroke-width="0.0135" fill="#fffefa" />
 <text data-l="t" transform="translate(14.2147 3.2738) rotate(0)" y="0.0648"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.1935" fill="#1c3936">C04</text>
 <text data-l="t" transform="translate(17.1253 3.2738) rotate(0)" y="0.0648"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.1935" fill="#1c3936">Garagem e apoio técnico</text>
-<circle cx="14.095" cy="4.4384" r="0.1827" data-l="el" stroke="#aa580c" stroke-width="0.0288" fill="#fff1d9" />
-<text data-l="el" transform="translate(14.095 4.4384) rotate(0)" y="0.0513"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.153" fill="#aa580c">00</text>
-<text data-l="a" transform="translate(15.463 4.4384) rotate(0)" y="0.0606" paint-order="stroke" stroke="#fffefa" stroke-width="0.0362" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.1809" fill="#7a4d37">Luz</text>
-<circle cx="16.957" cy="4.4384" r="0.1251" data-l="es" stroke="#496551" stroke-width="0.0279" fill="#deecdf" />
-<text data-l="es" transform="translate(16.957 4.4384) rotate(0)" y="0.0513"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.153" fill="#496551">S</text>
-<text data-l="a" transform="translate(18.325 4.4384) rotate(0)" y="0.0606" paint-order="stroke" stroke="#fffefa" stroke-width="0.0362" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.1809" fill="#7a4d37">Comando</text>
-<path d="M13.8457 5.3141 L14.3443 5.3141 L14.095 4.8767 Z" data-l="et" stroke="#175885" stroke-width="0.0288" fill="#fffefa" />
-<text data-l="et" transform="translate(14.095 5.198) rotate(0)" y="0.0437"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.1305" fill="#175885">00</text>
-<text data-l="a" transform="translate(15.463 5.1494) rotate(0)" y="0.0606" paint-order="stroke" stroke="#fffefa" stroke-width="0.0362" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.1809" fill="#7a4d37">Tomada</text>
-<path d="M16.7797 4.9865 L17.1343 4.9865 L17.1343 5.3123 L16.7797 5.3123 Z" data-l="eu" stroke="#84489c" stroke-width="0.0306" fill="#f1e8f6" />
-<text data-l="eu" transform="translate(16.957 5.1494) rotate(0)" y="0.0513"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.153" fill="#84489c">00</text>
-<text data-l="a" transform="translate(18.325 5.1494) rotate(0)" y="0.0606" paint-order="stroke" stroke="#fffefa" stroke-width="0.0362" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.1809" fill="#7a4d37">Uso específico</text>
-<path d="M13.8619 5.8604 L14.095 5.6192 L14.3281 5.8604 L14.095 6.1016 Z" data-l="eb" stroke="#84613e" stroke-width="0.0279" fill="#fffefa" stroke-dasharray="0.0891 0.0549" />
-<text data-l="eb" transform="translate(14.095 5.8604) rotate(0)" y="0.0513"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.153" fill="#84613e">00</text>
-<text data-l="a" transform="translate(15.463 5.8604) rotate(0)" y="0.0606" paint-order="stroke" stroke="#fffefa" stroke-width="0.0362" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.1809" fill="#7a4d37">Previsão</text>
-<circle cx="16.957" cy="5.8604" r="0.1944" data-l="ef" stroke="#9e4b2a" stroke-width="0.036" fill="#fde9dc" />
-<text data-l="ef" transform="translate(16.957 5.8604) rotate(0)" y="0.0513"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.153" fill="#9e4b2a">00</text>
-<text data-l="a" transform="translate(18.325 5.8604) rotate(0)" y="0.0606" paint-order="stroke" stroke="#fffefa" stroke-width="0.0362" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.1809" fill="#7a4d37">Bomba</text>
-<text data-l="t" transform="translate(16.75 6.6704) rotate(0)" y="0.0609" paint-order="stroke" stroke="#fffefa" stroke-width="0.0364" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.1818" fill="#1c3936">NÚMERO NO SÍMBOLO   =   CIRCUITO</text>
+<path d="M13.69 3.6284 L19.855 3.6284 L19.855 4.1684 L13.69 4.1684 Z" data-l="base" stroke="#bdb7a7" stroke-width="0.0135" fill="#f4f0e8" />
+<text data-l="t" transform="translate(14.2147 3.8984) rotate(0)" y="0.0648"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.1935" fill="#1c3936">C33</text>
+<text data-l="t" transform="translate(17.1253 3.8984) rotate(0)" y="0.0648"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.1935" fill="#1c3936">Rede e controle</text>
+<circle cx="14.095" cy="5.063" r="0.1827" data-l="el" stroke="#aa580c" stroke-width="0.0288" fill="#fff1d9" />
+<text data-l="el" transform="translate(14.095 5.063) rotate(0)" y="0.0513"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.153" fill="#aa580c">00</text>
+<text data-l="a" transform="translate(15.463 5.063) rotate(0)" y="0.0606" paint-order="stroke" stroke="#fffefa" stroke-width="0.0362" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.1809" fill="#7a4d37">Luz</text>
+<circle cx="16.957" cy="5.063" r="0.1251" data-l="es" stroke="#496551" stroke-width="0.0279" fill="#deecdf" />
+<text data-l="es" transform="translate(16.957 5.063) rotate(0)" y="0.0513"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.153" fill="#496551">S</text>
+<text data-l="a" transform="translate(18.325 5.063) rotate(0)" y="0.0606" paint-order="stroke" stroke="#fffefa" stroke-width="0.0362" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.1809" fill="#7a4d37">Comando</text>
+<path d="M13.8457 5.9387 L14.3443 5.9387 L14.095 5.5013 Z" data-l="et" stroke="#175885" stroke-width="0.0288" fill="#fffefa" />
+<text data-l="et" transform="translate(14.095 5.8226) rotate(0)" y="0.0437"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.1305" fill="#175885">00</text>
+<text data-l="a" transform="translate(15.463 5.774) rotate(0)" y="0.0606" paint-order="stroke" stroke="#fffefa" stroke-width="0.0362" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.1809" fill="#7a4d37">Tomada</text>
+<path d="M16.7797 5.6111 L17.1343 5.6111 L17.1343 5.9369 L16.7797 5.9369 Z" data-l="eu" stroke="#84489c" stroke-width="0.0306" fill="#f1e8f6" />
+<text data-l="eu" transform="translate(16.957 5.774) rotate(0)" y="0.0513"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.153" fill="#84489c">00</text>
+<text data-l="a" transform="translate(18.325 5.774) rotate(0)" y="0.0606" paint-order="stroke" stroke="#fffefa" stroke-width="0.0362" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.1809" fill="#7a4d37">Uso específico</text>
+<path d="M13.8619 6.485 L14.095 6.2438 L14.3281 6.485 L14.095 6.7262 Z" data-l="eb" stroke="#84613e" stroke-width="0.0279" fill="#fffefa" stroke-dasharray="0.0891 0.0549" />
+<text data-l="eb" transform="translate(14.095 6.485) rotate(0)" y="0.0513"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.153" fill="#84613e">00</text>
+<text data-l="a" transform="translate(15.463 6.485) rotate(0)" y="0.0606" paint-order="stroke" stroke="#fffefa" stroke-width="0.0362" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.1809" fill="#7a4d37">Previsão</text>
+<circle cx="16.957" cy="6.485" r="0.1944" data-l="ef" stroke="#9e4b2a" stroke-width="0.036" fill="#fde9dc" />
+<text data-l="ef" transform="translate(16.957 6.485) rotate(0)" y="0.0513"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.153" fill="#9e4b2a">00</text>
+<text data-l="a" transform="translate(18.325 6.485) rotate(0)" y="0.0606" paint-order="stroke" stroke="#fffefa" stroke-width="0.0362" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.1809" fill="#7a4d37">Bomba</text>
+<text data-l="t" transform="translate(16.75 7.295) rotate(0)" y="0.0609" paint-order="stroke" stroke="#fffefa" stroke-width="0.0364" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.1818" fill="#1c3936">NÚMERO NO SÍMBOLO   =   CIRCUITO</text>
 </svg>

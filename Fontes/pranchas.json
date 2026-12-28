@@ -964,46 +964,46 @@
   ],
   [
     "24-Torre-Servico",
-    "Torre   /   água e energia",
-    "FACHADA SUL    •    PATAMAR +7,59",
+    "Torre   /   água e tomada",
+    "CORTE EM PLANTA    •    +7,59 m",
     [
       [
-        "H17   /   Água fria",
+        "Dentro da torre",
         [
-          "P1 de 5.000 L com bomba B4 dedicada.",
-          "Prever registro, controle de pressão e",
-          "proteção contra refluxo junto ao engate.",
-          "Confirmar consumo, vazão e altura útil.",
-          "Sem ligação com C1 ou com o boiler."
+          "E17, tomada com tampa na face interna,",
+          "ao lado do batente. A chave externa saiu.",
+          "C17 exclusivo com PE e DDR até 30 mA",
+          "no QDG. Definir comando e seccionamento",
+          "seguro, tensão, plugue e grau IP em uso."
         ]
       ],
       [
-        "E17   /   Tomada de serviço",
+        "Fora da torre",
         [
-          "Circuito C17 exclusivo, PE e proteção",
-          "diferencial de até 30 mA com proteção",
-          "contra sobrecorrente. Prever corte local",
-          "e invólucro adequado mesmo em uso.",
-          "Tensão, plugue e grau IP a confirmar."
+          "H17 alimentado por B4 na reserva P1.",
+          "10 L/min a 2 bar no engate, como meta.",
+          "Com nível a -2,00 e 4 m de perdas, a",
+          "altura estimada é de 34,9 mca. Conferir",
+          "curva, perdas, refluxo e nível mínimo."
         ]
       ],
       [
-        "Separação física",
+        "Revisar em obra",
         [
-          "Anteparo e eletroduto independente.",
-          "O intervalo de 1,01 m é uma proposta,",
-          "sem valor de afastamento normativo.",
-          "Verificar respingos, drenagem e metais.",
-          "Manter mangueira longe da energia."
+          "A medida entre eixos é só uma projeção.",
+          "Verificar umidade, manutenção, suporte",
+          "do tanque e abertura da porta. Não passar",
+          "cabos sob a folha nem pela rota de fuga.",
+          "Evitar respingos e conectores no piso."
         ]
       ],
       [
-        "Limpeza dos módulos",
+        "Manutenção",
         [
-          "Priorizar limpeza sem subir ao telhado.",
-          "Não prever lava-jato sobre os módulos.",
-          "Seguir manual, plano elétrico e de altura.",
-          "Ver F56 e cenas 33 a 35."
+          "Ver vistas F56 e S33. Priorizar limpeza",
+          "a partir do solo e respeitar o manual dos",
+          "módulos. Evitar lava-jato sobre placas,",
+          "conectores, caixas e componentes elétricos."
         ]
       ]
     ]
@@ -1069,7 +1069,7 @@
       [
         "Neste nível",
         [
-          "QDG no corredor junto à despensa.",
+          "QDG e QDE no subsolo, folha 25.",
           "C17 sobe pela lateral da escada.",
           "QFV e inversor na face oeste, em estudo.",
           "Separar trajetos de potência e de água."
@@ -1151,7 +1151,7 @@
           "Local indicativo na testada norte.",
           "Conferir distribuidora, padrão, medição",
           "bidirecional e posição do DPS de origem.",
-          "O traço escuro chega ao quadro do térreo."
+          "O traço escuro chega ao QDG no subsolo."
         ]
       ],
       [
@@ -1187,7 +1187,7 @@
   [
     "29-Unifilar",
     "Quadro geral   /   unifilar",
-    "QDG    •    ESQUEMA FUNCIONAL",
+    "SUBSOLO    •    ESQUEMA FUNCIONAL",
     [
       [
         "01   /   Origem",
@@ -1250,7 +1250,7 @@
           "B · incluir DR de até 30 mA. Avaliar DDR",
           "individual para iluminação e tomadas.",
           "C · C17 exclusivo com DDR de até 30 mA,",
-          "PE, comando local e invólucro adequado."
+          "PE e proteção para uso em área úmida."
         ]
       ],
       [
@@ -1314,6 +1314,185 @@
           "Manter S1 por gravidade. B3 só opera",
           "com destino livre e autorizado. Validar as",
           "proteções em cada modo de operação."
+        ]
+      ]
+    ]
+  ],
+  [
+    "32-Climatizacao",
+    "Climatização   /   cinco ambientes",
+    "TÉRREO E MEZANINO    •    C31",
+    [
+      [
+        "Hipóteses",
+        [
+          "Salas fechadas. Excluídos banhos e closets.",
+          "600 BTU/h por m² à sombra. 700 no oeste",
+          "com proteção parcial e 800 no teste solar.",
+          "Somar 600 por ocupante após o primeiro e",
+          "por eletrônico de uso frequente."
+        ]
+      ],
+      [
+        "Uma unidade externa",
+        [
+          "A condensadora fica na lateral oeste.",
+          "Cada ambiente tem controle local, linhas",
+          "isoladas de refrigerante, comunicação e",
+          "dreno. Não há duto comum de ar."
+        ]
+      ],
+      [
+        "Limite simultâneo",
+        [
+          "Os quartos pedem cerca de 40 mil BTU/h.",
+          "Uma referência de 47.800 BTU/h atende",
+          "a esse valor bruto. Com vídeo, faltariam",
+          "14.148 BTU/h na condição nominal.",
+          "Checar combinação, ruído, calor e perdas."
+        ]
+      ],
+      [
+        "Opção para orçamento",
+        [
+          "Orçar também dois sistemas, um para os",
+          "quartos e outro para o vídeo. Se o uso for",
+          "simultâneo, rever a capacidade. O salão de",
+          "pé-direito duplo exige cálculo separado."
+        ]
+      ]
+    ]
+  ],
+  [
+    "33-Cargas",
+    "Cargas por circuito",
+    "BASE 220 V    •    SIMULAÇÃO",
+    [
+      [
+        "Leitura",
+        [
+          "Cruzar com a lista da folha 30. Potências e",
+          "distâncias de ida são hipóteses. Todos os",
+          "usos em 220 V neste estudo. Em 220/127 V",
+          "usar o par indicado como hipótese. Para",
+          "380/220 V, simular a primeira fase e N."
+        ]
+      ],
+      [
+        "Cálculo preliminar",
+        [
+          "Cobre PVC, método B1 com dois condutores",
+          "carregados, 30 °C e fator de estudo 0,80.",
+          "DJ* é corrente de teste, sem curva definida.",
+          "Comparar Ib, In e Iz corrigida. Rever Icc,",
+          "aterramento, PE, neutro e seletividade."
+        ]
+      ],
+      [
+        "Queda de tensão",
+        [
+          "Resistividade de estudo 0,0225 ohm mm²/m.",
+          "Rever distribuição das cargas, temperatura,",
+          "motores, fatores de potência, agrupamento,",
+          "reatância e queda acumulada desde a rua.",
+          "Trechos enterrados exigem novo cálculo."
+        ]
+      ],
+      [
+        "Exceções",
+        [
+          "C31 usa a máxima corrente de resfriamento.",
+          "C34 inclui passagem para o QDE e não se",
+          "soma de novo. Somar recarga se simultânea.",
+          "Ver limites do inversor, DR e partida da B3."
+        ]
+      ]
+    ]
+  ],
+  [
+    "34-Demanda",
+    "Demanda e entrada",
+    "ANÁLISE DE CENÁRIOS",
+    [
+      [
+        "Cenários de uso",
+        [
+          "Correntes em A com fator de potência",
+          "unitário para agregar as cargas. O pico",
+          "real depende de uso, motores, recarga e",
+          "placas de dados. Ver frações no CSV."
+        ]
+      ],
+      [
+        "Noite e chuva",
+        [
+          "Noite com o multi em 65% da máxima",
+          "corrente de frio. Na chuva, considerar B3",
+          "ligada e ar desligado. A manutenção",
+          "acrescenta H17 e E17 ao cenário noturno."
+        ]
+      ],
+      [
+        "Casa ocupada",
+        [
+          "Climatização em carga alta, cozinha, luz,",
+          "lavadora e recalque. Avaliar demanda",
+          "com e sem recarga do banco. Restringir",
+          "recarga no pico pode aliviar a entrada."
+        ]
+      ],
+      [
+        "Antes de contratar",
+        [
+          "A referência é residencial de baixa tensão.",
+          "Conferir tensão no local, extensão do ramal,",
+          "disponibilidade, limite de geração e regras",
+          "da distribuidora. A coluna 1F não significa",
+          "que a ligação esteja disponível."
+        ]
+      ]
+    ]
+  ],
+  [
+    "35-Banco",
+    "Reserva   /   cargas essenciais",
+    "QDE   •   DIAGRAMA FUNCIONAL",
+    [
+      [
+        "O que permanece ligado",
+        [
+          "Geladeira 90 W médios, aeração 120 W,",
+          "luzes 60 W e rede 40 W. B3 a 1.100 W",
+          "enquanto ligada. Alarme com bateria",
+          "própria. Ar, oficina, B4 e E17 ficam fora."
+        ]
+      ],
+      [
+        "Segurança",
+        [
+          "Banco em abrigo técnico externo, seco,",
+          "sombreado e ventilado, fora de enchentes.",
+          "Ver instruções de fabricante, afastamentos,",
+          "risco de incêndio, BMS, proteção CC,",
+          "temperatura e acesso restrito."
+        ]
+      ],
+      [
+        "Subsolo",
+        [
+          "QDG e QDE dependem de cota segura,",
+          "parede seca e ausência de tubulações",
+          "sobre os painéis. Se houver risco de água,",
+          "rever localização. Testar B3 em ilha."
+        ]
+      ],
+      [
+        "Limites",
+        [
+          "Sem recarga solar na falta de rede neste",
+          "cenário. Confirmar pico, autonomia real,",
+          "neutro, PE, DR e anti-ilhamento. Integrar",
+          "com FV apenas com aparelhos compatíveis."
         ]
       ]
     ]

@@ -58,10 +58,10 @@
 <text data-l="et" transform="translate(6.876 8.453) rotate(0)" y="0.0744"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.222" fill="#175885">exclusivo</text>
 <path d="M4.856 10.26 L8.896 10.26 L8.896 11.66 L4.856 11.66 Z" data-l="eq" stroke="#162e3b" stroke-width="0.043" fill="#edf1ee" />
 <text data-l="t" transform="translate(6.876 10.754) rotate(0)" y="0.0931"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.278" fill="#1c3936">TORRE</text>
-<text data-l="eq" transform="translate(6.876 11.183) rotate(0)" y="0.0744"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.222" fill="#162e3b">E17   /   uso externo</text>
+<text data-l="eq" transform="translate(6.876 11.183) rotate(0)" y="0.0744"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.222" fill="#162e3b">E17   /   interior</text>
 <path d="M4.856 12.89 L8.896 12.89 L8.896 14.29 L4.856 14.29 Z" data-l="es" stroke="#496551" stroke-width="0.031" fill="#e8eee3" />
-<text data-l="t" transform="translate(6.876 13.384) rotate(0)" y="0.0931"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.278" fill="#1c3936">Corte local + PE</text>
-<text data-l="es" transform="translate(6.876 13.813) rotate(0)" y="0.0744"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.222" fill="#496551">Abrigo e trava</text>
+<text data-l="t" transform="translate(6.876 13.384) rotate(0)" y="0.0931"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.278" fill="#1c3936">PE + tampa</text>
+<text data-l="es" transform="translate(6.876 13.813) rotate(0)" y="0.0744"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.222" fill="#496551">Seccionar no QDG</text>
 <path d="M6.876 14.29 L6.876 15.51" data-l="eg" stroke="#077356" stroke-width="0.037" fill="none" />
 <circle cx="6.876" cy="15.51" r="0.075" data-l="eg" stroke="#077356" stroke-width="0.037" fill="#077356" />
 <path d="M11.442 6.02 L11.442 14.97" data-l="eq" stroke="#162e3b" stroke-width="0.043" fill="none" />
@@ -80,21 +80,21 @@
 <circle cx="11.442" cy="15.51" r="0.075" data-l="eg" stroke="#077356" stroke-width="0.037" fill="#077356" />
 <path d="M16.008 6.02 L16.008 14.97" data-l="eq" stroke="#162e3b" stroke-width="0.043" fill="none" />
 <circle cx="16.008" cy="6.02" r="0.075" data-l="eq" stroke="#162e3b" stroke-width="0.043" fill="#162e3b" />
-<text data-l="eq" transform="translate(16.008 6.83) rotate(0)" y="0.0801" paint-order="stroke" stroke="#fffefa" stroke-width="0.0478" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.239" fill="#162e3b">C21</text>
+<text data-l="eq" transform="translate(16.008 6.83) rotate(0)" y="0.0801" paint-order="stroke" stroke="#fffefa" stroke-width="0.0478" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.239" fill="#162e3b">C34</text>
 <path d="M13.988 7.53 L18.028 7.53 L18.028 8.93 L13.988 8.93 Z" data-l="et" stroke="#175885" stroke-width="0.032" fill="#e2eff4" />
 <text data-l="t" transform="translate(16.008 8.024) rotate(0)" y="0.0931"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.278" fill="#1c3936">DJ  +  DR*</text>
 <text data-l="et" transform="translate(16.008 8.453) rotate(0)" y="0.0744"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.222" fill="#175885">por circuito</text>
 <path d="M13.988 10.26 L18.028 10.26 L18.028 11.66 L13.988 11.66 Z" data-l="eq" stroke="#162e3b" stroke-width="0.043" fill="#edf1ee" />
-<text data-l="t" transform="translate(16.008 10.754) rotate(0)" y="0.0931"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.278" fill="#1c3936">EMERGÊNCIA</text>
-<text data-l="eq" transform="translate(16.008 11.183) rotate(0)" y="0.0744"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.222" fill="#162e3b">Transferência  /  Q3</text>
+<text data-l="t" transform="translate(16.008 10.754) rotate(0)" y="0.0931"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.278" fill="#1c3936">BANCO  /  QDE</text>
+<text data-l="eq" transform="translate(16.008 11.183) rotate(0)" y="0.0744"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.222" fill="#162e3b">Inversor e transferência</text>
 <path d="M13.988 12.89 L18.028 12.89 L18.028 14.29 L13.988 14.29 Z" data-l="es" stroke="#496551" stroke-width="0.031" fill="#e8eee3" />
-<text data-l="t" transform="translate(16.008 13.384) rotate(0)" y="0.0931"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.278" fill="#1c3936">B3 e alarme</text>
-<text data-l="es" transform="translate(16.008 13.813) rotate(0)" y="0.0744"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.222" fill="#496551">Ver folha 31</text>
+<text data-l="t" transform="translate(16.008 13.384) rotate(0)" y="0.0931"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.278" fill="#1c3936">21 / 25 / 28 / 32 / 33</text>
+<text data-l="es" transform="translate(16.008 13.813) rotate(0)" y="0.0744"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.222" fill="#496551">Ver 31 e 35</text>
 <path d="M16.008 14.29 L16.008 15.51" data-l="eg" stroke="#077356" stroke-width="0.037" fill="none" />
 <circle cx="16.008" cy="15.51" r="0.075" data-l="eg" stroke="#077356" stroke-width="0.037" fill="#077356" />
 <path d="M20.574 6.02 L20.574 14.97" data-l="eq" stroke="#162e3b" stroke-width="0.043" fill="none" />
 <circle cx="20.574" cy="6.02" r="0.075" data-l="eq" stroke="#162e3b" stroke-width="0.043" fill="#162e3b" />
-<text data-l="eq" transform="translate(20.574 6.83) rotate(0)" y="0.0801" paint-order="stroke" stroke="#fffefa" stroke-width="0.0478" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.239" fill="#162e3b">C22  –  26  +  36</text>
+<text data-l="eq" transform="translate(20.574 6.83) rotate(0)" y="0.0801" paint-order="stroke" stroke="#fffefa" stroke-width="0.0478" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.239" fill="#162e3b">C22 – 24 / 26 / 36</text>
 <path d="M18.554 7.53 L22.594 7.53 L22.594 8.93 L18.554 8.93 Z" data-l="et" stroke="#175885" stroke-width="0.032" fill="#e2eff4" />
 <text data-l="t" transform="translate(20.574 8.024) rotate(0)" y="0.0931"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.278" fill="#1c3936">DJ  +  DR*</text>
 <text data-l="et" transform="translate(20.574 8.453) rotate(0)" y="0.0744"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.222" fill="#175885">por circuito</text>
@@ -108,16 +108,16 @@
 <circle cx="20.574" cy="15.51" r="0.075" data-l="eg" stroke="#077356" stroke-width="0.037" fill="#077356" />
 <path d="M25.14 6.02 L25.14 14.97" data-l="eq" stroke="#162e3b" stroke-width="0.043" fill="none" />
 <circle cx="25.14" cy="6.02" r="0.075" data-l="eq" stroke="#162e3b" stroke-width="0.043" fill="#162e3b" />
-<text data-l="eq" transform="translate(25.14 6.83) rotate(0)" y="0.0801" paint-order="stroke" stroke="#fffefa" stroke-width="0.0478" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.239" fill="#162e3b">C27  –  35</text>
+<text data-l="eq" transform="translate(25.14 6.83) rotate(0)" y="0.0801" paint-order="stroke" stroke="#fffefa" stroke-width="0.0478" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.239" fill="#162e3b">C27 / 29 – 31 / 35</text>
 <path d="M23.12 7.53 L27.16 7.53 L27.16 8.93 L23.12 8.93 Z" data-l="et" stroke="#175885" stroke-width="0.032" fill="#e2eff4" />
 <text data-l="t" transform="translate(25.14 8.024) rotate(0)" y="0.0931"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.278" fill="#1c3936">DJ  +  DR*</text>
 <text data-l="et" transform="translate(25.14 8.453) rotate(0)" y="0.0744"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.222" fill="#175885">por circuito</text>
 <path d="M23.12 10.26 L27.16 10.26 L27.16 11.66 L23.12 11.66 Z" data-l="eq" stroke="#162e3b" stroke-width="0.043" fill="#edf1ee" />
 <text data-l="t" transform="translate(25.14 10.754) rotate(0)" y="0.0931"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.278" fill="#1c3936">EQUIPAMENTOS</text>
-<text data-l="eq" transform="translate(25.14 11.183) rotate(0)" y="0.0744"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.222" fill="#162e3b">Apoio e reservas</text>
+<text data-l="eq" transform="translate(25.14 11.183) rotate(0)" y="0.0744"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.222" fill="#162e3b">Ar, apoio e reservas</text>
 <path d="M23.12 12.89 L27.16 12.89 L27.16 14.29 L23.12 14.29 Z" data-l="es" stroke="#496551" stroke-width="0.031" fill="#e8eee3" />
 <text data-l="t" transform="translate(25.14 13.384) rotate(0)" y="0.0931"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.278" fill="#1c3936">Circuitos próprios</text>
-<text data-l="es" transform="translate(25.14 13.813) rotate(0)" y="0.0744"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.222" fill="#496551">Validar equipamentos</text>
+<text data-l="es" transform="translate(25.14 13.813) rotate(0)" y="0.0744"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.222" fill="#496551">Confirmar modelos</text>
 <path d="M25.14 14.29 L25.14 15.51" data-l="eg" stroke="#077356" stroke-width="0.037" fill="none" />
 <circle cx="25.14" cy="15.51" r="0.075" data-l="eg" stroke="#077356" stroke-width="0.037" fill="#077356" />
 <path d="M0.33 15.51 L27.21 15.51" data-l="eg" stroke="#077356" stroke-width="0.037" fill="none" />

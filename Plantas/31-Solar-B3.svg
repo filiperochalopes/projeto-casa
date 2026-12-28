@@ -45,14 +45,14 @@
 <path d="M3.22 16.41 L6.53 16.41 L6.53 14.95 L10.26 14.95" data-l="eu" stroke="#84489c" stroke-width="0.034" fill="none" />
 <path d="M10.26 14.83 L24.96 14.83" data-l="eq" stroke="#162e3b" stroke-width="0.043" fill="none" />
 <path d="M0.465 12.195 L5.975 12.195 L5.975 13.805 L0.465 13.805 Z" data-l="et" stroke="#175885" stroke-width="0.032" fill="#e4edf4" />
-<text data-l="t" transform="translate(3.22 12.794) rotate(0)" y="0.0931"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.278" fill="#1c3936">REDE   /   C21</text>
-<text data-l="et" transform="translate(3.22 13.223) rotate(0)" y="0.0744"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.222" fill="#175885">proteção própria no QDG</text>
+<text data-l="t" transform="translate(3.22 12.794) rotate(0)" y="0.0931"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.278" fill="#1c3936">REDE   /   C34</text>
+<text data-l="et" transform="translate(3.22 13.223) rotate(0)" y="0.0744"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.222" fill="#175885">QDG no subsolo</text>
 <path d="M0.465 15.605 L5.975 15.605 L5.975 17.215 L0.465 17.215 Z" data-l="eu" stroke="#84489c" stroke-width="0.034" fill="#ebe5f4" />
-<text data-l="t" transform="translate(3.22 16.204) rotate(0)" y="0.0931"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.278" fill="#1c3936">FONTE AUXILIAR</text>
-<text data-l="eu" transform="translate(3.22 16.633) rotate(0)" y="0.0744"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.222" fill="#84489c">proteção e autonomia a definir</text>
+<text data-l="t" transform="translate(3.22 16.204) rotate(0)" y="0.0931"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.278" fill="#1c3936">BANCO   /   LFP</text>
+<text data-l="eu" transform="translate(3.22 16.633) rotate(0)" y="0.0744"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.222" fill="#84489c">BMS e proteção CC</text>
 <path d="M7.33 14.025 L13.19 14.025 L13.19 15.635 L7.33 15.635 Z" data-l="eu" stroke="#84489c" stroke-width="0.034" fill="#ebe5f4" />
-<text data-l="t" transform="translate(10.26 14.624) rotate(0)" y="0.0931"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.278" fill="#1c3936">TRANSFERÊNCIA</text>
-<text data-l="eu" transform="translate(10.26 15.053) rotate(0)" y="0.0744"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.222" fill="#84489c">intertravada   /   sem paralelismo</text>
+<text data-l="t" transform="translate(10.26 14.624) rotate(0)" y="0.0931"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.278" fill="#1c3936">INVERSOR   /   QDE</text>
+<text data-l="eu" transform="translate(10.26 15.053) rotate(0)" y="0.0744"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.222" fill="#84489c">transferência e saída C21</text>
 <path d="M14.4 14.025 L20.72 14.025 L20.72 15.635 L14.4 15.635 Z" data-l="eq" stroke="#162e3b" stroke-width="0.043" fill="#edf1ee" />
 <text data-l="t" transform="translate(17.56 14.624) rotate(0)" y="0.0931"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.278" fill="#1c3936">Q3   /   COMANDO E MOTOR</text>
 <text data-l="eq" transform="translate(17.56 15.053) rotate(0)" y="0.0744"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.222" fill="#162e3b">corte, DPS, DR* e proteção de B3</text>

@@ -4071,7 +4071,7 @@ A-AMBIENTES
 40
 188.5
 1
-E17  tomada da torre
+E17  tomada interna
 50
 0
 7
@@ -7151,7 +7151,7 @@ STANDARD
 0
 TEXT
 8
-E-RESERVA
+E-QUADROS
 10
 16610.0
 20
@@ -7161,7 +7161,7 @@ E-RESERVA
 40
 188.5
 1
-26
+28
 50
 0
 7
@@ -7189,7 +7189,7 @@ A-AMBIENTES
 40
 188.5
 1
-Climatizacao Q1
+UE  multi-split
 50
 0
 7
@@ -7207,7 +7207,7 @@ STANDARD
 0
 TEXT
 8
-E-RESERVA
+E-QUADROS
 10
 24770.0
 20
@@ -7235,7 +7235,7 @@ STANDARD
 0
 TEXT
 8
-E-RESERVA
+E-QUADROS
 10
 26436.0
 20
@@ -7357,7 +7357,7 @@ STANDARD
 0
 TEXT
 8
-E-RESERVA
+E-QUADROS
 10
 16610.0
 20
@@ -7395,7 +7395,7 @@ A-AMBIENTES
 40
 188.5
 1
-Climatizacao Q2
+Luz essencial
 50
 0
 7
@@ -7413,7 +7413,7 @@ STANDARD
 0
 TEXT
 8
-E-RESERVA
+E-QUADROS
 10
 24770.0
 20
@@ -7423,7 +7423,7 @@ E-RESERVA
 40
 188.5
 1
-1
+2
 50
 0
 7
@@ -7441,7 +7441,7 @@ STANDARD
 0
 TEXT
 8
-E-RESERVA
+E-QUADROS
 10
 26436.0
 20
@@ -7451,7 +7451,7 @@ E-RESERVA
 40
 188.5
 1
-A
+B
 50
 0
 7
@@ -7563,7 +7563,7 @@ STANDARD
 0
 TEXT
 8
-E-RESERVA
+E-QUADROS
 10
 16610.0
 20
@@ -7573,7 +7573,7 @@ E-RESERVA
 40
 188.5
 1
-26
+25
 50
 0
 7
@@ -7601,7 +7601,7 @@ A-AMBIENTES
 40
 188.5
 1
-Climatizacao Q3
+Rede e controle
 50
 0
 7
@@ -7619,7 +7619,7 @@ STANDARD
 0
 TEXT
 8
-E-RESERVA
+E-QUADROS
 10
 24770.0
 20
@@ -7647,7 +7647,7 @@ STANDARD
 0
 TEXT
 8
-E-RESERVA
+E-QUADROS
 10
 26436.0
 20
@@ -7657,7 +7657,7 @@ E-RESERVA
 40
 188.5
 1
-A
+B
 50
 0
 7
@@ -7769,7 +7769,7 @@ STANDARD
 0
 TEXT
 8
-E-RESERVA
+E-QUADROS
 10
 16610.0
 20
@@ -7779,7 +7779,7 @@ E-RESERVA
 40
 188.5
 1
-27
+28
 50
 0
 7
@@ -7807,7 +7807,7 @@ A-AMBIENTES
 40
 188.5
 1
-Climatizacao master
+Inversor do banco
 50
 0
 7
@@ -7825,7 +7825,7 @@ STANDARD
 0
 TEXT
 8
-E-RESERVA
+E-QUADROS
 10
 24770.0
 20
@@ -7853,7 +7853,7 @@ STANDARD
 0
 TEXT
 8
-E-RESERVA
+E-QUADROS
 10
 26436.0
 20
@@ -8013,7 +8013,7 @@ A-AMBIENTES
 40
 188.5
 1
-Climatizacao do salao
+Salao  estudo a parte
 50
 0
 7
@@ -8359,7 +8359,7 @@ A-NOTAS
 40
 182.468
 1
-Demanda, fatores de simultaneidade, fases, potencia em VA, corrente, secao e disjuntor aguardam levantamento e calculo.
+C34 atende ao inversor. No QDE ficam C21, C25, C28, C32 e C33. Ver hipoteses de demanda nas folhas 33 a 35.
 50
 0
 7

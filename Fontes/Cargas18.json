@@ -1,0 +1,2007 @@
+{
+  "situacao": "Pré-dimensionamento por cenários, sem liberação para compra ou obra.",
+  "circuitos": [
+    {
+      "id": "C01",
+      "nivel": "S",
+      "tipo": "L",
+      "uso": "Luz do subsolo",
+      "pontos": [
+        [
+          2.2,
+          2.4
+        ],
+        [
+          2.2,
+          8.0
+        ],
+        [
+          8.9,
+          2.7
+        ],
+        [
+          6.0,
+          6.0
+        ],
+        [
+          9.5,
+          8.7
+        ],
+        [
+          3.0,
+          12.0
+        ],
+        [
+          8.7,
+          12.0
+        ],
+        [
+          3.0,
+          16.0
+        ],
+        [
+          8.7,
+          16.0
+        ]
+      ],
+      "reserva": false,
+      "perfil": "B",
+      "folha": 25,
+      "quadro": "QDG",
+      "va": 1400,
+      "m": 26,
+      "usoSim": [
+        0.25,
+        0.4,
+        0.5
+      ],
+      "par": "BC",
+      "fase": "B",
+      "amp": 6.36,
+      "teste": 10,
+      "mm": 1.5,
+      "dv": 2.26
+    },
+    {
+      "id": "C02",
+      "nivel": "S",
+      "tipo": "T",
+      "uso": "Escritório",
+      "pontos": [
+        [
+          0.52,
+          0.06
+        ],
+        [
+          2.24,
+          0.06
+        ],
+        [
+          4.45,
+          1.45
+        ],
+        [
+          4.45,
+          2.82
+        ],
+        [
+          2.91,
+          5.39
+        ],
+        [
+          0.08,
+          4.8
+        ]
+      ],
+      "reserva": false,
+      "perfil": "B",
+      "folha": 25,
+      "quadro": "QDG",
+      "va": 1200,
+      "m": 18,
+      "usoSim": [
+        0.2,
+        0.2,
+        0.15
+      ],
+      "par": "AB",
+      "fase": "A",
+      "amp": 5.45,
+      "teste": 10,
+      "mm": 2.5,
+      "dv": 0.8
+    },
+    {
+      "id": "C03",
+      "nivel": "S",
+      "tipo": "T",
+      "uso": "Bancada da oficina",
+      "pontos": [
+        [
+          4.7,
+          6.46
+        ],
+        [
+          4.7,
+          8.63
+        ],
+        [
+          9.92,
+          9.96
+        ],
+        [
+          11.59,
+          5.62
+        ]
+      ],
+      "reserva": false,
+      "perfil": "B",
+      "folha": 25,
+      "quadro": "QDG",
+      "va": 2200,
+      "m": 18,
+      "usoSim": [
+        0,
+        0.4,
+        0
+      ],
+      "par": "CA",
+      "fase": "C",
+      "amp": 10.0,
+      "teste": 10,
+      "mm": 2.5,
+      "dv": 1.47
+    },
+    {
+      "id": "C04",
+      "nivel": "S",
+      "tipo": "T",
+      "uso": "Garagem e apoio técnico",
+      "pontos": [
+        [
+          2.53,
+          10.49
+        ],
+        [
+          4.45,
+          6.78
+        ],
+        [
+          0.12,
+          9.1
+        ],
+        [
+          11.56,
+          13.4
+        ],
+        [
+          4.14,
+          17.18
+        ],
+        [
+          8.83,
+          5.15
+        ]
+      ],
+      "reserva": false,
+      "perfil": "B",
+      "folha": 25,
+      "quadro": "QDG",
+      "va": 1200,
+      "m": 24,
+      "usoSim": [
+        0.1,
+        0.1,
+        0.05
+      ],
+      "par": "BC",
+      "fase": "B",
+      "amp": 5.45,
+      "teste": 10,
+      "mm": 2.5,
+      "dv": 1.07
+    },
+    {
+      "id": "C05",
+      "nivel": "T",
+      "tipo": "L",
+      "uso": "Luz do térreo e escada",
+      "pontos": [
+        [
+          1.2,
+          0.84
+        ],
+        [
+          3.16,
+          0.98
+        ],
+        [
+          2.3,
+          3.5
+        ],
+        [
+          10.0,
+          2.0
+        ],
+        [
+          8.1,
+          1.7
+        ],
+        [
+          10.0,
+          6.12
+        ],
+        [
+          8.1,
+          6.7
+        ],
+        [
+          8.3,
+          8.97
+        ],
+        [
+          10.6,
+          8.97
+        ],
+        [
+          2.3,
+          6.1
+        ],
+        [
+          2.23,
+          8.54
+        ],
+        [
+          5.72,
+          5.63
+        ],
+        [
+          5.72,
+          9.0
+        ],
+        [
+          2.3,
+          13.6
+        ],
+        [
+          5.5,
+          15.84
+        ],
+        [
+          9.57,
+          13.7
+        ],
+        [
+          5.78,
+          2.49
+        ],
+        [
+          -1.93,
+          1.58
+        ],
+        [
+          -1.93,
+          7.31
+        ],
+        [
+          2.7,
+          18.26
+        ]
+      ],
+      "reserva": false,
+      "perfil": "B",
+      "folha": 26,
+      "quadro": "QDG",
+      "va": 2600,
+      "m": 32,
+      "usoSim": [
+        0.45,
+        0.65,
+        0.25
+      ],
+      "par": "BC",
+      "fase": "B",
+      "amp": 11.82,
+      "teste": 16,
+      "mm": 4,
+      "dv": 1.93
+    },
+    {
+      "id": "C06",
+      "nivel": "T",
+      "tipo": "T",
+      "uso": "Quartos 1 e 2",
+      "pontos": [
+        [
+          0.09,
+          2.5
+        ],
+        [
+          0.09,
+          4.87
+        ],
+        [
+          2.96,
+          5.13
+        ],
+        [
+          4.38,
+          2.48
+        ],
+        [
+          8.64,
+          0.11
+        ],
+        [
+          11.55,
+          1.42
+        ],
+        [
+          11.55,
+          3.14
+        ],
+        [
+          9.54,
+          4.19
+        ]
+      ],
+      "reserva": false,
+      "perfil": "A",
+      "folha": 26,
+      "quadro": "QDG",
+      "va": 800,
+      "m": 23,
+      "usoSim": [
+        0.25,
+        0.2,
+        0.25
+      ],
+      "par": "BC",
+      "fase": "B",
+      "amp": 3.64,
+      "teste": 10,
+      "mm": 2.5,
+      "dv": 0.68
+    },
+    {
+      "id": "C07",
+      "nivel": "T",
+      "tipo": "T",
+      "uso": "Quarto 3 e salão",
+      "pontos": [
+        [
+          9.19,
+          4.55
+        ],
+        [
+          11.55,
+          5.53
+        ],
+        [
+          10.95,
+          7.64
+        ],
+        [
+          0.14,
+          10.64
+        ],
+        [
+          0.15,
+          14.27
+        ],
+        [
+          3.09,
+          17.14
+        ],
+        [
+          6.91,
+          17.12
+        ],
+        [
+          11.55,
+          16.94
+        ],
+        [
+          11.55,
+          14.33
+        ],
+        [
+          9.67,
+          10.34
+        ],
+        [
+          4.83,
+          8.41
+        ]
+      ],
+      "reserva": false,
+      "perfil": "A",
+      "folha": 26,
+      "quadro": "QDG",
+      "va": 1200,
+      "m": 30,
+      "usoSim": [
+        0.25,
+        0.35,
+        0.2
+      ],
+      "par": "CA",
+      "fase": "C",
+      "amp": 5.45,
+      "teste": 10,
+      "mm": 2.5,
+      "dv": 1.34
+    },
+    {
+      "id": "C08",
+      "nivel": "T",
+      "tipo": "T",
+      "uso": "Lavatórios do térreo",
+      "pontos": [
+        [
+          2.31,
+          1.42
+        ],
+        [
+          7.27,
+          9.45
+        ],
+        [
+          11.53,
+          9.72
+        ]
+      ],
+      "reserva": false,
+      "perfil": "B",
+      "folha": 26,
+      "quadro": "QDG",
+      "va": 1800,
+      "m": 21,
+      "usoSim": [
+        0.15,
+        0.1,
+        0.05
+      ],
+      "par": "AB",
+      "fase": "A",
+      "amp": 8.18,
+      "teste": 10,
+      "mm": 2.5,
+      "dv": 1.41
+    },
+    {
+      "id": "C09",
+      "nivel": "T",
+      "tipo": "T",
+      "uso": "Bancada da cozinha",
+      "pontos": [
+        [
+          0.16,
+          7.74
+        ],
+        [
+          0.16,
+          9.65
+        ],
+        [
+          1.12,
+          9.94
+        ],
+        [
+          3.48,
+          9.89
+        ],
+        [
+          3.8,
+          5.49
+        ]
+      ],
+      "reserva": false,
+      "perfil": "B",
+      "folha": 26,
+      "quadro": "QDG",
+      "va": 2000,
+      "m": 16,
+      "usoSim": [
+        0.1,
+        0.85,
+        0.2
+      ],
+      "par": "CA",
+      "fase": "C",
+      "amp": 9.09,
+      "teste": 10,
+      "mm": 2.5,
+      "dv": 1.19
+    },
+    {
+      "id": "C10",
+      "nivel": "T",
+      "tipo": "U",
+      "uso": "Cooktop a confirmar",
+      "pontos": [
+        [
+          2.0,
+          9.76
+        ]
+      ],
+      "reserva": true,
+      "perfil": "B",
+      "folha": 26,
+      "quadro": "QDG",
+      "va": 6500,
+      "m": 19,
+      "usoSim": [
+        0,
+        0,
+        0
+      ],
+      "par": "CA",
+      "fase": "C",
+      "amp": null,
+      "teste": null,
+      "mm": null,
+      "dv": null
+    },
+    {
+      "id": "C11",
+      "nivel": "T",
+      "tipo": "T",
+      "uso": "Lavanderia e apoio",
+      "pontos": [
+        [
+          -0.35,
+          0.43
+        ],
+        [
+          -0.35,
+          2.69
+        ],
+        [
+          -0.32,
+          4.51
+        ]
+      ],
+      "reserva": false,
+      "perfil": "B",
+      "folha": 26,
+      "quadro": "QDG",
+      "va": 1800,
+      "m": 25,
+      "usoSim": [
+        0.05,
+        0.5,
+        0
+      ],
+      "par": "BC",
+      "fase": "B",
+      "amp": 8.18,
+      "teste": 10,
+      "mm": 2.5,
+      "dv": 1.67
+    },
+    {
+      "id": "C12",
+      "nivel": "T",
+      "tipo": "T",
+      "uso": "Varanda gourmet",
+      "pontos": [
+        [
+          -3.66,
+          4.95
+        ],
+        [
+          -0.32,
+          5.84
+        ],
+        [
+          -0.38,
+          9.65
+        ],
+        [
+          -0.03,
+          18.85
+        ]
+      ],
+      "reserva": false,
+      "perfil": "B",
+      "folha": 26,
+      "quadro": "QDG",
+      "va": 1900,
+      "m": 24,
+      "usoSim": [
+        0.05,
+        0.5,
+        0
+      ],
+      "par": "BC",
+      "fase": "B",
+      "amp": 8.64,
+      "teste": 10,
+      "mm": 2.5,
+      "dv": 1.7
+    },
+    {
+      "id": "C13",
+      "nivel": "T",
+      "tipo": "U",
+      "uso": "Lavadora de roupas",
+      "pontos": [
+        [
+          -0.39,
+          1.57
+        ]
+      ],
+      "reserva": false,
+      "perfil": "B",
+      "folha": 26,
+      "quadro": "QDG",
+      "va": 1800,
+      "m": 22,
+      "usoSim": [
+        0,
+        1,
+        0
+      ],
+      "par": "CA",
+      "fase": "C",
+      "amp": 8.18,
+      "teste": 10,
+      "mm": 2.5,
+      "dv": 1.47
+    },
+    {
+      "id": "C14",
+      "nivel": "M",
+      "tipo": "L",
+      "uso": "Luz do mezanino",
+      "pontos": [
+        [
+          1.88,
+          1.88
+        ],
+        [
+          3.91,
+          0.81
+        ],
+        [
+          2.31,
+          4.93
+        ],
+        [
+          2.38,
+          7.99
+        ],
+        [
+          9.44,
+          3.1
+        ],
+        [
+          7.95,
+          6.83
+        ],
+        [
+          10.14,
+          6.75
+        ],
+        [
+          9.4,
+          8.69
+        ],
+        [
+          5.8,
+          6.46
+        ]
+      ],
+      "reserva": false,
+      "perfil": "B",
+      "folha": 27,
+      "quadro": "QDG",
+      "va": 1100,
+      "m": 26,
+      "usoSim": [
+        0.35,
+        0.55,
+        0.15
+      ],
+      "par": "AB",
+      "fase": "A",
+      "amp": 5.0,
+      "teste": 10,
+      "mm": 1.5,
+      "dv": 1.77
+    },
+    {
+      "id": "C15",
+      "nivel": "M",
+      "tipo": "T",
+      "uso": "Suíte e galeria",
+      "pontos": [
+        [
+          0.13,
+          7.0
+        ],
+        [
+          0.13,
+          9.32
+        ],
+        [
+          1.6,
+          6.3
+        ],
+        [
+          3.35,
+          6.29
+        ],
+        [
+          4.37,
+          7.5
+        ],
+        [
+          4.36,
+          4.43
+        ],
+        [
+          7.77,
+          7.84
+        ],
+        [
+          11.56,
+          7.85
+        ],
+        [
+          7.26,
+          9.14
+        ]
+      ],
+      "reserva": false,
+      "perfil": "A",
+      "folha": 27,
+      "quadro": "QDG",
+      "va": 900,
+      "m": 31,
+      "usoSim": [
+        0.25,
+        0.3,
+        0.15
+      ],
+      "par": "BC",
+      "fase": "B",
+      "amp": 4.09,
+      "teste": 10,
+      "mm": 2.5,
+      "dv": 1.04
+    },
+    {
+      "id": "C16",
+      "nivel": "M",
+      "tipo": "T",
+      "uso": "Lavatórios superiores",
+      "pontos": [
+        [
+          0.25,
+          3.39
+        ],
+        [
+          2.76,
+          3.38
+        ],
+        [
+          8.61,
+          6.91
+        ]
+      ],
+      "reserva": false,
+      "perfil": "B",
+      "folha": 27,
+      "quadro": "QDG",
+      "va": 1800,
+      "m": 23,
+      "usoSim": [
+        0.1,
+        0.1,
+        0
+      ],
+      "par": "CA",
+      "fase": "C",
+      "amp": 8.18,
+      "teste": 10,
+      "mm": 2.5,
+      "dv": 1.54
+    },
+    {
+      "id": "C17",
+      "nivel": "R",
+      "tipo": "U",
+      "uso": "E17 · tomada interna",
+      "pontos": [
+        [
+          6.135,
+          -0.54
+        ]
+      ],
+      "reserva": false,
+      "perfil": "C",
+      "folha": 24,
+      "quadro": "QDG",
+      "va": 2200,
+      "m": 24,
+      "usoSim": [
+        0,
+        0,
+        0
+      ],
+      "par": "CA",
+      "fase": "C",
+      "amp": 10.0,
+      "teste": 10,
+      "mm": 2.5,
+      "dv": 1.96
+    },
+    {
+      "id": "C18",
+      "nivel": "L",
+      "tipo": "B",
+      "uso": "B4 · pressão para H17",
+      "pontos": [
+        [
+          -6.59,
+          13.65
+        ]
+      ],
+      "reserva": false,
+      "perfil": "M",
+      "folha": 28,
+      "quadro": "QDG",
+      "va": 1000,
+      "m": 23,
+      "usoSim": [
+        0,
+        0,
+        0
+      ],
+      "par": "AB",
+      "fase": "A",
+      "amp": 4.55,
+      "teste": 10,
+      "mm": 2.5,
+      "dv": 0.86
+    },
+    {
+      "id": "C19",
+      "nivel": "L",
+      "tipo": "B",
+      "uso": "B1 · caixa superior",
+      "pontos": [
+        [
+          -6.2,
+          13.65
+        ]
+      ],
+      "reserva": false,
+      "perfil": "M",
+      "folha": 28,
+      "quadro": "QDG",
+      "va": 1200,
+      "m": 24,
+      "usoSim": [
+        0.25,
+        1,
+        0
+      ],
+      "par": "BC",
+      "fase": "B",
+      "amp": 5.45,
+      "teste": 10,
+      "mm": 2.5,
+      "dv": 1.07
+    },
+    {
+      "id": "C20",
+      "nivel": "L",
+      "tipo": "B",
+      "uso": "B2 · água de chuva",
+      "pontos": [
+        [
+          -2.4,
+          13.0
+        ]
+      ],
+      "reserva": false,
+      "perfil": "M",
+      "folha": 28,
+      "quadro": "QDG",
+      "va": 1000,
+      "m": 21,
+      "usoSim": [
+        0,
+        0.25,
+        0
+      ],
+      "par": "BC",
+      "fase": "B",
+      "amp": 4.55,
+      "teste": 10,
+      "mm": 2.5,
+      "dv": 0.78
+    },
+    {
+      "id": "C21",
+      "nivel": "L",
+      "tipo": "B",
+      "uso": "Q3 e B3 · emergência",
+      "pontos": [
+        [
+          -19.04,
+          29.64
+        ]
+      ],
+      "reserva": false,
+      "perfil": "E",
+      "folha": 28,
+      "quadro": "QDE",
+      "va": 1500,
+      "m": 54,
+      "usoSim": [
+        0,
+        0,
+        1
+      ],
+      "par": "BC",
+      "fase": "B",
+      "amp": 6.82,
+      "teste": 10,
+      "mm": 6,
+      "dv": 1.26
+    },
+    {
+      "id": "C22",
+      "nivel": "L",
+      "tipo": "L",
+      "uso": "Iluminação do caminho",
+      "pontos": [
+        [
+          5.63,
+          53.82
+        ],
+        [
+          11.67,
+          53.82
+        ],
+        [
+          5.89,
+          43.25
+        ],
+        [
+          5.89,
+          34.74
+        ],
+        [
+          5.89,
+          25.8
+        ],
+        [
+          -7.0,
+          39.7
+        ]
+      ],
+      "reserva": false,
+      "perfil": "B",
+      "folha": 28,
+      "quadro": "QDG",
+      "va": 600,
+      "m": 77,
+      "usoSim": [
+        1,
+        0.5,
+        1
+      ],
+      "par": "AB",
+      "fase": "A",
+      "amp": 2.73,
+      "teste": 10,
+      "mm": 2.5,
+      "dv": 1.72
+    },
+    {
+      "id": "C23",
+      "nivel": "L",
+      "tipo": "U",
+      "uso": "Portão e controle",
+      "pontos": [
+        [
+          10.89,
+          53.11
+        ]
+      ],
+      "reserva": false,
+      "perfil": "M",
+      "folha": 28,
+      "quadro": "QDG",
+      "va": 800,
+      "m": 62,
+      "usoSim": [
+        0,
+        0.2,
+        0.2
+      ],
+      "par": "CA",
+      "fase": "C",
+      "amp": 3.64,
+      "teste": 10,
+      "mm": 2.5,
+      "dv": 1.84
+    },
+    {
+      "id": "C24",
+      "nivel": "L",
+      "tipo": "B",
+      "uso": "Lago · apoio a estudar",
+      "pontos": [
+        [
+          -6.86,
+          -4.46
+        ]
+      ],
+      "reserva": true,
+      "perfil": "X",
+      "folha": 28,
+      "quadro": "QDG",
+      "va": 600,
+      "m": 36,
+      "usoSim": [
+        0,
+        0,
+        0
+      ],
+      "par": "AB",
+      "fase": "A",
+      "amp": null,
+      "teste": null,
+      "mm": null,
+      "dv": null
+    },
+    {
+      "id": "C25",
+      "nivel": "L",
+      "tipo": "B",
+      "uso": "Tilápias · aeração",
+      "pontos": [
+        [
+          20.41,
+          -12.45
+        ]
+      ],
+      "reserva": false,
+      "perfil": "X",
+      "folha": 28,
+      "quadro": "QDE",
+      "va": 200,
+      "m": 55,
+      "usoSim": [
+        1,
+        1,
+        1
+      ],
+      "par": "BC",
+      "fase": "B",
+      "amp": 0.91,
+      "teste": 10,
+      "mm": 2.5,
+      "dv": 0.41
+    },
+    {
+      "id": "C26",
+      "nivel": "L",
+      "tipo": "B",
+      "uso": "Praça · chafariz",
+      "pontos": [
+        [
+          -12.88,
+          36.1
+        ]
+      ],
+      "reserva": false,
+      "perfil": "X",
+      "folha": 28,
+      "quadro": "QDG",
+      "va": 300,
+      "m": 60,
+      "usoSim": [
+        0,
+        1,
+        0
+      ],
+      "par": "AB",
+      "fase": "A",
+      "amp": 1.36,
+      "teste": 10,
+      "mm": 2.5,
+      "dv": 0.67
+    },
+    {
+      "id": "C27",
+      "nivel": "R",
+      "tipo": "U",
+      "uso": "Boiler · apoio opcional",
+      "pontos": [
+        [
+          7.24,
+          0.62
+        ]
+      ],
+      "reserva": true,
+      "perfil": "B",
+      "folha": 24,
+      "quadro": "QDG",
+      "va": 3500,
+      "m": 25,
+      "usoSim": [
+        0,
+        0,
+        0
+      ],
+      "par": "AB",
+      "fase": "A",
+      "amp": null,
+      "teste": null,
+      "mm": null,
+      "dv": null
+    },
+    {
+      "id": "C28",
+      "nivel": "T",
+      "tipo": "U",
+      "uso": "Refrigerador",
+      "pontos": [
+        [
+          4.13,
+          9.73
+        ]
+      ],
+      "reserva": false,
+      "perfil": "B",
+      "folha": 26,
+      "quadro": "QDE",
+      "va": 600,
+      "m": 15,
+      "usoSim": [
+        0.5,
+        1,
+        0.5
+      ],
+      "par": "BC",
+      "fase": "B",
+      "amp": 2.73,
+      "teste": 10,
+      "mm": 2.5,
+      "dv": 0.33
+    },
+    {
+      "id": "C29",
+      "nivel": "T",
+      "tipo": "U",
+      "uso": "Forno a confirmar",
+      "pontos": [
+        [
+          2.91,
+          9.72
+        ]
+      ],
+      "reserva": true,
+      "perfil": "B",
+      "folha": 26,
+      "quadro": "QDG",
+      "va": 3000,
+      "m": 20,
+      "usoSim": [
+        0,
+        0,
+        0
+      ],
+      "par": "AB",
+      "fase": "A",
+      "amp": null,
+      "teste": null,
+      "mm": null,
+      "dv": null
+    },
+    {
+      "id": "C30",
+      "nivel": "M",
+      "tipo": "T",
+      "uso": "Sala de vídeo",
+      "pontos": [
+        [
+          7.96,
+          0.17
+        ],
+        [
+          10.22,
+          0.17
+        ],
+        [
+          11.53,
+          2.79
+        ],
+        [
+          11.53,
+          5.32
+        ],
+        [
+          7.25,
+          3.22
+        ]
+      ],
+      "reserva": false,
+      "perfil": "A",
+      "folha": 27,
+      "quadro": "QDG",
+      "va": 1500,
+      "m": 27,
+      "usoSim": [
+        0.1,
+        0.75,
+        0
+      ],
+      "par": "CA",
+      "fase": "C",
+      "amp": 6.82,
+      "teste": 10,
+      "mm": 2.5,
+      "dv": 1.51
+    },
+    {
+      "id": "C31",
+      "nivel": "L",
+      "tipo": "U",
+      "uso": "UE · multi-split",
+      "pontos": [
+        [
+          13.65,
+          2.2
+        ]
+      ],
+      "reserva": false,
+      "perfil": "A",
+      "folha": 28,
+      "quadro": "QDG",
+      "va": 5764,
+      "m": 22,
+      "usoSim": [
+        0.65,
+        1,
+        0
+      ],
+      "par": "AB",
+      "fase": "A",
+      "amp": 26.2,
+      "teste": 32,
+      "mm": 6,
+      "dv": 1.96
+    },
+    {
+      "id": "C32",
+      "nivel": "T",
+      "tipo": "L",
+      "uso": "Luz essencial",
+      "pontos": [
+        [
+          5.25,
+          8.05
+        ],
+        [
+          7.15,
+          15.7
+        ]
+      ],
+      "reserva": false,
+      "perfil": "B",
+      "folha": 26,
+      "quadro": "QDE",
+      "va": 160,
+      "m": 25,
+      "usoSim": [
+        0.5,
+        1,
+        0.5
+      ],
+      "par": "BC",
+      "fase": "B",
+      "amp": 0.73,
+      "teste": 10,
+      "mm": 1.5,
+      "dv": 0.25
+    },
+    {
+      "id": "C33",
+      "nivel": "S",
+      "tipo": "T",
+      "uso": "Rede e controle",
+      "pontos": [
+        [
+          4.4,
+          9.24
+        ]
+      ],
+      "reserva": false,
+      "perfil": "B",
+      "folha": 25,
+      "quadro": "QDE",
+      "va": 180,
+      "m": 12,
+      "usoSim": [
+        0.4,
+        0.4,
+        0.4
+      ],
+      "par": "BC",
+      "fase": "B",
+      "amp": 0.82,
+      "teste": 10,
+      "mm": 2.5,
+      "dv": 0.08
+    },
+    {
+      "id": "C34",
+      "nivel": "L",
+      "tipo": "U",
+      "uso": "Inversor do banco",
+      "pontos": [
+        [
+          15.8,
+          5.1
+        ]
+      ],
+      "reserva": false,
+      "perfil": "A",
+      "folha": 28,
+      "quadro": "QDG",
+      "va": 5000,
+      "m": 21,
+      "usoSim": [
+        0,
+        0,
+        0
+      ],
+      "par": "BC",
+      "fase": "B",
+      "amp": 22.73,
+      "teste": 25,
+      "mm": 10,
+      "dv": 0.98
+    },
+    {
+      "id": "C35",
+      "nivel": "T",
+      "tipo": "U",
+      "uso": "Salão · estudo à parte",
+      "pontos": [
+        [
+          7.96,
+          10.28
+        ]
+      ],
+      "reserva": true,
+      "perfil": "A",
+      "folha": 26,
+      "quadro": "QDG",
+      "va": 0,
+      "m": 32,
+      "usoSim": [
+        0,
+        0,
+        0
+      ],
+      "par": "CA",
+      "fase": "C",
+      "amp": null,
+      "teste": null,
+      "mm": null,
+      "dv": null
+    },
+    {
+      "id": "C36",
+      "nivel": "L",
+      "tipo": "L",
+      "uso": "Apoio aos animais",
+      "pontos": [
+        [
+          28.45,
+          -5.5
+        ],
+        [
+          33.12,
+          27.53
+        ]
+      ],
+      "reserva": true,
+      "perfil": "X",
+      "folha": 28,
+      "quadro": "QDG",
+      "va": 400,
+      "m": 65,
+      "usoSim": [
+        0,
+        0,
+        0
+      ],
+      "par": "AB",
+      "fase": "A",
+      "amp": null,
+      "teste": null,
+      "mm": null,
+      "dv": null
+    }
+  ],
+  "QDG": [
+    4.5,
+    7.48,
+    -1.42
+  ],
+  "QFV": [
+    11.85,
+    4.93,
+    1.43
+  ],
+  "medicao": [
+    18.3,
+    59.67
+  ],
+  "E17": [
+    6.135,
+    -0.6,
+    8.79
+  ],
+  "rota17": [
+    [
+      4.44,
+      7.48,
+      -1.42
+    ],
+    [
+      4.44,
+      7.48,
+      -0.39
+    ],
+    [
+      7.025,
+      7.48,
+      -0.39
+    ],
+    [
+      7.025,
+      2.43,
+      -0.39
+    ],
+    [
+      7.025,
+      2.43,
+      7.82
+    ],
+    [
+      7.025,
+      -0.54,
+      7.82
+    ],
+    [
+      6.135,
+      -0.54,
+      7.82
+    ],
+    [
+      6.135,
+      -0.54,
+      8.79
+    ]
+  ],
+  "comandos": {
+    "S": [
+      [
+        1.99,
+        9.97
+      ],
+      [
+        5.34,
+        9.82
+      ],
+      [
+        7.39,
+        5.08
+      ],
+      [
+        4.72,
+        4.33
+      ],
+      [
+        6.42,
+        10.58
+      ]
+    ],
+    "T": [
+      [
+        0.67,
+        1.61
+      ],
+      [
+        4.4,
+        4
+      ],
+      [
+        3.44,
+        6.91
+      ],
+      [
+        7.31,
+        3.24
+      ],
+      [
+        7.29,
+        5.62
+      ],
+      [
+        7.37,
+        8.05
+      ],
+      [
+        9.72,
+        8.09
+      ],
+      [
+        5.67,
+        3.9
+      ],
+      [
+        4.09,
+        17.01
+      ],
+      [
+        -0.35,
+        7.48
+      ]
+    ],
+    "M": [
+      [
+        4.35,
+        3.24
+      ],
+      [
+        4.35,
+        5.78
+      ],
+      [
+        4.33,
+        8.62
+      ],
+      [
+        7.38,
+        4.38
+      ],
+      [
+        7.31,
+        6.29
+      ],
+      [
+        10.81,
+        7.38
+      ],
+      [
+        5.8,
+        3.97
+      ]
+    ]
+  },
+  "QDE": [
+    4.5,
+    8.28,
+    -1.42
+  ],
+  "banco": {
+    "pos": [
+      15.8,
+      5.1,
+      0
+    ],
+    "modulos": 2,
+    "kWh": 5.12,
+    "janela": 0.8,
+    "rendimento": 0.9,
+    "inversor_kW": 5,
+    "cargas": [
+      [
+        "Luz essencial",
+        60
+      ],
+      [
+        "Internet e controle",
+        40
+      ],
+      [
+        "Geladeira média",
+        90
+      ],
+      [
+        "Aeração",
+        120
+      ]
+    ],
+    "B3_W": 1100,
+    "fracao": 0.25,
+    "util": 7.3728
+  },
+  "clima": {
+    "ue": [
+      13.65,
+      2.2,
+      0.13
+    ],
+    "modelo": "LG Z5UW48GFB1",
+    "nominal": 47800,
+    "maximo": 50000,
+    "limite": 72000,
+    "salas": [
+      {
+        "nome": "Quarto 1",
+        "dim": [
+          4.5,
+          3.25,
+          0,
+          0
+        ],
+        "area": 14.625,
+        "solar": 600,
+        "pessoas": 2,
+        "eletronicos": 0,
+        "btuh": 9375,
+        "forte": 12300,
+        "ev": 12000,
+        "pos": [
+          2.41,
+          5.075,
+          2.33
+        ],
+        "rota": [
+          [
+            13.65,
+            2.2,
+            0.6
+          ],
+          [
+            12.19,
+            2.2,
+            0.6
+          ],
+          [
+            12.19,
+            2.2,
+            2.33
+          ],
+          [
+            12.19,
+            5.075,
+            2.33
+          ],
+          [
+            2.41,
+            5.075,
+            2.33
+          ]
+        ],
+        "m": 15.85
+      },
+      {
+        "nome": "Quarto 2",
+        "dim": [
+          4.6,
+          4.3,
+          1.6,
+          3.31
+        ],
+        "area": 14.484,
+        "solar": 700,
+        "pessoas": 2,
+        "eletronicos": 0,
+        "btuh": 10739,
+        "forte": 12187,
+        "ev": 12000,
+        "pos": [
+          10.2,
+          4.175,
+          2.33
+        ],
+        "rota": [
+          [
+            13.65,
+            2.2,
+            0.6
+          ],
+          [
+            12.19,
+            2.2,
+            0.6
+          ],
+          [
+            12.19,
+            2.2,
+            2.33
+          ],
+          [
+            12.19,
+            4.175,
+            2.33
+          ],
+          [
+            10.2,
+            4.175,
+            2.33
+          ]
+        ],
+        "m": 7.16
+      },
+      {
+        "nome": "Suíte 3",
+        "dim": [
+          4.6,
+          3.3,
+          1.6,
+          2.25
+        ],
+        "area": 11.58,
+        "solar": 700,
+        "pessoas": 1,
+        "eletronicos": 1,
+        "btuh": 8706,
+        "forte": 9864,
+        "ev": 9000,
+        "pos": [
+          9.3,
+          4.575,
+          2.33
+        ],
+        "rota": [
+          [
+            13.65,
+            2.2,
+            0.6
+          ],
+          [
+            12.19,
+            2.2,
+            0.6
+          ],
+          [
+            12.19,
+            2.2,
+            2.33
+          ],
+          [
+            12.19,
+            4.575,
+            2.33
+          ],
+          [
+            9.3,
+            4.575,
+            2.33
+          ]
+        ],
+        "m": 8.46
+      },
+      {
+        "nome": "Suíte master",
+        "dim": [
+          4.5,
+          3.9,
+          0,
+          0
+        ],
+        "area": 17.55,
+        "solar": 600,
+        "pessoas": 2,
+        "eletronicos": 0,
+        "btuh": 11130,
+        "forte": 14640,
+        "ev": 12000,
+        "pos": [
+          2.38,
+          9.925,
+          5.33
+        ],
+        "rota": [
+          [
+            13.65,
+            2.2,
+            0.6
+          ],
+          [
+            12.19,
+            2.2,
+            0.6
+          ],
+          [
+            12.19,
+            2.2,
+            5.33
+          ],
+          [
+            12.19,
+            9.925,
+            5.33
+          ],
+          [
+            2.38,
+            9.925,
+            5.33
+          ]
+        ],
+        "m": 23.73
+      },
+      {
+        "nome": "Sala de vídeo",
+        "dim": [
+          4.6,
+          5.9,
+          0,
+          0
+        ],
+        "area": 27.14,
+        "solar": 700,
+        "pessoas": 4,
+        "eletronicos": 2,
+        "btuh": 21998,
+        "forte": 24712,
+        "ev": 24000,
+        "pos": [
+          9.83,
+          5.775,
+          5.33
+        ],
+        "rota": [
+          [
+            13.65,
+            2.2,
+            0.6
+          ],
+          [
+            12.19,
+            2.2,
+            0.6
+          ],
+          [
+            12.19,
+            2.2,
+            5.33
+          ],
+          [
+            12.19,
+            5.775,
+            5.33
+          ],
+          [
+            9.83,
+            5.775,
+            5.33
+          ]
+        ],
+        "m": 12.12
+      }
+    ]
+  },
+  "cenarios": [
+    {
+      "nome": "Noite nos quartos",
+      "va": 9274,
+      "grupos": [
+        5242,
+        3202,
+        830
+      ],
+      "i220": [
+        25.9,
+        33.6,
+        16.8
+      ],
+      "i380": [
+        23.8,
+        14.6,
+        3.8
+      ],
+      "monofasica": 42.2,
+      "recarga": 0
+    },
+    {
+      "nome": "Casa ocupada",
+      "va": 20786,
+      "grupos": [
+        7389,
+        7132,
+        6265
+      ],
+      "i220": [
+        53.8,
+        57.2,
+        52.8
+      ],
+      "i380": [
+        33.6,
+        32.4,
+        28.5
+      ],
+      "monofasica": 94.5,
+      "recarga": 0
+    },
+    {
+      "nome": "Chuva com rede",
+      "va": 5732,
+      "grupos": [
+        1035,
+        3897,
+        800
+      ],
+      "i220": [
+        7.2,
+        20.5,
+        19.8
+      ],
+      "i380": [
+        4.7,
+        17.7,
+        3.6
+      ],
+      "monofasica": 26.1,
+      "recarga": 0
+    },
+    {
+      "nome": "Manutenção na torre",
+      "va": 12474,
+      "grupos": [
+        6242,
+        3202,
+        3030
+      ],
+      "i220": [
+        37.2,
+        37.8,
+        24.5
+      ],
+      "i380": [
+        28.4,
+        14.6,
+        13.8
+      ],
+      "monofasica": 56.7,
+      "recarga": 0
+    },
+    {
+      "nome": "Soma das cargas",
+      "va": 40704,
+      "grupos": [
+        11764,
+        15440,
+        13500
+      ],
+      "i220": [
+        99.5,
+        107.4,
+        114.0
+      ],
+      "i380": [
+        53.5,
+        70.2,
+        61.4
+      ],
+      "monofasica": 185.0,
+      "recarga": 0
+    }
+  ],
+  "retorno": {
+    "amp": 12.0,
+    "teste": 16,
+    "mm": 10,
+    "dv": 0.52,
+    "m": 21,
+    "va": 2640
+  },
+  "futuro": 14000,
+  "qdeVA": 2640
+}

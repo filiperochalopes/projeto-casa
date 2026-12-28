@@ -177,4 +177,8 @@
 <path d="M11.631 19.549 L11.769 19.411" data-l="c" stroke="#79533e" stroke-width="0.016" fill="none" />
 <path d="M5.514 19.48 L11.786 19.48" data-l="c" stroke="#79533e" stroke-width="0.016" fill="none" />
 <text data-l="c" transform="translate(8.65 19.328) rotate(0)" y="0.0727" paint-order="stroke" stroke="#fffefa" stroke-width="0.0434" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.217" fill="#79533e">6,10</text>
+<path d="M4.305 7.07 L4.5 7.07 L4.5 7.89 L4.305 7.89 Z" data-l="eq" stroke="#162e3b" stroke-width="0.043" fill="#244e47" />
+<text data-l="eq" transform="translate(3.84 7.48) rotate(0)" y="0.075" paint-order="stroke" stroke="#fffefa" stroke-width="0.0448" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.224" fill="#162e3b">QDG</text>
+<path d="M4.305 8.055 L4.5 8.055 L4.5 8.505 L4.305 8.505 Z" data-l="eg" stroke="#077356" stroke-width="0.037" fill="#244e47" />
+<text data-l="eg" transform="translate(3.84 8.28) rotate(0)" y="0.075" paint-order="stroke" stroke="#fffefa" stroke-width="0.0448" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.224" fill="#077356">QDE</text>
 </svg>

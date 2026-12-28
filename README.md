@@ -4,17 +4,20 @@
 
 ![O lago visto dos fundos da casa, em estudo de iluminação com IA](Estudos/Web/Lago.jpg)
 
-## Revisão 17 · Torre e instalações elétricas
+## Revisão 18 · Climatização, quadros e baterias
 
-[**Consultar os circuitos**](https://filiperochalopes.github.io/projeto-casa/Abrir.html?v=17#eletrica) · [Torre](Plantas/24-Torre-Servico.svg) · [Unifilar](Plantas/29-Unifilar.svg) · [Quadro](Plantas/30-Circuitos.svg) · [Solar e emergência](Plantas/31-Solar-B3.svg) · [Planilha](CAD/Circuitos.csv)
+[**Simular o uso da casa**](https://filiperochalopes.github.io/projeto-casa/Abrir.html?v=18#clima) · [Interior da instalação](https://filiperochalopes.github.io/projeto-casa/Abrir.html?v=18#eletrica) · [Cargas](CAD/Circuitos.csv) · [R17](https://github.com/filiperochalopes/projeto-casa/tree/d84af3846a1bcceac030a1330c0a315b0fc41939)
 
-As folhas 24 a 31 incluem as plantas elétricas por nível, a implantação externa e a proposta de proteção com DPS, DR, disjuntores e aterramento. A [torneira H17 e a tomada E17](Perspectivas/F56.jpg) ficam no patamar da torre. Consulte o [QDG](Perspectivas/F57.jpg) e as cenas 33 a 35. B4 alimenta H17 a partir da reserva inferior potável, com proteção independente da tomada C17 e da drenagem C21. A [versão anterior](https://github.com/filiperochalopes/projeto-casa/tree/c0e29b34a06ed91dc7c92fe5838240e8aaed6b71) permanece no histórico.
+O [QDG e o QDE](Perspectivas/F57.jpg) ficam no subsolo. Abra a porta da torre para alcançar [E17](Perspectivas/S33.jpg). A [torneira externa](Perspectivas/F56.jpg) recebe a linha pressurizada da reserva potável. Para ver os trajetos, use as cenas 35 a 40 no Blender.
 
-**Estudo preliminar.** O dimensionamento e as condições de uso em área molhada exigem projeto executivo. Para os módulos, seguir o manual do fabricante e evitar jato de alta pressão.
+- [Torre](Plantas/24-Torre-Servico.svg) · [Unifilar](Plantas/29-Unifilar.svg) · [Quadro](Plantas/30-Circuitos.svg) · [Solar e emergência](Plantas/31-Solar-B3.svg)
+- [Climatização](Plantas/32-Climatizacao.svg) · [Cargas](Plantas/33-Cargas.svg) · [Demanda](Plantas/34-Demanda.svg) · [Baterias](Plantas/35-Banco.svg)
+
+**Estudo preliminar.** Os cinco ambientes demandam mais capacidade simultânea do que a condensadora de referência. O memorial inclui uma alternativa com o vídeo independente. Validar rede, simultaneidade, instalações, proteções, ambiente seco e equipamentos em projeto executivo.
 
 ## Revisão 16
 
-[**Percorrer a cobertura**](https://filiperochalopes.github.io/projeto-casa/Abrir.html?v=17#telhado) · [Planta 05](Plantas/05-Cobertura.svg) · [Elevação 11](Plantas/11-Acesso.svg) · [Detalhe 23](Plantas/23-Passarela.svg)
+[**Percorrer a cobertura**](https://filiperochalopes.github.io/projeto-casa/Abrir.html?v=18#telhado) · [Planta 05](Plantas/05-Cobertura.svg) · [Elevação 11](Plantas/11-Acesso.svg) · [Detalhe 23](Plantas/23-Passarela.svg)
 
 O patamar da [R15](https://github.com/filiperochalopes/projeto-casa/tree/da12282f809f3d3773d77910b5f464adcd0c65e7) terminava em um guarda-corpo. Na R16, passa de **2,94 para 5,50 m de comprimento**, com os mesmos 1,49 m de profundidade. A porta da caixa permanece independente. Um portão de correr dá para uma passarela com três travessas. A proteção contra quedas, os apoios, a retirada de módulos e os recuos do campo solar dependem de projeto executivo.
 
@@ -24,7 +27,7 @@ Confira as vistas [F54](Perspectivas/F54.jpg) e [F55](Perspectivas/F55.jpg) e as
 
 [**Jardim de chuva e simulador**](https://filiperochalopes.github.io/projeto-casa/Abrir.html#chuva) · [Planta 19](Plantas/19-Jardim-Chuva.svg) · [Cortes 20](Plantas/20-Cortes-Chuva.svg)
 
-[**Drenagem de reserva**](https://filiperochalopes.github.io/projeto-casa/Abrir.html?v=17#reserva) · [Planta 21](Plantas/21-Rua-Norte.svg) · [Corte 22](Plantas/22-Bomba-B3.svg)
+[**Drenagem de reserva**](https://filiperochalopes.github.io/projeto-casa/Abrir.html?v=18#reserva) · [Planta 21](Plantas/21-Rua-Norte.svg) · [Corte 22](Plantas/22-Bomba-B3.svg)
 
 A primeira grelha escoa por gravidade. Uma segunda grelha alimenta o poço da bomba B3. O painel fica no pomar. Confira F53 e as cenas 29 e 30. **As duas linhas terminam dentro do lote.** Topografia, autorização, capacidade de descarga, alimentação auxiliar, contenção de contingência e dimensionamento ainda estão em estudo. A [R14](https://github.com/filiperochalopes/projeto-casa/tree/14b252bb65dd456c87cf3b50c7b7745c5d04f419) preserva a versão anterior.
 

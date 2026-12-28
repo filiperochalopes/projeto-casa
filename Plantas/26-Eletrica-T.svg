@@ -271,13 +271,10 @@
 <text data-l="t" transform="translate(2.31 12.31) rotate(0)" y="0.0714" paint-order="stroke" stroke="#fffefa" stroke-width="0.0426" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.213" fill="#1c3936">JANTAR</text>
 <text data-l="t" transform="translate(9.5 12.4) rotate(0)" y="0.0714" paint-order="stroke" stroke="#fffefa" stroke-width="0.0426" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.213" fill="#1c3936">ESTAR</text>
 <text data-l="t" transform="translate(5.85 12.41) rotate(0)" y="0.0714" paint-order="stroke" stroke="#fffefa" stroke-width="0.0426" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.213" fill="#1c3936">SALÃO</text>
-<path d="M4.74 6.12 L7.025 6.12 L7.025 2.43" data-l="eu" stroke="#84489c" stroke-width="0.034" fill="none" stroke-dasharray="0.099 0.061" />
-<path d="M4.65 5.6 L4.87 5.6 L4.87 6.64 L4.65 6.64 Z" data-l="eq" stroke="#162e3b" stroke-width="0.043" fill="#365066" />
-<text data-l="eq" transform="translate(5.23 6.47) rotate(0)" y="0.06" paint-order="stroke" stroke="#fffefa" stroke-width="0.0358" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.179" fill="#162e3b">QDG</text>
 <path d="M11.85 4.33 L12.17 4.33 L12.17 5.53 L11.85 5.53 Z" data-l="eq" stroke="#162e3b" stroke-width="0.043" fill="#365066" />
 <text data-l="eq" transform="translate(12.61 4.93) rotate(-90)" y="0.066" paint-order="stroke" stroke="#fffefa" stroke-width="0.0394" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.197" fill="#162e3b">INV / QFV</text>
-<path d="M4.75 5.82 L4.75 5.49 L11.97 5.49 L11.97 4.92" data-l="ef" stroke="#9e4b2a" stroke-width="0.04" fill="none" stroke-dasharray="0.099 0.061" />
-<text data-l="ef" transform="translate(8.3 5.49) rotate(0)" y="0.0623" paint-order="stroke" stroke="#fffefa" stroke-width="0.0372" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.186" fill="#9e4b2a">FV  /  CA</text>
+<path d="M11.97 4.92 L11.97 5.49 L7.025 5.49" data-l="ef" stroke="#9e4b2a" stroke-width="0.04" fill="none" stroke-dasharray="0.099 0.061" />
+<text data-l="ef" transform="translate(8.32 5.49) rotate(0)" y="0.061" paint-order="stroke" stroke="#fffefa" stroke-width="0.0364" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.182" fill="#9e4b2a">CA AO SUBSOLO</text>
 <text data-l="t" transform="translate(2.21 18.96) rotate(0)" y="0.0653" paint-order="stroke" stroke="#fffefa" stroke-width="0.039" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.195" fill="#1c3936">VARANDA</text>
 <circle cx="7.025" cy="2.43" r="0.16" data-l="eu" stroke="#84489c" stroke-width="0.034" fill="#fffefa" />
 <text data-l="eu" transform="translate(7.71 2.43) rotate(0)" y="0.066" paint-order="stroke" stroke="#fffefa" stroke-width="0.0394" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.197" fill="#84489c">C17</text>
@@ -400,12 +397,10 @@
 <text data-l="eu" transform="translate(4.13 9.73) rotate(0)" y="0.057"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.17" fill="#84489c">28</text>
 <path d="M2.651 9.72 L2.91 9.452 L3.169 9.72 L2.91 9.988 Z" data-l="eb" stroke="#84613e" stroke-width="0.031" fill="#fffefa" stroke-dasharray="0.099 0.061" />
 <text data-l="eb" transform="translate(2.91 9.72) rotate(0)" y="0.057"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.17" fill="#84613e">29</text>
-<path d="M3.561 2.09 L3.82 1.822 L4.079 2.09 L3.82 2.358 Z" data-l="eb" stroke="#84613e" stroke-width="0.031" fill="#fffefa" stroke-dasharray="0.099 0.061" />
-<text data-l="eb" transform="translate(3.82 2.09) rotate(0)" y="0.057"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.17" fill="#84613e">31</text>
-<path d="M10.951 4.14 L11.21 3.872 L11.469 4.14 L11.21 4.408 Z" data-l="eb" stroke="#84613e" stroke-width="0.031" fill="#fffefa" stroke-dasharray="0.099 0.061" />
-<text data-l="eb" transform="translate(11.21 4.14) rotate(0)" y="0.057"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.17" fill="#84613e">32</text>
-<path d="M10.901 4.61 L11.16 4.342 L11.419 4.61 L11.16 4.878 Z" data-l="eb" stroke="#84613e" stroke-width="0.031" fill="#fffefa" stroke-dasharray="0.099 0.061" />
-<text data-l="eb" transform="translate(11.16 4.61) rotate(0)" y="0.057"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.17" fill="#84613e">33</text>
+<circle cx="5.25" cy="8.05" r="0.203" data-l="el" stroke="#aa580c" stroke-width="0.032" fill="#fff1d9" />
+<text data-l="el" transform="translate(5.25 8.05) rotate(0)" y="0.057"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.17" fill="#aa580c">32</text>
+<circle cx="7.15" cy="15.7" r="0.203" data-l="el" stroke="#aa580c" stroke-width="0.032" fill="#fff1d9" />
+<text data-l="el" transform="translate(7.15 15.7) rotate(0)" y="0.057"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.17" fill="#aa580c">32</text>
 <path d="M7.701 10.28 L7.96 10.012 L8.219 10.28 L7.96 10.548 Z" data-l="eb" stroke="#84613e" stroke-width="0.031" fill="#fffefa" stroke-dasharray="0.099 0.061" />
 <text data-l="eb" transform="translate(7.96 10.28) rotate(0)" y="0.057"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.17" fill="#84613e">35</text>
 <circle cx="0.67" cy="1.61" r="0.139" data-l="es" stroke="#496551" stroke-width="0.031" fill="#deecdf" />
@@ -463,34 +458,28 @@
 <text data-l="eu" transform="translate(14.683 9.18) rotate(0)" y="0.072"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.215" fill="#84489c">C29</text>
 <text data-l="t" transform="translate(17.917 9.18) rotate(0)" y="0.072"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.215" fill="#1c3936">Forno a confirmar</text>
 <path d="M14.1 9.574 L20.95 9.574 L20.95 10.174 L14.1 10.174 Z" data-l="base" stroke="#bdb7a7" stroke-width="0.015" fill="#fffefa" />
-<text data-l="eu" transform="translate(14.683 9.874) rotate(0)" y="0.072"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.215" fill="#84489c">C31</text>
-<text data-l="t" transform="translate(17.917 9.874) rotate(0)" y="0.072"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.215" fill="#1c3936">Climatização Q1</text>
+<text data-l="t" transform="translate(14.683 9.874) rotate(0)" y="0.072"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.215" fill="#1c3936">C32</text>
+<text data-l="t" transform="translate(17.917 9.874) rotate(0)" y="0.072"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.215" fill="#1c3936">Luz essencial</text>
 <path d="M14.1 10.268 L20.95 10.268 L20.95 10.868 L14.1 10.868 Z" data-l="base" stroke="#bdb7a7" stroke-width="0.015" fill="#f4f0e8" />
-<text data-l="eu" transform="translate(14.683 10.568) rotate(0)" y="0.072"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.215" fill="#84489c">C32</text>
-<text data-l="t" transform="translate(17.917 10.568) rotate(0)" y="0.072"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.215" fill="#1c3936">Climatização Q2</text>
-<path d="M14.1 10.962 L20.95 10.962 L20.95 11.562 L14.1 11.562 Z" data-l="base" stroke="#bdb7a7" stroke-width="0.015" fill="#fffefa" />
-<text data-l="eu" transform="translate(14.683 11.262) rotate(0)" y="0.072"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.215" fill="#84489c">C33</text>
-<text data-l="t" transform="translate(17.917 11.262) rotate(0)" y="0.072"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.215" fill="#1c3936">Climatização Q3</text>
-<path d="M14.1 11.656 L20.95 11.656 L20.95 12.256 L14.1 12.256 Z" data-l="base" stroke="#bdb7a7" stroke-width="0.015" fill="#f4f0e8" />
-<text data-l="eu" transform="translate(14.683 11.956) rotate(0)" y="0.072"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.215" fill="#84489c">C35</text>
-<text data-l="t" transform="translate(17.917 11.956) rotate(0)" y="0.072"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.215" fill="#1c3936">Climatização do salão</text>
-<circle cx="14.55" cy="13.25" r="0.203" data-l="el" stroke="#aa580c" stroke-width="0.032" fill="#fff1d9" />
-<text data-l="el" transform="translate(14.55 13.25) rotate(0)" y="0.057"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.17" fill="#aa580c">00</text>
-<text data-l="a" transform="translate(16.07 13.25) rotate(0)" y="0.0673" paint-order="stroke" stroke="#fffefa" stroke-width="0.0402" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.201" fill="#7a4d37">Luz</text>
-<circle cx="17.73" cy="13.25" r="0.139" data-l="es" stroke="#496551" stroke-width="0.031" fill="#deecdf" />
-<text data-l="es" transform="translate(17.73 13.25) rotate(0)" y="0.057"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.17" fill="#496551">S</text>
-<text data-l="a" transform="translate(19.25 13.25) rotate(0)" y="0.0673" paint-order="stroke" stroke="#fffefa" stroke-width="0.0402" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.201" fill="#7a4d37">Comando</text>
-<path d="M14.273 14.223 L14.827 14.223 L14.55 13.737 Z" data-l="et" stroke="#175885" stroke-width="0.032" fill="#fffefa" />
-<text data-l="et" transform="translate(14.55 14.094) rotate(0)" y="0.0486"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.145" fill="#175885">00</text>
-<text data-l="a" transform="translate(16.07 14.04) rotate(0)" y="0.0673" paint-order="stroke" stroke="#fffefa" stroke-width="0.0402" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.201" fill="#7a4d37">Tomada</text>
-<path d="M17.533 13.859 L17.927 13.859 L17.927 14.221 L17.533 14.221 Z" data-l="eu" stroke="#84489c" stroke-width="0.034" fill="#f1e8f6" />
-<text data-l="eu" transform="translate(17.73 14.04) rotate(0)" y="0.057"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.17" fill="#84489c">00</text>
-<text data-l="a" transform="translate(19.25 14.04) rotate(0)" y="0.0673" paint-order="stroke" stroke="#fffefa" stroke-width="0.0402" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.201" fill="#7a4d37">Uso específico</text>
-<path d="M14.291 14.83 L14.55 14.562 L14.809 14.83 L14.55 15.098 Z" data-l="eb" stroke="#84613e" stroke-width="0.031" fill="#fffefa" stroke-dasharray="0.099 0.061" />
-<text data-l="eb" transform="translate(14.55 14.83) rotate(0)" y="0.057"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.17" fill="#84613e">00</text>
-<text data-l="a" transform="translate(16.07 14.83) rotate(0)" y="0.0673" paint-order="stroke" stroke="#fffefa" stroke-width="0.0402" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.201" fill="#7a4d37">Previsão</text>
-<circle cx="17.73" cy="14.83" r="0.216" data-l="ef" stroke="#9e4b2a" stroke-width="0.04" fill="#fde9dc" />
-<text data-l="ef" transform="translate(17.73 14.83) rotate(0)" y="0.057"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.17" fill="#9e4b2a">00</text>
-<text data-l="a" transform="translate(19.25 14.83) rotate(0)" y="0.0673" paint-order="stroke" stroke="#fffefa" stroke-width="0.0402" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.201" fill="#7a4d37">Bomba</text>
-<text data-l="t" transform="translate(17.5 15.73) rotate(0)" y="0.0677" paint-order="stroke" stroke="#fffefa" stroke-width="0.0404" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.202" fill="#1c3936">NÚMERO NO SÍMBOLO   =   CIRCUITO</text>
+<text data-l="eu" transform="translate(14.683 10.568) rotate(0)" y="0.072"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.215" fill="#84489c">C35</text>
+<text data-l="t" transform="translate(17.917 10.568) rotate(0)" y="0.072"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.215" fill="#1c3936">Salão · estudo à parte</text>
+<circle cx="14.55" cy="11.862" r="0.203" data-l="el" stroke="#aa580c" stroke-width="0.032" fill="#fff1d9" />
+<text data-l="el" transform="translate(14.55 11.862) rotate(0)" y="0.057"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.17" fill="#aa580c">00</text>
+<text data-l="a" transform="translate(16.07 11.862) rotate(0)" y="0.0673" paint-order="stroke" stroke="#fffefa" stroke-width="0.0402" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.201" fill="#7a4d37">Luz</text>
+<circle cx="17.73" cy="11.862" r="0.139" data-l="es" stroke="#496551" stroke-width="0.031" fill="#deecdf" />
+<text data-l="es" transform="translate(17.73 11.862) rotate(0)" y="0.057"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.17" fill="#496551">S</text>
+<text data-l="a" transform="translate(19.25 11.862) rotate(0)" y="0.0673" paint-order="stroke" stroke="#fffefa" stroke-width="0.0402" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.201" fill="#7a4d37">Comando</text>
+<path d="M14.273 12.835 L14.827 12.835 L14.55 12.349 Z" data-l="et" stroke="#175885" stroke-width="0.032" fill="#fffefa" />
+<text data-l="et" transform="translate(14.55 12.706) rotate(0)" y="0.0486"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.145" fill="#175885">00</text>
+<text data-l="a" transform="translate(16.07 12.652) rotate(0)" y="0.0673" paint-order="stroke" stroke="#fffefa" stroke-width="0.0402" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.201" fill="#7a4d37">Tomada</text>
+<path d="M17.533 12.471 L17.927 12.471 L17.927 12.833 L17.533 12.833 Z" data-l="eu" stroke="#84489c" stroke-width="0.034" fill="#f1e8f6" />
+<text data-l="eu" transform="translate(17.73 12.652) rotate(0)" y="0.057"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.17" fill="#84489c">00</text>
+<text data-l="a" transform="translate(19.25 12.652) rotate(0)" y="0.0673" paint-order="stroke" stroke="#fffefa" stroke-width="0.0402" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.201" fill="#7a4d37">Uso específico</text>
+<path d="M14.291 13.442 L14.55 13.174 L14.809 13.442 L14.55 13.71 Z" data-l="eb" stroke="#84613e" stroke-width="0.031" fill="#fffefa" stroke-dasharray="0.099 0.061" />
+<text data-l="eb" transform="translate(14.55 13.442) rotate(0)" y="0.057"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.17" fill="#84613e">00</text>
+<text data-l="a" transform="translate(16.07 13.442) rotate(0)" y="0.0673" paint-order="stroke" stroke="#fffefa" stroke-width="0.0402" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.201" fill="#7a4d37">Previsão</text>
+<circle cx="17.73" cy="13.442" r="0.216" data-l="ef" stroke="#9e4b2a" stroke-width="0.04" fill="#fde9dc" />
+<text data-l="ef" transform="translate(17.73 13.442) rotate(0)" y="0.057"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.17" fill="#9e4b2a">00</text>
+<text data-l="a" transform="translate(19.25 13.442) rotate(0)" y="0.0673" paint-order="stroke" stroke="#fffefa" stroke-width="0.0402" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.201" fill="#7a4d37">Bomba</text>
+<text data-l="t" transform="translate(17.5 14.342) rotate(0)" y="0.0677" paint-order="stroke" stroke="#fffefa" stroke-width="0.0404" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.202" fill="#1c3936">NÚMERO NO SÍMBOLO   =   CIRCUITO</text>
 </svg>

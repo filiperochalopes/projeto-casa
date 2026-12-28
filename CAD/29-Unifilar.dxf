@@ -2369,7 +2369,7 @@ E-QUADROS
 40
 167.388
 1
-E17   /   uso externo
+E17   /   interior
 50
 0
 7
@@ -2463,7 +2463,7 @@ A-AMBIENTES
 40
 209.612
 1
-Corte local + PE
+PE + tampa
 50
 0
 7
@@ -2491,7 +2491,7 @@ E-COMANDO
 40
 167.388
 1
-Abrigo e trava
+Seccionar no QDG
 50
 0
 7
@@ -3025,7 +3025,7 @@ E-QUADROS
 40
 180.206
 1
-C21
+C34
 50
 0
 7
@@ -3241,7 +3241,7 @@ A-AMBIENTES
 40
 209.612
 1
-EMERGENCIA
+BANCO  /  QDE
 50
 0
 7
@@ -3269,7 +3269,7 @@ E-QUADROS
 40
 167.388
 1
-Transferencia  /  Q3
+Inversor e transferencia
 50
 0
 7
@@ -3363,7 +3363,7 @@ A-AMBIENTES
 40
 209.612
 1
-B3 e alarme
+21 / 25 / 28 / 32 / 33
 50
 0
 7
@@ -3391,7 +3391,7 @@ E-COMANDO
 40
 167.388
 1
-Ver folha 31
+Ver 31 e 35
 50
 0
 7
@@ -3475,7 +3475,7 @@ E-QUADROS
 40
 180.206
 1
-C22    26  +  36
+C22  24 / 26 / 36
 50
 0
 7
@@ -3925,7 +3925,7 @@ E-QUADROS
 40
 180.206
 1
-C27    35
+C27 / 29  31 / 35
 50
 0
 7
@@ -4169,7 +4169,7 @@ E-QUADROS
 40
 167.388
 1
-Apoio e reservas
+Ar, apoio e reservas
 50
 0
 7
@@ -4291,7 +4291,7 @@ E-COMANDO
 40
 167.388
 1
-Validar equipamentos
+Confirmar modelos
 50
 0
 7

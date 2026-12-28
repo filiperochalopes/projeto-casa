@@ -105,7 +105,7 @@
 <path d="M0.2 17.333 L13.6 17.333 L13.6 18.289 L0.2 18.289 Z" data-l="base" stroke="#bdb7a7" stroke-width="0.015" fill="#f2f6f2" />
 <text data-l="t" transform="translate(1.2 17.811) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.25" fill="#1c3936">C17</text>
 <text data-l="eq" transform="translate(2.57 17.811) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.25" fill="#162e3b">24</text>
-<text data-l="t" transform="translate(6.92 17.811) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.25" fill="#1c3936">E17 · tomada da torre</text>
+<text data-l="t" transform="translate(6.92 17.811) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.25" fill="#1c3936">E17 · tomada interna</text>
 <text data-l="eq" transform="translate(10.73 17.811) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.25" fill="#162e3b">1</text>
 <text data-l="eq" transform="translate(12.396 17.811) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.25" fill="#162e3b">C</text>
 <path d="M0.2 18.289 L13.6 18.289 L13.6 19.245 L0.2 19.245 Z" data-l="base" stroke="#bdb7a7" stroke-width="0.015" fill="#fffefa" />
@@ -193,34 +193,34 @@
 <text data-l="t" transform="translate(20.96 13.031) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.25" fill="#1c3936">Sala de vídeo</text>
 <text data-l="eq" transform="translate(24.77 13.031) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.25" fill="#162e3b">5</text>
 <text data-l="eq" transform="translate(26.436 13.031) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.25" fill="#162e3b">A</text>
-<path d="M14.24 13.509 L27.64 13.509 L27.64 14.465 L14.24 14.465 Z" data-l="base" stroke="#bdb7a7" stroke-width="0.015" fill="#f9eddd" />
+<path d="M14.24 13.509 L27.64 13.509 L27.64 14.465 L14.24 14.465 Z" data-l="base" stroke="#bdb7a7" stroke-width="0.015" fill="#f2f6f2" />
 <text data-l="t" transform="translate(15.24 13.987) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.25" fill="#1c3936">C31</text>
-<text data-l="eb" transform="translate(16.61 13.987) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.25" fill="#84613e">26</text>
-<text data-l="t" transform="translate(20.96 13.987) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.25" fill="#1c3936">Climatização Q1</text>
-<text data-l="eb" transform="translate(24.77 13.987) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.25" fill="#84613e">1</text>
-<text data-l="eb" transform="translate(26.436 13.987) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.25" fill="#84613e">A</text>
-<path d="M14.24 14.465 L27.64 14.465 L27.64 15.421 L14.24 15.421 Z" data-l="base" stroke="#bdb7a7" stroke-width="0.015" fill="#f9eddd" />
+<text data-l="eq" transform="translate(16.61 13.987) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.25" fill="#162e3b">28</text>
+<text data-l="t" transform="translate(20.96 13.987) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.25" fill="#1c3936">UE · multi-split</text>
+<text data-l="eq" transform="translate(24.77 13.987) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.25" fill="#162e3b">1</text>
+<text data-l="eq" transform="translate(26.436 13.987) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.25" fill="#162e3b">A</text>
+<path d="M14.24 14.465 L27.64 14.465 L27.64 15.421 L14.24 15.421 Z" data-l="base" stroke="#bdb7a7" stroke-width="0.015" fill="#fffefa" />
 <text data-l="t" transform="translate(15.24 14.943) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.25" fill="#1c3936">C32</text>
-<text data-l="eb" transform="translate(16.61 14.943) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.25" fill="#84613e">26</text>
-<text data-l="t" transform="translate(20.96 14.943) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.25" fill="#1c3936">Climatização Q2</text>
-<text data-l="eb" transform="translate(24.77 14.943) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.25" fill="#84613e">1</text>
-<text data-l="eb" transform="translate(26.436 14.943) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.25" fill="#84613e">A</text>
-<path d="M14.24 15.421 L27.64 15.421 L27.64 16.377 L14.24 16.377 Z" data-l="base" stroke="#bdb7a7" stroke-width="0.015" fill="#f9eddd" />
+<text data-l="eq" transform="translate(16.61 14.943) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.25" fill="#162e3b">26</text>
+<text data-l="t" transform="translate(20.96 14.943) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.25" fill="#1c3936">Luz essencial</text>
+<text data-l="eq" transform="translate(24.77 14.943) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.25" fill="#162e3b">2</text>
+<text data-l="eq" transform="translate(26.436 14.943) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.25" fill="#162e3b">B</text>
+<path d="M14.24 15.421 L27.64 15.421 L27.64 16.377 L14.24 16.377 Z" data-l="base" stroke="#bdb7a7" stroke-width="0.015" fill="#f2f6f2" />
 <text data-l="t" transform="translate(15.24 15.899) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.25" fill="#1c3936">C33</text>
-<text data-l="eb" transform="translate(16.61 15.899) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.25" fill="#84613e">26</text>
-<text data-l="t" transform="translate(20.96 15.899) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.25" fill="#1c3936">Climatização Q3</text>
-<text data-l="eb" transform="translate(24.77 15.899) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.25" fill="#84613e">1</text>
-<text data-l="eb" transform="translate(26.436 15.899) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.25" fill="#84613e">A</text>
-<path d="M14.24 16.377 L27.64 16.377 L27.64 17.333 L14.24 17.333 Z" data-l="base" stroke="#bdb7a7" stroke-width="0.015" fill="#f9eddd" />
+<text data-l="eq" transform="translate(16.61 15.899) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.25" fill="#162e3b">25</text>
+<text data-l="t" transform="translate(20.96 15.899) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.25" fill="#1c3936">Rede e controle</text>
+<text data-l="eq" transform="translate(24.77 15.899) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.25" fill="#162e3b">1</text>
+<text data-l="eq" transform="translate(26.436 15.899) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.25" fill="#162e3b">B</text>
+<path d="M14.24 16.377 L27.64 16.377 L27.64 17.333 L14.24 17.333 Z" data-l="base" stroke="#bdb7a7" stroke-width="0.015" fill="#fffefa" />
 <text data-l="t" transform="translate(15.24 16.855) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.25" fill="#1c3936">C34</text>
-<text data-l="eb" transform="translate(16.61 16.855) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.25" fill="#84613e">27</text>
-<text data-l="t" transform="translate(20.96 16.855) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.25" fill="#1c3936">Climatização master</text>
-<text data-l="eb" transform="translate(24.77 16.855) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.25" fill="#84613e">1</text>
-<text data-l="eb" transform="translate(26.436 16.855) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.25" fill="#84613e">A</text>
+<text data-l="eq" transform="translate(16.61 16.855) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.25" fill="#162e3b">28</text>
+<text data-l="t" transform="translate(20.96 16.855) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.25" fill="#1c3936">Inversor do banco</text>
+<text data-l="eq" transform="translate(24.77 16.855) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.25" fill="#162e3b">1</text>
+<text data-l="eq" transform="translate(26.436 16.855) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.25" fill="#162e3b">A</text>
 <path d="M14.24 17.333 L27.64 17.333 L27.64 18.289 L14.24 18.289 Z" data-l="base" stroke="#bdb7a7" stroke-width="0.015" fill="#f9eddd" />
 <text data-l="t" transform="translate(15.24 17.811) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.25" fill="#1c3936">C35</text>
 <text data-l="eb" transform="translate(16.61 17.811) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.25" fill="#84613e">26</text>
-<text data-l="t" transform="translate(20.96 17.811) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.25" fill="#1c3936">Climatização do salão</text>
+<text data-l="t" transform="translate(20.96 17.811) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.25" fill="#1c3936">Salão · estudo à parte</text>
 <text data-l="eb" transform="translate(24.77 17.811) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.25" fill="#84613e">1</text>
 <text data-l="eb" transform="translate(26.436 17.811) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.25" fill="#84613e">A</text>
 <path d="M14.24 18.289 L27.64 18.289 L27.64 19.245 L14.24 19.245 Z" data-l="base" stroke="#bdb7a7" stroke-width="0.015" fill="#f9eddd" />
@@ -231,5 +231,5 @@
 <text data-l="eb" transform="translate(26.436 18.767) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.25" fill="#84613e">X</text>
 <text data-l="t" transform="translate(13.92 20.015) rotate(0)" y="0.0811" paint-order="stroke" stroke="#fffefa" stroke-width="0.0484" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.242" fill="#1c3936">Fundo ocre   /   Equipamento ou reserva a confirmar. PTS conta símbolos em planta. Não equivale a tomadas mínimas ou módulos DIN.</text>
 <text data-l="a" transform="translate(13.92 20.675) rotate(0)" y="0.0811" paint-order="stroke" stroke="#fffefa" stroke-width="0.0484" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.242" fill="#7a4d37">C27 fica na torre, junto ao boiler. EX1 e EX2 entram no levantamento de C05 e C14. C17 e B4 têm proteções independentes.</text>
-<text data-l="a" transform="translate(13.92 21.335) rotate(0)" y="0.0811" paint-order="stroke" stroke="#fffefa" stroke-width="0.0484" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.242" fill="#7a4d37">Demanda, fatores de simultaneidade, fases, potência em VA, corrente, seção e disjuntor aguardam levantamento e cálculo.</text>
+<text data-l="a" transform="translate(13.92 21.335) rotate(0)" y="0.0811" paint-order="stroke" stroke="#fffefa" stroke-width="0.0484" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.242" fill="#7a4d37">C34 atende ao inversor. No QDE ficam C21, C25, C28, C32 e C33. Ver hipóteses de demanda nas folhas 33 a 35.</text>
 </svg>

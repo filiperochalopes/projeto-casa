@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-0.15 -0.45 28.3 22.9" role="img" aria-label="Reserva   /   cargas essenciais" stroke-linejoin="round" stroke-linecap="round">
+<text data-l="a" transform="translate(4.15 0.453) rotate(0)" y="0.1132" paint-order="stroke" stroke="#fffefa" stroke-width="0.0676" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.338" fill="#7a4d37">01    /    ALIMENTAÇÃO DO QDE</text>
+<path d="M3.09 2.34 L25.04 2.34" data-l="eq" stroke="#162e3b" stroke-width="0.043" fill="none" />
+<path d="M10.14 2.34 L10.14 6.113" data-l="eu" stroke="#84489c" stroke-width="0.034" fill="none" />
+<path d="M3.09 6.113 L10.14 6.113" data-l="eu" stroke="#84489c" stroke-width="0.034" fill="none" />
+<path d="M0.4 1.5 L5.78 1.5 L5.78 3.18 L0.4 3.18 Z" data-l="eq" stroke="#162e3b" stroke-width="0.043" fill="#e6eee9" />
+<text data-l="eq" transform="translate(3.09 2.157) rotate(0)" y="0.0928"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.277" fill="#162e3b">QDG   /   C34</text>
+<text data-l="eq" transform="translate(3.09 2.631) rotate(0)" y="0.0707"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.211" fill="#162e3b">entrada e proteção CA</text>
+<path d="M7.195 1.5 L13.085 1.5 L13.085 3.18 L7.195 3.18 Z" data-l="eq" stroke="#162e3b" stroke-width="0.043" fill="#e6eee9" />
+<text data-l="eq" transform="translate(10.14 2.157) rotate(0)" y="0.0928"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.277" fill="#162e3b">INVERSOR   /   5 kW*</text>
+<text data-l="eq" transform="translate(10.14 2.631) rotate(0)" y="0.0707"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.211" fill="#162e3b">com transferência isolada</text>
+<path d="M15.015 1.5 L20.665 1.5 L20.665 3.18 L15.015 3.18 Z" data-l="eq" stroke="#162e3b" stroke-width="0.043" fill="#e6eee9" />
+<text data-l="eq" transform="translate(17.84 2.157) rotate(0)" y="0.0928"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.277" fill="#162e3b">SAÍDA DE RESERVA</text>
+<text data-l="eq" transform="translate(17.84 2.631) rotate(0)" y="0.0707"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.211" fill="#162e3b">proteção e corte próprios</text>
+<path d="M22.47 1.5 L27.61 1.5 L27.61 3.18 L22.47 3.18 Z" data-l="eq" stroke="#162e3b" stroke-width="0.043" fill="#e6eee9" />
+<text data-l="eq" transform="translate(25.04 2.157) rotate(0)" y="0.0928"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.277" fill="#162e3b">QDE</text>
+<text data-l="eq" transform="translate(25.04 2.631) rotate(0)" y="0.0707"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.211" fill="#162e3b">subsolo   /   220 V</text>
+<path d="M0.4 5.273 L5.78 5.273 L5.78 6.953 L0.4 6.953 Z" data-l="eu" stroke="#84489c" stroke-width="0.034" fill="#ede2ed" />
+<text data-l="eu" transform="translate(3.09 5.93) rotate(0)" y="0.0928"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.277" fill="#84489c">2 × 5,12 kWh</text>
+<text data-l="eu" transform="translate(3.09 6.404) rotate(0)" y="0.0707"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.211" fill="#84489c">LiFePO4 e BMS</text>
+<path d="M7.195 5.273 L13.085 5.273 L13.085 6.953 L7.195 6.953 Z" data-l="eu" stroke="#84489c" stroke-width="0.034" fill="#ede2ed" />
+<text data-l="eu" transform="translate(10.14 5.93) rotate(0)" y="0.0928"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.277" fill="#84489c">PROTEÇÃO CC</text>
+<text data-l="eu" transform="translate(10.14 6.404) rotate(0)" y="0.0707"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.211" fill="#84489c">corrente de falta e corte</text>
+<path d="M25.04 3.18 L25.04 4.29" data-l="eq" stroke="#162e3b" stroke-width="0.043" fill="none" />
+<path d="M14.59 4.29 L25.04 4.29" data-l="eq" stroke="#162e3b" stroke-width="0.043" fill="none" />
+<path d="M14.59 4.29 L14.59 5.83" data-l="eq" stroke="#162e3b" stroke-width="0.043" fill="none" />
+<path d="M13.361 5.273 L15.819 5.273 L15.819 6.953 L13.361 6.953 Z" data-l="eq" stroke="#162e3b" stroke-width="0.043" fill="#e6eee9" />
+<text data-l="eq" transform="translate(14.59 5.93) rotate(0)" y="0.0928"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.277" fill="#162e3b">C21</text>
+<text data-l="eq" transform="translate(14.59 6.404) rotate(0)" y="0.0707"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.211" fill="#162e3b">B3</text>
+<path d="M17.275 4.29 L17.275 5.83" data-l="eq" stroke="#162e3b" stroke-width="0.043" fill="none" />
+<path d="M16.046 5.273 L18.504 5.273 L18.504 6.953 L16.046 6.953 Z" data-l="eq" stroke="#162e3b" stroke-width="0.043" fill="#e6eee9" />
+<text data-l="eq" transform="translate(17.275 5.93) rotate(0)" y="0.0928"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.277" fill="#162e3b">C25</text>
+<text data-l="eq" transform="translate(17.275 6.404) rotate(0)" y="0.0707"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.211" fill="#162e3b">aeração</text>
+<path d="M19.96 4.29 L19.96 5.83" data-l="eq" stroke="#162e3b" stroke-width="0.043" fill="none" />
+<path d="M18.731 5.273 L21.189 5.273 L21.189 6.953 L18.731 6.953 Z" data-l="eq" stroke="#162e3b" stroke-width="0.043" fill="#e6eee9" />
+<text data-l="eq" transform="translate(19.96 5.93) rotate(0)" y="0.0928"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.277" fill="#162e3b">C28</text>
+<text data-l="eq" transform="translate(19.96 6.404) rotate(0)" y="0.0707"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.211" fill="#162e3b">geladeira</text>
+<path d="M22.645 4.29 L22.645 5.83" data-l="eq" stroke="#162e3b" stroke-width="0.043" fill="none" />
+<path d="M21.416 5.273 L23.874 5.273 L23.874 6.953 L21.416 6.953 Z" data-l="eq" stroke="#162e3b" stroke-width="0.043" fill="#e6eee9" />
+<text data-l="eq" transform="translate(22.645 5.93) rotate(0)" y="0.0928"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.277" fill="#162e3b">C32</text>
+<text data-l="eq" transform="translate(22.645 6.404) rotate(0)" y="0.0707"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.211" fill="#162e3b">luz</text>
+<path d="M25.33 4.29 L25.33 5.83" data-l="eq" stroke="#162e3b" stroke-width="0.043" fill="none" />
+<path d="M24.101 5.273 L26.559 5.273 L26.559 6.953 L24.101 6.953 Z" data-l="eq" stroke="#162e3b" stroke-width="0.043" fill="#e6eee9" />
+<text data-l="eq" transform="translate(25.33 5.93) rotate(0)" y="0.0928"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.277" fill="#162e3b">C33</text>
+<text data-l="eq" transform="translate(25.33 6.404) rotate(0)" y="0.0707"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.211" fill="#162e3b">rede</text>
+<text data-l="ef" transform="translate(13.91 8.103) rotate(0)" y="0.0794" paint-order="stroke" stroke="#fffefa" stroke-width="0.0474" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.237" fill="#9e4b2a">C34 ATÉ O INVERSOR   /   VER 33      •      RETORNO AO QDE A 2.640 VA*   /   21 m    12 A    16 A*    10 mm²*    0,52%</text>
+<path d="M0 9.195 L27.8 9.195" data-l="n" stroke="#8a9a91" stroke-width="0.016" fill="none" />
+<text data-l="a" transform="translate(4.03 10.487) rotate(0)" y="0.1075" paint-order="stroke" stroke="#fffefa" stroke-width="0.0642" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.321" fill="#7a4d37">02    /    AUTONOMIA PROJETADA</text>
+<text data-l="t" transform="translate(2.361 12.249) rotate(0)" y="0.0931" paint-order="stroke" stroke="#fffefa" stroke-width="0.0556" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.278" fill="#1c3936">B3   /   0%</text>
+<text data-l="ef" transform="translate(5.32 12.249) rotate(0)" y="0.0898" paint-order="stroke" stroke="#fffefa" stroke-width="0.0536" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.268" fill="#9e4b2a">310 W</text>
+<path d="M7.14 11.901 L25.42 11.901 L25.42 12.597 L7.14 12.597 Z" data-l="base" stroke="#bdb7a7" stroke-width="0.015" fill="#f2f2ed" />
+<path d="M7.14 11.901 L24.9774 11.901 L24.9774 12.597 L7.14 12.597 Z" data-l="eg" stroke="#077356" stroke-width="0.037" fill="#347063" />
+<text data-l="eq" transform="translate(26.593 12.249) rotate(0)" y="0.1059" paint-order="stroke" stroke="#fffefa" stroke-width="0.0632" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.316" fill="#162e3b">23,8 h</text>
+<text data-l="t" transform="translate(2.361 13.937) rotate(0)" y="0.0931" paint-order="stroke" stroke="#fffefa" stroke-width="0.0556" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.278" fill="#1c3936">B3   /   25%</text>
+<text data-l="ef" transform="translate(5.32 13.937) rotate(0)" y="0.0898" paint-order="stroke" stroke="#fffefa" stroke-width="0.0536" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.268" fill="#9e4b2a">585 W</text>
+<path d="M7.14 13.589 L25.42 13.589 L25.42 14.285 L7.14 14.285 Z" data-l="base" stroke="#bdb7a7" stroke-width="0.015" fill="#f2f2ed" />
+<path d="M7.14 13.589 L16.5923 13.589 L16.5923 14.285 L7.14 14.285 Z" data-l="eg" stroke="#077356" stroke-width="0.037" fill="#347063" />
+<text data-l="eq" transform="translate(26.593 13.937) rotate(0)" y="0.1059" paint-order="stroke" stroke="#fffefa" stroke-width="0.0632" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.316" fill="#162e3b">12,6 h</text>
+<text data-l="t" transform="translate(2.361 15.625) rotate(0)" y="0.0931" paint-order="stroke" stroke="#fffefa" stroke-width="0.0556" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.278" fill="#1c3936">B3   /   50%</text>
+<text data-l="ef" transform="translate(5.32 15.625) rotate(0)" y="0.0898" paint-order="stroke" stroke="#fffefa" stroke-width="0.0536" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.268" fill="#9e4b2a">860 W</text>
+<path d="M7.14 15.277 L25.42 15.277 L25.42 15.973 L7.14 15.973 Z" data-l="base" stroke="#bdb7a7" stroke-width="0.015" fill="#f2f2ed" />
+<path d="M7.14 15.277 L13.5698 15.277 L13.5698 15.973 L7.14 15.973 Z" data-l="eg" stroke="#077356" stroke-width="0.037" fill="#347063" />
+<text data-l="eq" transform="translate(26.593 15.625) rotate(0)" y="0.1059" paint-order="stroke" stroke="#fffefa" stroke-width="0.0632" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.316" fill="#162e3b">8,6 h</text>
+<text data-l="t" transform="translate(2.361 17.313) rotate(0)" y="0.0931" paint-order="stroke" stroke="#fffefa" stroke-width="0.0556" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.278" fill="#1c3936">B3   /   100%</text>
+<text data-l="ef" transform="translate(5.32 17.313) rotate(0)" y="0.0898" paint-order="stroke" stroke="#fffefa" stroke-width="0.0536" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.268" fill="#9e4b2a">1410 W</text>
+<path d="M7.14 16.965 L25.42 16.965 L25.42 17.661 L7.14 17.661 Z" data-l="base" stroke="#bdb7a7" stroke-width="0.015" fill="#f2f2ed" />
+<path d="M7.14 16.965 L11.0617 16.965 L11.0617 17.661 L7.14 17.661 Z" data-l="eg" stroke="#077356" stroke-width="0.037" fill="#347063" />
+<text data-l="eq" transform="translate(26.593 17.313) rotate(0)" y="0.1059" paint-order="stroke" stroke="#fffefa" stroke-width="0.0632" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.316" fill="#162e3b">5,2 h</text>
+<text data-l="t" transform="translate(13.9 19.303) rotate(0)" y="0.1012" paint-order="stroke" stroke="#fffefa" stroke-width="0.0604" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.302" fill="#1c3936">10,24 kWh   ×   80% DE USO   ×   90% DE RENDIMENTO     =     7,37 kWh ÚTEIS EM CA</text>
+<text data-l="ef" transform="translate(13.9 20.462) rotate(0)" y="0.0838" paint-order="stroke" stroke="#fffefa" stroke-width="0.05" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.25" fill="#9e4b2a">* Potências de estudo. Retorno condicionado a limite e proteção próprios. Confirmar partida, cabos e queda acumulada.</text>
+</svg>

@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-0.15 -0.45 28.3 22.9" role="img" aria-label="Demanda e entrada" stroke-linejoin="round" stroke-linecap="round">
+<text data-l="a" transform="translate(4.456 0.39) rotate(0)" y="0.1102" paint-order="stroke" stroke="#fffefa" stroke-width="0.0658" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.329" fill="#7a4d37">01    /    POTÊNCIA APARENTE</text>
+<text data-l="eq" transform="translate(3.22 1.67) rotate(0)" y="0.0988" paint-order="stroke" stroke="#fffefa" stroke-width="0.059" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.295" fill="#162e3b">Noite nos quartos</text>
+<path d="M6.6 1.41 L26.42 1.41 L26.42 1.93 L6.6 1.93 Z" data-l="base" stroke="#bdb7a7" stroke-width="0.015" fill="#ecede7" />
+<path d="M6.6 1.42 L11.1158 1.42 L11.1158 1.92 L6.6 1.92 Z" data-l="eq" stroke="#162e3b" stroke-width="0.043" fill="#32584d" />
+<text data-l="eq" transform="translate(27.17 1.67) rotate(0)" y="0.0838" paint-order="stroke" stroke="#fffefa" stroke-width="0.05" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.25" fill="#162e3b">9,27</text>
+<text data-l="eq" transform="translate(3.22 2.902) rotate(0)" y="0.0988" paint-order="stroke" stroke="#fffefa" stroke-width="0.059" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.295" fill="#162e3b">Casa ocupada</text>
+<path d="M6.6 2.642 L26.42 2.642 L26.42 3.162 L6.6 3.162 Z" data-l="base" stroke="#bdb7a7" stroke-width="0.015" fill="#ecede7" />
+<path d="M6.6 2.652 L16.7213 2.652 L16.7213 3.152 L6.6 3.152 Z" data-l="eq" stroke="#162e3b" stroke-width="0.043" fill="#32584d" />
+<text data-l="eq" transform="translate(27.17 2.902) rotate(0)" y="0.0838" paint-order="stroke" stroke="#fffefa" stroke-width="0.05" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.25" fill="#162e3b">20,79</text>
+<text data-l="eq" transform="translate(3.22 4.134) rotate(0)" y="0.0988" paint-order="stroke" stroke="#fffefa" stroke-width="0.059" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.295" fill="#162e3b">Chuva com rede</text>
+<path d="M6.6 3.874 L26.42 3.874 L26.42 4.394 L6.6 4.394 Z" data-l="base" stroke="#bdb7a7" stroke-width="0.015" fill="#ecede7" />
+<path d="M6.6 3.884 L9.3911 3.884 L9.3911 4.384 L6.6 4.384 Z" data-l="eq" stroke="#162e3b" stroke-width="0.043" fill="#32584d" />
+<text data-l="eq" transform="translate(27.17 4.134) rotate(0)" y="0.0838" paint-order="stroke" stroke="#fffefa" stroke-width="0.05" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.25" fill="#162e3b">5,73</text>
+<text data-l="eq" transform="translate(3.22 5.366) rotate(0)" y="0.0988" paint-order="stroke" stroke="#fffefa" stroke-width="0.059" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.295" fill="#162e3b">Manutenção na torre</text>
+<path d="M6.6 5.106 L26.42 5.106 L26.42 5.626 L6.6 5.626 Z" data-l="base" stroke="#bdb7a7" stroke-width="0.015" fill="#ecede7" />
+<path d="M6.6 5.116 L12.674 5.116 L12.674 5.616 L6.6 5.616 Z" data-l="eq" stroke="#162e3b" stroke-width="0.043" fill="#32584d" />
+<text data-l="eq" transform="translate(27.17 5.366) rotate(0)" y="0.0838" paint-order="stroke" stroke="#fffefa" stroke-width="0.05" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.25" fill="#162e3b">12,47</text>
+<text data-l="eq" transform="translate(3.22 6.598) rotate(0)" y="0.0988" paint-order="stroke" stroke="#fffefa" stroke-width="0.059" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.295" fill="#162e3b">Soma das cargas</text>
+<path d="M6.6 6.338 L26.42 6.338 L26.42 6.858 L6.6 6.858 Z" data-l="base" stroke="#bdb7a7" stroke-width="0.015" fill="#ecede7" />
+<path d="M6.6 6.348 L26.42 6.348 L26.42 6.848 L6.6 6.848 Z" data-l="eq" stroke="#162e3b" stroke-width="0.043" fill="#93704e" />
+<text data-l="eq" transform="translate(27.17 6.598) rotate(0)" y="0.0838" paint-order="stroke" stroke="#fffefa" stroke-width="0.05" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.25" fill="#162e3b">40,70</text>
+<text data-l="a" transform="translate(21.78 7.74) rotate(0)" y="0.0881" paint-order="stroke" stroke="#fffefa" stroke-width="0.0526" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.263" fill="#7a4d37">kVA    /    SEM ABATER GERAÇÃO SOLAR</text>
+<text data-l="a" transform="translate(4.456 9) rotate(0)" y="0.1102" paint-order="stroke" stroke="#fffefa" stroke-width="0.0658" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.329" fill="#7a4d37">02    /    CORRENTES DE LINHA</text>
+<path d="M0.12 9.909 L27.9 9.909 L27.9 10.771 L0.12 10.771 Z" data-l="base" stroke="#bdb7a7" stroke-width="0.015" fill="#d8e5e0" />
+<text data-l="t" transform="translate(3.427 10.34) rotate(0)" y="0.0854"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.255" fill="#1c3936">CENÁRIO</text>
+<text data-l="t" transform="translate(8.1 10.34) rotate(0)" y="0.0854"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.255" fill="#1c3936">A  /  220</text>
+<text data-l="t" transform="translate(11 10.34) rotate(0)" y="0.0854"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.255" fill="#1c3936">B  /  220</text>
+<text data-l="t" transform="translate(13.9 10.34) rotate(0)" y="0.0854"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.255" fill="#1c3936">C  /  220</text>
+<text data-l="t" transform="translate(17.41 10.34) rotate(0)" y="0.0854"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.255" fill="#1c3936">A  /  380</text>
+<text data-l="t" transform="translate(20.21 10.34) rotate(0)" y="0.0854"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.255" fill="#1c3936">B  /  380</text>
+<text data-l="t" transform="translate(23.13 10.34) rotate(0)" y="0.0854"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.255" fill="#1c3936">C  /  380</text>
+<text data-l="t" transform="translate(26.21 10.34) rotate(0)" y="0.0854"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.255" fill="#1c3936">1F 220</text>
+<path d="M0.12 10.999 L27.9 10.999 L27.9 11.861 L0.12 11.861 Z" data-l="base" stroke="#bdb7a7" stroke-width="0.015" fill="#f2f3ed" />
+<text data-l="t" transform="translate(3.427 11.43) rotate(0)" y="0.0948"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.283" fill="#1c3936">Noite nos quartos</text>
+<text data-l="t" transform="translate(8.1 11.43) rotate(0)" y="0.0948"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.283" fill="#1c3936">25,9</text>
+<text data-l="t" transform="translate(11 11.43) rotate(0)" y="0.0948"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.283" fill="#1c3936">33,6</text>
+<text data-l="t" transform="translate(13.9 11.43) rotate(0)" y="0.0948"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.283" fill="#1c3936">16,8</text>
+<text data-l="t" transform="translate(17.41 11.43) rotate(0)" y="0.0948"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.283" fill="#1c3936">23,8</text>
+<text data-l="t" transform="translate(20.21 11.43) rotate(0)" y="0.0948"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.283" fill="#1c3936">14,6</text>
+<text data-l="t" transform="translate(23.13 11.43) rotate(0)" y="0.0948"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.283" fill="#1c3936">3,8</text>
+<text data-l="t" transform="translate(26.21 11.43) rotate(0)" y="0.0948"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.283" fill="#1c3936">42,2</text>
+<path d="M0.12 12.069 L27.9 12.069 L27.9 12.931 L0.12 12.931 Z" data-l="base" stroke="#bdb7a7" stroke-width="0.015" fill="#fffefa" />
+<text data-l="t" transform="translate(3.427 12.5) rotate(0)" y="0.0948"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.283" fill="#1c3936">Casa ocupada</text>
+<text data-l="t" transform="translate(8.1 12.5) rotate(0)" y="0.0948"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.283" fill="#1c3936">53,8</text>
+<text data-l="t" transform="translate(11 12.5) rotate(0)" y="0.0948"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.283" fill="#1c3936">57,2</text>
+<text data-l="t" transform="translate(13.9 12.5) rotate(0)" y="0.0948"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.283" fill="#1c3936">52,8</text>
+<text data-l="t" transform="translate(17.41 12.5) rotate(0)" y="0.0948"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.283" fill="#1c3936">33,6</text>
+<text data-l="t" transform="translate(20.21 12.5) rotate(0)" y="0.0948"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.283" fill="#1c3936">32,4</text>
+<text data-l="t" transform="translate(23.13 12.5) rotate(0)" y="0.0948"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.283" fill="#1c3936">28,5</text>
+<text data-l="t" transform="translate(26.21 12.5) rotate(0)" y="0.0948"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.283" fill="#1c3936">94,5</text>
+<path d="M0.12 13.139 L27.9 13.139 L27.9 14.001 L0.12 14.001 Z" data-l="base" stroke="#bdb7a7" stroke-width="0.015" fill="#f2f3ed" />
+<text data-l="t" transform="translate(3.427 13.57) rotate(0)" y="0.0948"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.283" fill="#1c3936">Chuva com rede</text>
+<text data-l="t" transform="translate(8.1 13.57) rotate(0)" y="0.0948"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.283" fill="#1c3936">7,2</text>
+<text data-l="t" transform="translate(11 13.57) rotate(0)" y="0.0948"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.283" fill="#1c3936">20,5</text>
+<text data-l="t" transform="translate(13.9 13.57) rotate(0)" y="0.0948"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.283" fill="#1c3936">19,8</text>
+<text data-l="t" transform="translate(17.41 13.57) rotate(0)" y="0.0948"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.283" fill="#1c3936">4,7</text>
+<text data-l="t" transform="translate(20.21 13.57) rotate(0)" y="0.0948"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.283" fill="#1c3936">17,7</text>
+<text data-l="t" transform="translate(23.13 13.57) rotate(0)" y="0.0948"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.283" fill="#1c3936">3,6</text>
+<text data-l="t" transform="translate(26.21 13.57) rotate(0)" y="0.0948"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.283" fill="#1c3936">26,1</text>
+<path d="M0.12 14.209 L27.9 14.209 L27.9 15.071 L0.12 15.071 Z" data-l="base" stroke="#bdb7a7" stroke-width="0.015" fill="#fffefa" />
+<text data-l="t" transform="translate(3.427 14.64) rotate(0)" y="0.0948"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.283" fill="#1c3936">Manutenção na torre</text>
+<text data-l="t" transform="translate(8.1 14.64) rotate(0)" y="0.0948"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.283" fill="#1c3936">37,2</text>
+<text data-l="t" transform="translate(11 14.64) rotate(0)" y="0.0948"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.283" fill="#1c3936">37,8</text>
+<text data-l="t" transform="translate(13.9 14.64) rotate(0)" y="0.0948"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.283" fill="#1c3936">24,5</text>
+<text data-l="t" transform="translate(17.41 14.64) rotate(0)" y="0.0948"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.283" fill="#1c3936">28,4</text>
+<text data-l="t" transform="translate(20.21 14.64) rotate(0)" y="0.0948"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.283" fill="#1c3936">14,6</text>
+<text data-l="t" transform="translate(23.13 14.64) rotate(0)" y="0.0948"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.283" fill="#1c3936">13,8</text>
+<text data-l="t" transform="translate(26.21 14.64) rotate(0)" y="0.0948"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.283" fill="#1c3936">56,7</text>
+<path d="M0.12 15.279 L27.9 15.279 L27.9 16.141 L0.12 16.141 Z" data-l="base" stroke="#bdb7a7" stroke-width="0.015" fill="#f2f3ed" />
+<text data-l="t" transform="translate(3.427 15.71) rotate(0)" y="0.0948"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.283" fill="#1c3936">Soma das cargas</text>
+<text data-l="t" transform="translate(8.1 15.71) rotate(0)" y="0.0948"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.283" fill="#1c3936">99,5</text>
+<text data-l="t" transform="translate(11 15.71) rotate(0)" y="0.0948"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.283" fill="#1c3936">107,4</text>
+<text data-l="t" transform="translate(13.9 15.71) rotate(0)" y="0.0948"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.283" fill="#1c3936">114,0</text>
+<text data-l="t" transform="translate(17.41 15.71) rotate(0)" y="0.0948"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.283" fill="#1c3936">53,5</text>
+<text data-l="t" transform="translate(20.21 15.71) rotate(0)" y="0.0948"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.283" fill="#1c3936">70,2</text>
+<text data-l="t" transform="translate(23.13 15.71) rotate(0)" y="0.0948"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.283" fill="#1c3936">61,4</text>
+<text data-l="t" transform="translate(26.21 15.71) rotate(0)" y="0.0948"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.283" fill="#1c3936">185,0</text>
+<text data-l="t" transform="translate(14 17.539) rotate(0)" y="0.0968" paint-order="stroke" stroke="#fffefa" stroke-width="0.0578" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.289" fill="#1c3936">220    /    PARES AB, BC, CA        •        380    /    FASE E NEUTRO        •        1F    /    COMPARATIVO ARITMÉTICO</text>
+<text data-l="ef" transform="translate(14 19.218) rotate(0)" y="0.0975" paint-order="stroke" stroke="#fffefa" stroke-width="0.0582" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.291" fill="#9e4b2a">Cargas das reservas com valor atribuído somam 14 kVA adicionais. Salão sem equipamento definido.</text>
+<text data-l="t" transform="translate(14 20.415) rotate(0)" y="0.0928" paint-order="stroke" stroke="#fffefa" stroke-width="0.0554" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.277" fill="#1c3936">Fazer o cálculo de demanda da distribuidora e analisar a exportação FV antes de escolher o padrão de entrada.</text>
+</svg>

@@ -137,7 +137,6 @@
 <text data-l="c" transform="translate(7.765 -10.247) rotate(0)" y="0.0363" paint-order="stroke" stroke="#fffefa" stroke-width="0.0217" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.1085" fill="#79533e">5,50 m   /   PATAMAR</text>
 <path d="M6.14 -8.66 L5.24 -8.66 L5.24 -7.606 L6.14 -7.606 Z" data-l="po" stroke="#ba581d" stroke-width="0.022" fill="none" />
 <circle cx="10.13" cy="-8.49" r="0.082" data-l="hb" stroke="#166589" stroke-width="0.022" fill="#bbdcf3" />
-<path d="M9.28 -9.22 L8.96 -9.22 L8.96 -8.74 L9.28 -8.74 Z" data-l="eu" stroke="#84489c" stroke-width="0.017" fill="#e9dcf1" />
 <text data-l="po" transform="translate(5.698 -8.098) rotate(0)" y="0.0342" paint-order="stroke" stroke="#fffefa" stroke-width="0.0204" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.102" fill="#ba581d">SAÍDA</text>
 <path d="M5.01 -8.17 L3.66 -8.17" data-l="po" stroke="#ba581d" stroke-width="0.022" fill="none" />
 <text data-l="a" transform="translate(2.706 -8.17) rotate(0)" y="0.04" paint-order="stroke" stroke="#fffefa" stroke-width="0.0239" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.1195" fill="#7a4d37">VER 23</text>
