@@ -1,117 +1,137 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="-24.35 9.4 28.3 22.9" role="img" aria-label="Cisterna e jardim de chuva" stroke-linejoin="round" stroke-linecap="round">
-<path d="M-22 10 L3.23 10 L3.23 31.8 L-22 31.8 Z" data-l="n" stroke="#8a9a91" stroke-width="0.016" fill="#fbfcf7" />
-<circle cx="-20.4" cy="11.0" r="1.48" data-l="p" stroke="#729071" stroke-width="0.016" fill="#e8eddc" />
-<circle cx="-20.4" cy="11.0" r="0.123" data-l="p" stroke="#729071" stroke-width="0.016" fill="#89965a" />
-<circle cx="-20.4" cy="15.0" r="1.48" data-l="p" stroke="#729071" stroke-width="0.016" fill="#e8eddc" />
-<circle cx="-20.4" cy="15.0" r="0.123" data-l="p" stroke="#729071" stroke-width="0.016" fill="#89965a" />
-<circle cx="-20.4" cy="19.0" r="1.48" data-l="p" stroke="#729071" stroke-width="0.016" fill="#e8eddc" />
-<circle cx="-20.4" cy="19.0" r="0.123" data-l="p" stroke="#729071" stroke-width="0.016" fill="#89965a" />
-<circle cx="-20.4" cy="23.0" r="1.48" data-l="p" stroke="#729071" stroke-width="0.016" fill="#e8eddc" />
-<circle cx="-20.4" cy="23.0" r="0.123" data-l="p" stroke="#729071" stroke-width="0.016" fill="#89965a" />
-<circle cx="-20.4" cy="27.0" r="1.48" data-l="p" stroke="#729071" stroke-width="0.016" fill="#e8eddc" />
-<circle cx="-20.4" cy="27.0" r="0.123" data-l="p" stroke="#729071" stroke-width="0.016" fill="#89965a" />
-<circle cx="-11.9" cy="14.3" r="1.48" data-l="p" stroke="#729071" stroke-width="0.016" fill="#e8eddc" />
-<circle cx="-11.9" cy="14.3" r="0.123" data-l="p" stroke="#729071" stroke-width="0.016" fill="#89965a" />
-<circle cx="-10.7" cy="16.0" r="0.86" data-l="p" stroke="#729071" stroke-width="0.016" fill="#e8eddc" />
-<circle cx="-10.7" cy="16.0" r="0.123" data-l="p" stroke="#729071" stroke-width="0.016" fill="#89965a" />
-<circle cx="-11.7" cy="17.732" r="0.86" data-l="p" stroke="#729071" stroke-width="0.016" fill="#e8eddc" />
-<circle cx="-11.7" cy="17.732" r="0.123" data-l="p" stroke="#729071" stroke-width="0.016" fill="#89965a" />
-<circle cx="-13.7" cy="17.732" r="0.86" data-l="p" stroke="#729071" stroke-width="0.016" fill="#e8eddc" />
-<circle cx="-13.7" cy="17.732" r="0.123" data-l="p" stroke="#729071" stroke-width="0.016" fill="#89965a" />
-<circle cx="-14.7" cy="16.0" r="0.86" data-l="p" stroke="#729071" stroke-width="0.016" fill="#e8eddc" />
-<circle cx="-14.7" cy="16.0" r="0.123" data-l="p" stroke="#729071" stroke-width="0.016" fill="#89965a" />
-<circle cx="-13.7" cy="14.2679" r="0.86" data-l="p" stroke="#729071" stroke-width="0.016" fill="#e8eddc" />
-<circle cx="-13.7" cy="14.2679" r="0.123" data-l="p" stroke="#729071" stroke-width="0.016" fill="#89965a" />
-<circle cx="-11.7" cy="14.2679" r="0.86" data-l="p" stroke="#729071" stroke-width="0.016" fill="#e8eddc" />
-<circle cx="-11.7" cy="14.2679" r="0.123" data-l="p" stroke="#729071" stroke-width="0.016" fill="#89965a" />
-<path d="M-11.2 18.8 L-2.2 18.8 L-2.2 28.8 L-11.2 28.8 Z" data-l="p" stroke="#729071" stroke-width="0.016" fill="#f1f5e9" stroke-dasharray="0.099 0.061" />
-<text data-l="jc" transform="translate(-6.7 23.43) rotate(0)" y="0.0938" paint-order="stroke" stroke="#fffefa" stroke-width="0.056" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.28" fill="#557838">GRAMADO DE BRINCAR</text>
-<text data-l="jc" transform="translate(-6.7 24.06) rotate(0)" y="0.0754" paint-order="stroke" stroke="#fffefa" stroke-width="0.045" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.225" fill="#557838">Sem grelhas na área de jogo</text>
-<circle cx="-6.2" cy="13.65" r="1.0" data-l="b" stroke="#286aa5" stroke-width="0.053" fill="#e4eef5" />
-<text data-l="b" transform="translate(-6.2 13.43) rotate(0)" y="0.0938" paint-order="stroke" stroke="#fffefa" stroke-width="0.056" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.28" fill="#286aa5">P1</text>
-<text data-l="b" transform="translate(-6.2 13.92) rotate(0)" y="0.072" paint-order="stroke" stroke="#fffefa" stroke-width="0.043" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.215" fill="#286aa5">5.000 L</text>
-<circle cx="-2.4" cy="13.0" r="1.54" data-l="g" stroke="#007662" stroke-width="0.049" fill="#d8efe5" />
-<text data-l="g" transform="translate(-2.4 12.78) rotate(0)" y="0.0938" paint-order="stroke" stroke="#fffefa" stroke-width="0.056" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.28" fill="#007662">C1</text>
-<text data-l="g" transform="translate(-2.4 13.27) rotate(0)" y="0.072" paint-order="stroke" stroke="#fffefa" stroke-width="0.043" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.215" fill="#007662">20.000 L</text>
-<circle cx="-12.7" cy="16" r="1.764" data-l="n" stroke="#8a9a91" stroke-width="0.016" fill="#f1ebe3" />
-<text data-l="a" transform="translate(-12.7 15.86) rotate(0)" y="0.0938" paint-order="stroke" stroke="#fffefa" stroke-width="0.056" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.28" fill="#7a4d37">CB1</text>
-<text data-l="a" transform="translate(-12.7 16.36) rotate(0)" y="0.067" paint-order="stroke" stroke="#fffefa" stroke-width="0.04" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.2" fill="#7a4d37">Independente</text>
-<path d="M-12.0 24.7 L-12.0431 25.4587 L-12.1713 26.1987 L-12.3815 26.9018 L-12.6684 27.5508 L-13.0251 28.1295 L-13.4428 28.6237 L-13.911 29.0214 L-14.4184 29.3126 L-14.9525 29.4903 L-15.5 29.55 L-16.0475 29.4903 L-16.5816 29.3126 L-17.089 29.0214 L-17.5572 28.6237 L-17.9749 28.1295 L-18.3316 27.5508 L-18.6185 26.9018 L-18.8287 26.1987 L-18.9569 25.4587 L-19.0 24.7 L-18.9569 23.9413 L-18.8287 23.2013 L-18.6185 22.4981 L-18.3316 21.8492 L-17.9749 21.2705 L-17.5572 20.7763 L-17.089 20.3786 L-16.5816 20.0874 L-16.0475 19.9097 L-15.5 19.85 L-14.9525 19.9097 L-14.4184 20.0874 L-13.911 20.3786 L-13.4428 20.7763 L-13.0251 21.2705 L-12.6684 21.8492 L-12.3815 22.4981 L-12.1713 23.2013 L-12.0431 23.9413 Z" data-l="jc" stroke="#557838" stroke-width="0.034" fill="#e2edd8" />
-<path d="M-13.7 24.7 L-13.7222 25.1928 L-13.7881 25.6734 L-13.8962 26.1301 L-14.0438 26.5515 L-14.2272 26.9274 L-14.442 27.2484 L-14.6828 27.5067 L-14.9438 27.6958 L-15.2184 27.8112 L-15.5 27.85 L-15.7816 27.8112 L-16.0562 27.6958 L-16.3172 27.5067 L-16.558 27.2484 L-16.7728 26.9274 L-16.9562 26.5515 L-17.1038 26.1301 L-17.2119 25.6734 L-17.2778 25.1928 L-17.3 24.7 L-17.2778 24.2072 L-17.2119 23.7266 L-17.1038 23.2699 L-16.9562 22.8485 L-16.7728 22.4726 L-16.558 22.1516 L-16.3172 21.8933 L-16.0562 21.7042 L-15.7816 21.5888 L-15.5 21.55 L-15.2184 21.5888 L-14.9438 21.7042 L-14.6828 21.8933 L-14.442 22.1516 L-14.2272 22.4726 L-14.0438 22.8485 L-13.8962 23.2699 L-13.7881 23.7266 L-13.7222 24.2072 Z" data-l="l" stroke="#377a79" stroke-width="0.022" fill="#d8eded" />
-<path d="M-14.2 24.7 L-14.216 25.1146 L-14.2636 25.5189 L-14.3417 25.9031 L-14.4483 26.2576 L-14.5808 26.5738 L-14.7359 26.8439 L-14.9098 27.0612 L-15.0983 27.2203 L-15.2966 27.3174 L-15.5 27.35 L-15.7034 27.3174 L-15.9017 27.2203 L-16.0902 27.0612 L-16.2641 26.8439 L-16.4192 26.5738 L-16.5517 26.2576 L-16.6583 25.9031 L-16.7364 25.5189 L-16.784 25.1146 L-16.8 24.7 L-16.784 24.2855 L-16.7364 23.8811 L-16.6583 23.4969 L-16.5517 23.1424 L-16.4192 22.8262 L-16.2641 22.5561 L-16.0902 22.3388 L-15.9017 22.1797 L-15.7034 22.0826 L-15.5 22.05 L-15.2966 22.0826 L-15.0983 22.1797 L-14.9098 22.3388 L-14.7359 22.5561 L-14.5808 22.8262 L-14.4483 23.1424 L-14.3417 23.4969 L-14.2636 23.8811 L-14.216 24.2855 Z" data-l="n" stroke="#8a9a91" stroke-width="0.016" fill="#f4eee0" />
-<path d="M-12.14 24.7 L-13.39 24.7" data-l="p" stroke="#729071" stroke-width="0.016" fill="none" />
-<path d="M-12.2242 25.7481 L-12.9847 25.5745" data-l="p" stroke="#729071" stroke-width="0.016" fill="none" />
-<path d="M-12.4727 26.7436 L-13.599 26.2012" data-l="p" stroke="#729071" stroke-width="0.016" fill="none" />
-<path d="M-12.873 27.6366 L-13.4829 27.1503" data-l="p" stroke="#729071" stroke-width="0.016" fill="none" />
-<path d="M-13.4051 28.3824 L-14.1844 27.4051" data-l="p" stroke="#729071" stroke-width="0.016" fill="none" />
-<path d="M-14.0421 28.9436 L-14.3806 28.2408" data-l="p" stroke="#729071" stroke-width="0.016" fill="none" />
-<path d="M-14.7523 29.2919 L-15.0305 28.0733" data-l="p" stroke="#729071" stroke-width="0.016" fill="none" />
-<path d="M-15.5 29.41 L-15.5 28.63" data-l="p" stroke="#729071" stroke-width="0.016" fill="none" />
-<path d="M-16.2477 29.2919 L-15.9695 28.0733" data-l="p" stroke="#729071" stroke-width="0.016" fill="none" />
-<path d="M-16.9579 28.9436 L-16.6194 28.2408" data-l="p" stroke="#729071" stroke-width="0.016" fill="none" />
-<path d="M-17.5949 28.3824 L-16.8156 27.4051" data-l="p" stroke="#729071" stroke-width="0.016" fill="none" />
-<path d="M-18.127 27.6366 L-17.5171 27.1503" data-l="p" stroke="#729071" stroke-width="0.016" fill="none" />
-<path d="M-18.5273 26.7436 L-17.401 26.2012" data-l="p" stroke="#729071" stroke-width="0.016" fill="none" />
-<path d="M-18.7758 25.7481 L-18.0153 25.5745" data-l="p" stroke="#729071" stroke-width="0.016" fill="none" />
-<path d="M-18.86 24.7 L-17.61 24.7" data-l="p" stroke="#729071" stroke-width="0.016" fill="none" />
-<path d="M-18.7758 23.6519 L-18.0153 23.8255" data-l="p" stroke="#729071" stroke-width="0.016" fill="none" />
-<path d="M-18.5273 22.6564 L-17.401 23.1988" data-l="p" stroke="#729071" stroke-width="0.016" fill="none" />
-<path d="M-18.127 21.7634 L-17.5171 22.2497" data-l="p" stroke="#729071" stroke-width="0.016" fill="none" />
-<path d="M-17.5949 21.0176 L-16.8156 21.9949" data-l="p" stroke="#729071" stroke-width="0.016" fill="none" />
-<path d="M-16.9579 20.4564 L-16.6194 21.1592" data-l="p" stroke="#729071" stroke-width="0.016" fill="none" />
-<path d="M-16.2477 20.1081 L-15.9695 21.3268" data-l="p" stroke="#729071" stroke-width="0.016" fill="none" />
-<path d="M-15.5 19.99 L-15.5 20.77" data-l="p" stroke="#729071" stroke-width="0.016" fill="none" />
-<path d="M-14.7523 20.1081 L-15.0305 21.3268" data-l="p" stroke="#729071" stroke-width="0.016" fill="none" />
-<path d="M-14.0421 20.4564 L-14.3806 21.1592" data-l="p" stroke="#729071" stroke-width="0.016" fill="none" />
-<path d="M-13.4051 21.0176 L-14.1844 21.9949" data-l="p" stroke="#729071" stroke-width="0.016" fill="none" />
-<path d="M-12.873 21.7634 L-13.4829 22.2497" data-l="p" stroke="#729071" stroke-width="0.016" fill="none" />
-<path d="M-12.4727 22.6564 L-13.599 23.1988" data-l="p" stroke="#729071" stroke-width="0.016" fill="none" />
-<path d="M-12.2242 23.6519 L-12.9847 23.8255" data-l="p" stroke="#729071" stroke-width="0.016" fill="none" />
-<path d="M-3.5946 13.9719 L-8.3 17.8 L-14.2 22.6" data-l="ov" stroke="#057e81" stroke-width="0.05" fill="none" />
-<path d="M-5.8479 15.6029 L-5.9473 15.8859 L-5.6499 15.8462" data-l="ov" stroke="#057e81" stroke-width="0.05" fill="none" />
-<path d="M-11.1506 19.917 L-11.25 20.2 L-10.9527 20.1602" data-l="ov" stroke="#057e81" stroke-width="0.05" fill="none" />
-<circle cx="-8.3" cy="17.8" r="0.23" data-l="ov" stroke="#057e81" stroke-width="0.05" fill="#fffefa" />
-<circle cx="-14.2" cy="22.6" r="0.23" data-l="ov" stroke="#057e81" stroke-width="0.05" fill="#fffefa" />
-<path d="M-15.5 27.1 L-16.7 29.9" data-l="so" stroke="#b8592e" stroke-width="0.046" fill="none" />
-<path d="M-16.1434 28.2032 L-16.1 28.5 L-15.8551 28.3267" data-l="so" stroke="#b8592e" stroke-width="0.046" fill="none" />
-<circle cx="-15.5" cy="27.1" r="0.23" data-l="so" stroke="#b8592e" stroke-width="0.046" fill="#fffefa" />
-<circle cx="-16.7" cy="29.9" r="0.23" data-l="so" stroke="#b8592e" stroke-width="0.046" fill="#fffefa" />
-<path d="M-16.55 26.6 L-18.15 29.9" data-l="rm" stroke="#68419a" stroke-width="0.052" fill="none" />
-<path d="M-16.7 29.9 L-16.7 31.4" data-l="so" stroke="#b8592e" stroke-width="0.046" fill="none" />
-<path d="M-18.15 29.9 L-18.15 31.4" data-l="rm" stroke="#68419a" stroke-width="0.052" fill="none" />
-<circle cx="-18.15" cy="29.9" r="0.605" data-l="rm" stroke="#68419a" stroke-width="0.052" fill="#eee7f6" />
-<circle cx="-16.55" cy="26.6" r="0.218" data-l="rm" stroke="#68419a" stroke-width="0.052" fill="#fffefa" />
-<text data-l="rm" transform="translate(-17.4 26.54) rotate(0)" y="0.0757" paint-order="stroke" stroke="#fffefa" stroke-width="0.0452" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.226" fill="#68419a">S2</text>
-<text data-l="rm" transform="translate(-18.15 29.91) rotate(0)" y="0.0737" paint-order="stroke" stroke="#fffefa" stroke-width="0.044" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.22" fill="#68419a">B3</text>
-<text data-l="a" transform="translate(-17.47 31.58) rotate(0)" y="0.066" paint-order="stroke" stroke="#fffefa" stroke-width="0.0394" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.197" fill="#7a4d37">Ver 21</text>
-<path d="M-19.2 29.32 L-18.88 29.32 L-18.88 29.96 L-19.2 29.96 Z" data-l="qa" stroke="#bc5036" stroke-width="0.032" fill="#eedccd" />
-<text data-l="qa" transform="translate(-19.13 30.53) rotate(0)" y="0.0636" paint-order="stroke" stroke="#fffefa" stroke-width="0.038" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.19" fill="#bc5036">Q3</text>
-<text data-l="t" transform="translate(-10.2 10.81) rotate(0)" y="0.1012" paint-order="stroke" stroke="#fffefa" stroke-width="0.0604" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.302" fill="#1c3936">01    /    EXTRAVASÃO POR GRAVIDADE</text>
-<text data-l="ov" transform="translate(-3.15 15.13) rotate(0)" y="0.0821" paint-order="stroke" stroke="#fffefa" stroke-width="0.049" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.245" fill="#057e81">Saída   −0,46</text>
-<text data-l="ov" transform="translate(-7.54 15.79) rotate(0)" y="0.0838" paint-order="stroke" stroke="#fffefa" stroke-width="0.05" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.25" fill="#057e81">E1   /   13,67 m</text>
-<text data-l="ov" transform="translate(-6.53 17.83) rotate(0)" y="0.074" paint-order="stroke" stroke="#fffefa" stroke-width="0.0442" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.221" fill="#057e81">CP1   −0,513</text>
-<text data-l="ov" transform="translate(-12.88 21.28) rotate(0)" y="0.071" paint-order="stroke" stroke="#fffefa" stroke-width="0.0424" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.212" fill="#057e81">Boca   −0,58</text>
-<text data-l="jc" transform="translate(-15.5 24.46) rotate(0)" y="0.0988" paint-order="stroke" stroke="#fffefa" stroke-width="0.059" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.295" fill="#557838">JC1</text>
-<text data-l="jc" transform="translate(-15.5 25.02) rotate(0)" y="0.0757" paint-order="stroke" stroke="#fffefa" stroke-width="0.0452" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.226" fill="#557838">Leito   −0,81</text>
-<text data-l="so" transform="translate(-14.28 27.09) rotate(0)" y="0.0807" paint-order="stroke" stroke="#fffefa" stroke-width="0.0482" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.241" fill="#b8592e">S1</text>
-<text data-l="so" transform="translate(-15.22 29.97) rotate(0)" y="0.0807" paint-order="stroke" stroke="#fffefa" stroke-width="0.0482" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.241" fill="#b8592e">CP2</text>
-<path d="M-19 19.772 L-19 19.067" data-l="c" stroke="#79533e" stroke-width="0.016" fill="none" />
-<path d="M-19.069 19.269 L-18.931 19.131" data-l="c" stroke="#79533e" stroke-width="0.016" fill="none" />
-<path d="M-12 19.772 L-12 19.067" data-l="c" stroke="#79533e" stroke-width="0.016" fill="none" />
-<path d="M-12.069 19.269 L-11.931 19.131" data-l="c" stroke="#79533e" stroke-width="0.016" fill="none" />
-<path d="M-19.086 19.2 L-11.914 19.2" data-l="c" stroke="#79533e" stroke-width="0.016" fill="none" />
-<text data-l="c" transform="translate(-15.5 19.048) rotate(0)" y="0.0727" paint-order="stroke" stroke="#fffefa" stroke-width="0.0434" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.217" fill="#79533e">7,00</text>
-<path d="M-19.078 19.85 L-19.783 19.85" data-l="c" stroke="#79533e" stroke-width="0.016" fill="none" />
-<path d="M-19.581 19.781 L-19.719 19.919" data-l="c" stroke="#79533e" stroke-width="0.016" fill="none" />
-<path d="M-19.078 29.55 L-19.783 29.55" data-l="c" stroke="#79533e" stroke-width="0.016" fill="none" />
-<path d="M-19.581 29.481 L-19.719 29.619" data-l="c" stroke="#79533e" stroke-width="0.016" fill="none" />
-<path d="M-19.65 19.764 L-19.65 29.636" data-l="c" stroke="#79533e" stroke-width="0.016" fill="none" />
-<text data-l="c" transform="translate(-19.802 24.7) rotate(-90)" y="0.0727" paint-order="stroke" stroke="#fffefa" stroke-width="0.0434" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.217" fill="#79533e">9,70</text>
-<path d="M-11.2 28.878 L-11.2 29.993" data-l="c" stroke="#79533e" stroke-width="0.016" fill="none" />
-<path d="M-11.269 29.929 L-11.131 29.791" data-l="c" stroke="#79533e" stroke-width="0.016" fill="none" />
-<path d="M-2.2 28.878 L-2.2 29.993" data-l="c" stroke="#79533e" stroke-width="0.016" fill="none" />
-<path d="M-2.269 29.929 L-2.131 29.791" data-l="c" stroke="#79533e" stroke-width="0.016" fill="none" />
-<path d="M-11.286 29.86 L-2.114 29.86" data-l="c" stroke="#79533e" stroke-width="0.016" fill="none" />
-<text data-l="c" transform="translate(-6.7 29.708) rotate(0)" y="0.0727" paint-order="stroke" stroke="#fffefa" stroke-width="0.0434" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.217" fill="#79533e">9,00</text>
-<text data-l="jc" transform="translate(-5.81 31.21) rotate(0)" y="0.076" paint-order="stroke" stroke="#fffefa" stroke-width="0.0454" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.227" fill="#557838">POMAR E CLAREIRA MAIS AO NORTE</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-27.375 6.375 70.75 57.25" role="img" aria-label="Da cisterna à rua norte" stroke-linejoin="round" stroke-linecap="round">
+<path d="M-22 8.25 L4 8.25 L4 60 L-22 60 Z" data-l="n" stroke="#8a9a91" stroke-width="0.04" fill="#fbfcf7" />
+<path d="M-22 60 L4 60" data-l="w" stroke="#273433" stroke-width="0.07" fill="none" />
+<circle cx="-20.4" cy="15.0" r="1.54" data-l="p" stroke="#729071" stroke-width="0.04" fill="#e8eddc" />
+<circle cx="-20.4" cy="15.0" r="0.123" data-l="p" stroke="#729071" stroke-width="0.04" fill="#89965a" />
+<circle cx="-20.4" cy="19.0" r="1.54" data-l="p" stroke="#729071" stroke-width="0.04" fill="#e8eddc" />
+<circle cx="-20.4" cy="19.0" r="0.123" data-l="p" stroke="#729071" stroke-width="0.04" fill="#89965a" />
+<circle cx="-20.4" cy="23.0" r="1.54" data-l="p" stroke="#729071" stroke-width="0.04" fill="#e8eddc" />
+<circle cx="-20.4" cy="23.0" r="0.123" data-l="p" stroke="#729071" stroke-width="0.04" fill="#89965a" />
+<circle cx="-20.4" cy="27.0" r="1.54" data-l="p" stroke="#729071" stroke-width="0.04" fill="#e8eddc" />
+<circle cx="-20.4" cy="27.0" r="0.123" data-l="p" stroke="#729071" stroke-width="0.04" fill="#89965a" />
+<circle cx="-20.4" cy="31.0" r="1.54" data-l="p" stroke="#729071" stroke-width="0.04" fill="#e8eddc" />
+<circle cx="-20.4" cy="31.0" r="0.123" data-l="p" stroke="#729071" stroke-width="0.04" fill="#89965a" />
+<circle cx="-20.4" cy="35.0" r="1.54" data-l="p" stroke="#729071" stroke-width="0.04" fill="#e8eddc" />
+<circle cx="-20.4" cy="35.0" r="0.123" data-l="p" stroke="#729071" stroke-width="0.04" fill="#89965a" />
+<circle cx="-20.4" cy="39.0" r="1.54" data-l="p" stroke="#729071" stroke-width="0.04" fill="#e8eddc" />
+<circle cx="-20.4" cy="39.0" r="0.123" data-l="p" stroke="#729071" stroke-width="0.04" fill="#89965a" />
+<circle cx="-20.4" cy="43.0" r="1.54" data-l="p" stroke="#729071" stroke-width="0.04" fill="#e8eddc" />
+<circle cx="-20.4" cy="43.0" r="0.123" data-l="p" stroke="#729071" stroke-width="0.04" fill="#89965a" />
+<circle cx="-20.4" cy="47.0" r="1.54" data-l="p" stroke="#729071" stroke-width="0.04" fill="#e8eddc" />
+<circle cx="-20.4" cy="47.0" r="0.123" data-l="p" stroke="#729071" stroke-width="0.04" fill="#89965a" />
+<circle cx="-20.4" cy="51.0" r="1.54" data-l="p" stroke="#729071" stroke-width="0.04" fill="#e8eddc" />
+<circle cx="-20.4" cy="51.0" r="0.123" data-l="p" stroke="#729071" stroke-width="0.04" fill="#89965a" />
+<circle cx="-20.4" cy="55.0" r="1.54" data-l="p" stroke="#729071" stroke-width="0.04" fill="#e8eddc" />
+<circle cx="-20.4" cy="55.0" r="0.123" data-l="p" stroke="#729071" stroke-width="0.04" fill="#89965a" />
+<circle cx="-20.4" cy="59.0" r="1.54" data-l="p" stroke="#729071" stroke-width="0.04" fill="#e8eddc" />
+<circle cx="-20.4" cy="59.0" r="0.123" data-l="p" stroke="#729071" stroke-width="0.04" fill="#89965a" />
+<circle cx="-15.0" cy="31.85" r="1.54" data-l="p" stroke="#729071" stroke-width="0.04" fill="#e8eddc" />
+<circle cx="-15.0" cy="31.85" r="0.123" data-l="p" stroke="#729071" stroke-width="0.04" fill="#89965a" />
+<circle cx="-15.0" cy="36.0" r="1.54" data-l="p" stroke="#729071" stroke-width="0.04" fill="#e8eddc" />
+<circle cx="-15.0" cy="36.0" r="0.123" data-l="p" stroke="#729071" stroke-width="0.04" fill="#89965a" />
+<circle cx="-15.0" cy="42.0" r="1.54" data-l="p" stroke="#729071" stroke-width="0.04" fill="#e8eddc" />
+<circle cx="-15.0" cy="42.0" r="0.123" data-l="p" stroke="#729071" stroke-width="0.04" fill="#89965a" />
+<circle cx="-15.0" cy="48.0" r="1.54" data-l="p" stroke="#729071" stroke-width="0.04" fill="#e8eddc" />
+<circle cx="-15.0" cy="48.0" r="0.123" data-l="p" stroke="#729071" stroke-width="0.04" fill="#89965a" />
+<circle cx="-9.0" cy="31.85" r="1.54" data-l="p" stroke="#729071" stroke-width="0.04" fill="#e8eddc" />
+<circle cx="-9.0" cy="31.85" r="0.123" data-l="p" stroke="#729071" stroke-width="0.04" fill="#89965a" />
+<circle cx="-9.0" cy="42.0" r="1.54" data-l="p" stroke="#729071" stroke-width="0.04" fill="#e8eddc" />
+<circle cx="-9.0" cy="42.0" r="0.123" data-l="p" stroke="#729071" stroke-width="0.04" fill="#89965a" />
+<circle cx="-9.0" cy="48.0" r="1.54" data-l="p" stroke="#729071" stroke-width="0.04" fill="#e8eddc" />
+<circle cx="-9.0" cy="48.0" r="0.123" data-l="p" stroke="#729071" stroke-width="0.04" fill="#89965a" />
+<circle cx="-3.0" cy="31.85" r="1.54" data-l="p" stroke="#729071" stroke-width="0.04" fill="#e8eddc" />
+<circle cx="-3.0" cy="31.85" r="0.123" data-l="p" stroke="#729071" stroke-width="0.04" fill="#89965a" />
+<circle cx="-3.0" cy="36.0" r="1.54" data-l="p" stroke="#729071" stroke-width="0.04" fill="#e8eddc" />
+<circle cx="-3.0" cy="36.0" r="0.123" data-l="p" stroke="#729071" stroke-width="0.04" fill="#89965a" />
+<circle cx="-3.0" cy="42.0" r="1.54" data-l="p" stroke="#729071" stroke-width="0.04" fill="#e8eddc" />
+<circle cx="-3.0" cy="42.0" r="0.123" data-l="p" stroke="#729071" stroke-width="0.04" fill="#89965a" />
+<circle cx="-3.0" cy="48.0" r="1.54" data-l="p" stroke="#729071" stroke-width="0.04" fill="#e8eddc" />
+<circle cx="-3.0" cy="48.0" r="0.123" data-l="p" stroke="#729071" stroke-width="0.04" fill="#89965a" />
+<circle cx="-11.9" cy="14.3" r="1.54" data-l="p" stroke="#729071" stroke-width="0.04" fill="#e8eddc" />
+<circle cx="-11.9" cy="14.3" r="0.123" data-l="p" stroke="#729071" stroke-width="0.04" fill="#89965a" />
+<circle cx="-11.61" cy="33.53" r="1.54" data-l="p" stroke="#729071" stroke-width="0.04" fill="#e8eddc" />
+<circle cx="-11.61" cy="33.53" r="0.123" data-l="p" stroke="#729071" stroke-width="0.04" fill="#89965a" />
+<path d="M-11.2 18.8 L-2.2 18.8 L-2.2 28.8 L-11.2 28.8 Z" data-l="p" stroke="#729071" stroke-width="0.04" fill="#f1f5e9" stroke-dasharray="0.2475 0.1525" />
+<text data-l="jc" transform="translate(-6.7 23.43) rotate(0)" y="0.2169" paint-order="stroke" stroke="#fffefa" stroke-width="0.1295" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.6475" fill="#557838">GRAMADO</text>
+<text data-l="jc" transform="translate(-6.7 24.81) rotate(0)" y="0.1843" paint-order="stroke" stroke="#fffefa" stroke-width="0.11" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.55" fill="#557838">Brincar</text>
+<circle cx="-9" cy="36" r="3.2" data-l="z" stroke="#9d8d6c" stroke-width="0.0475" fill="#f2e8d9" />
+<text data-l="a" transform="translate(-9 36) rotate(0)" y="0.1692" paint-order="stroke" stroke="#fffefa" stroke-width="0.101" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.505" fill="#7a4d37">CLAREIRA</text>
+<circle cx="-6.2" cy="13.65" r="1.0" data-l="b" stroke="#286aa5" stroke-width="0.1325" fill="#e4eef5" />
+<text data-l="b" transform="translate(-6.2 13.65) rotate(0)" y="0.1993" paint-order="stroke" stroke="#fffefa" stroke-width="0.119" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.595" fill="#286aa5">P1</text>
+<circle cx="-2.4" cy="13.0" r="1.54" data-l="g" stroke="#007662" stroke-width="0.1225" fill="#d8efe5" />
+<text data-l="g" transform="translate(-2.4 13.0) rotate(0)" y="0.1993" paint-order="stroke" stroke="#fffefa" stroke-width="0.119" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.595" fill="#007662">C1</text>
+<circle cx="-12.7" cy="16" r="1.764" data-l="n" stroke="#8a9a91" stroke-width="0.04" fill="#f1ebe3" />
+<text data-l="a" transform="translate(-12.7 16) rotate(0)" y="0.201" paint-order="stroke" stroke="#fffefa" stroke-width="0.12" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.6" fill="#7a4d37">CB1</text>
+<path d="M-0.15 8.25 L4 8.25 L4 17.35 L-0.15 17.35 Z" data-l="w" stroke="#273433" stroke-width="0.07" fill="#fffefa" />
+<text data-l="t" transform="translate(1.95 14) rotate(0)" y="0.1826" paint-order="stroke" stroke="#fffefa" stroke-width="0.109" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.545" fill="#1c3936">CASA</text>
+<path d="M-6.43 53.85 L-6.4936 54.4476 L-6.683 55.0304 L-6.9935 55.5842 L-7.4174 56.0953 L-7.9443 56.5511 L-8.5611 56.9404 L-9.2529 57.2536 L-10.0024 57.483 L-10.7912 57.623 L-11.6 57.67 L-12.4088 57.623 L-13.1976 57.483 L-13.9471 57.2536 L-14.6388 56.9404 L-15.2557 56.5511 L-15.7826 56.0953 L-16.2065 55.5842 L-16.517 55.0304 L-16.7064 54.4476 L-16.77 53.85 L-16.7064 53.2524 L-16.517 52.6696 L-16.2065 52.1158 L-15.7826 51.6047 L-15.2557 51.1489 L-14.6388 50.7596 L-13.9471 50.4464 L-13.1976 50.217 L-12.4088 50.077 L-11.6 50.03 L-10.7912 50.077 L-10.0024 50.217 L-9.2529 50.4464 L-8.5611 50.7596 L-7.9443 51.1489 L-7.4174 51.6047 L-6.9935 52.1158 L-6.683 52.6696 L-6.4936 53.2524 Z" data-l="jc" stroke="#557838" stroke-width="0.085" fill="#e2edd8" />
+<path d="M-8.38 53.85 L-8.4196 54.1425 L-8.5376 54.4279 L-8.731 54.699 L-8.995 54.9492 L-9.3231 55.1723 L-9.7073 55.3629 L-10.1381 55.5162 L-10.605 55.6285 L-11.0963 55.697 L-11.6 55.72 L-12.1037 55.697 L-12.595 55.6285 L-13.0618 55.5162 L-13.4927 55.3629 L-13.8769 55.1723 L-14.205 54.9492 L-14.469 54.699 L-14.6624 54.4279 L-14.7804 54.1425 L-14.82 53.85 L-14.7804 53.5575 L-14.6624 53.2721 L-14.469 53.001 L-14.205 52.7508 L-13.8769 52.5277 L-13.4927 52.3371 L-13.0618 52.1838 L-12.595 52.0715 L-12.1037 52.003 L-11.6 51.98 L-11.0963 52.003 L-10.605 52.0715 L-10.1381 52.1838 L-9.7073 52.3371 L-9.3231 52.5277 L-8.995 52.7508 L-8.731 53.001 L-8.5376 53.2721 L-8.4196 53.5575 Z" data-l="l" stroke="#377a79" stroke-width="0.055" fill="#d8eded" />
+<path d="M-8.95 53.85 L-8.9826 54.0534 L-9.0797 54.2517 L-9.2388 54.4402 L-9.4561 54.6141 L-9.7262 54.7692 L-10.0424 54.9017 L-10.3969 55.0083 L-10.7811 55.0864 L-11.1854 55.134 L-11.6 55.15 L-12.0145 55.134 L-12.4189 55.0864 L-12.8031 55.0083 L-13.1576 54.9017 L-13.4738 54.7692 L-13.7439 54.6141 L-13.9612 54.4402 L-14.1203 54.2517 L-14.2174 54.0534 L-14.25 53.85 L-14.2174 53.6466 L-14.1203 53.4483 L-13.9612 53.2598 L-13.7439 53.0859 L-13.4738 52.9308 L-13.1576 52.7983 L-12.8031 52.6917 L-12.4189 52.6136 L-12.0145 52.566 L-11.6 52.55 L-11.1854 52.566 L-10.7811 52.6136 L-10.3969 52.6917 L-10.0424 52.7983 L-9.7262 52.9308 L-9.4561 53.0859 L-9.2388 53.2598 L-9.0797 53.4483 L-8.9826 53.6466 Z" data-l="n" stroke="#8a9a91" stroke-width="0.04" fill="#f4eee0" />
+<path d="M-17 59.78 L-17 49.65 L-6.2 49.65 L-6.2 56.8" data-l="n" stroke="#8a9a91" stroke-width="0.04" fill="none" stroke-dasharray="0.2475 0.1525" />
+<path d="M-6.2 58.25 L-6.2 59.78" data-l="n" stroke="#8a9a91" stroke-width="0.04" fill="none" stroke-dasharray="0.2475 0.1525" />
+<path d="M-6.2 56.8 L-6.2 58.25" data-l="po" stroke="#ba581d" stroke-width="0.11" fill="none" />
+<path d="M-5.29 51.66 L-3.11 51.66 L-3.11 53.14 L-5.29 53.14 Z" data-l="m" stroke="#877966" stroke-width="0.045" fill="#f4f0e8" />
+<path d="M-4.83 52.135 L-3.57 52.135 L-3.57 52.665 L-4.83 52.665 Z" data-l="b" stroke="#286aa5" stroke-width="0.1325" fill="#cae6e9" />
+<path d="M-3.5946 13.9719 L-8.3 17.8 L-17.7 18.15 L-17.7 33 L-17.7 49 L-13.36 52.87" data-l="ov" stroke="#057e81" stroke-width="0.125" fill="none" />
+<path d="M-5.6987 15.1783 L-5.9473 15.8859 L-5.2039 15.7865" data-l="ov" stroke="#057e81" stroke-width="0.125" fill="none" />
+<path d="M-12.3756 17.5595 L-13.0 17.975 L-12.3465 18.3429" data-l="ov" stroke="#057e81" stroke-width="0.125" fill="none" />
+<path d="M-18.092 24.9356 L-17.7 25.575 L-17.308 24.9356" data-l="ov" stroke="#057e81" stroke-width="0.125" fill="none" />
+<path d="M-18.092 40.3606 L-17.7 41.0 L-17.308 40.3606" data-l="ov" stroke="#057e81" stroke-width="0.125" fill="none" />
+<path d="M-16.2681 50.8021 L-15.53 50.935 L-15.7463 50.2169" data-l="ov" stroke="#057e81" stroke-width="0.125" fill="none" />
+<circle cx="-8.3" cy="17.8" r="0.26" data-l="ov" stroke="#057e81" stroke-width="0.125" fill="#fffefa" />
+<circle cx="-17.7" cy="18.15" r="0.26" data-l="ov" stroke="#057e81" stroke-width="0.125" fill="#fffefa" />
+<circle cx="-17.7" cy="33" r="0.26" data-l="ov" stroke="#057e81" stroke-width="0.125" fill="#fffefa" />
+<circle cx="-17.7" cy="49" r="0.26" data-l="ov" stroke="#057e81" stroke-width="0.125" fill="#fffefa" />
+<circle cx="-13.36" cy="52.87" r="0.26" data-l="ov" stroke="#057e81" stroke-width="0.125" fill="#fffefa" />
+<path d="M-11.6 54.88 L-11.6 58.17" data-l="so" stroke="#b8592e" stroke-width="0.115" fill="none" />
+<circle cx="-11.6" cy="54.88" r="0.26" data-l="so" stroke="#b8592e" stroke-width="0.115" fill="#fffefa" />
+<circle cx="-11.6" cy="58.17" r="0.26" data-l="so" stroke="#b8592e" stroke-width="0.115" fill="#fffefa" />
+<path d="M-13.05 54.57 L-13.45 57.97" data-l="rm" stroke="#68419a" stroke-width="0.13" fill="none" />
+<circle cx="-13.05" cy="54.57" r="0.26" data-l="rm" stroke="#68419a" stroke-width="0.13" fill="#fffefa" />
+<circle cx="-13.45" cy="57.97" r="0.26" data-l="rm" stroke="#68419a" stroke-width="0.13" fill="#fffefa" />
+<path d="M-11.6 58.17 L-11.6 59.35" data-l="so" stroke="#b8592e" stroke-width="0.115" fill="none" />
+<circle cx="-11.6" cy="58.17" r="0.26" data-l="so" stroke="#b8592e" stroke-width="0.115" fill="#fffefa" />
+<circle cx="-11.6" cy="59.35" r="0.26" data-l="so" stroke="#b8592e" stroke-width="0.115" fill="#fffefa" />
+<path d="M-13.45 57.97 L-13.45 59.35" data-l="rm" stroke="#68419a" stroke-width="0.13" fill="none" />
+<circle cx="-13.45" cy="57.97" r="0.26" data-l="rm" stroke="#68419a" stroke-width="0.13" fill="#fffefa" />
+<circle cx="-13.45" cy="59.35" r="0.26" data-l="rm" stroke="#68419a" stroke-width="0.13" fill="#fffefa" />
+<circle cx="-13.45" cy="57.97" r="0.605" data-l="rm" stroke="#68419a" stroke-width="0.13" fill="#eee7f6" />
+<text data-l="ov" transform="translate(-19.24 27.5) rotate(0)" y="0.1767" paint-order="stroke" stroke="#fffefa" stroke-width="0.1055" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.5275" fill="#057e81">E1</text>
+<path d="M-2.4 13 L-1.32 17.86 L-1.32 45.3 L-15.5 45.3" data-l="g" stroke="#007662" stroke-width="0.1225" fill="none" stroke-dasharray="0.2475 0.1525" />
+<path d="M-15 41.45 L-15 48.7" data-l="g" stroke="#007662" stroke-width="0.1225" fill="none" stroke-dasharray="0.2475 0.1525" />
+<path d="M-9 41.45 L-9 48.7" data-l="g" stroke="#007662" stroke-width="0.1225" fill="none" stroke-dasharray="0.2475 0.1525" />
+<path d="M-3 41.45 L-3 48.7" data-l="g" stroke="#007662" stroke-width="0.1225" fill="none" stroke-dasharray="0.2475 0.1525" />
+<text data-l="jc" transform="translate(-11.6 52.46) rotate(0)" y="0.1633" paint-order="stroke" stroke="#fffefa" stroke-width="0.0975" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.4875" fill="#557838">JC1</text>
+<text data-l="b" transform="translate(-4.14 54.54) rotate(0)" y="0.1591" paint-order="stroke" stroke="#fffefa" stroke-width="0.095" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.475" fill="#286aa5">BC1</text>
+<path d="M-0.32 10.66 L-0.32 17.64 L-17.18 17.64 L-17.18 58.05 L-14.08 58.05" data-l="qa" stroke="#bc5036" stroke-width="0.08" fill="none" stroke-dasharray="0.2475 0.1525" />
+<path d="M-0.49 10.35 L-0.15 10.35 L-0.15 10.97 L-0.49 10.97 Z" data-l="qa" stroke="#bc5036" stroke-width="0.08" fill="#bc5036" />
+<text data-l="qa" transform="translate(1.78 10.66) rotate(0)" y="0.1876" paint-order="stroke" stroke="#fffefa" stroke-width="0.112" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.56" fill="#bc5036">Q3</text>
+<text data-l="a" transform="translate(-9.52 61.69) rotate(0)" y="0.2178" paint-order="stroke" stroke="#fffefa" stroke-width="0.13" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.65" fill="#7a4d37">RUA NORTE</text>
+<text data-l="t" transform="translate(-12.4 9.51) rotate(0)" y="0.2295" paint-order="stroke" stroke="#fffefa" stroke-width="0.137" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.685" fill="#1c3936">CASA    /    FUNDOS</text>
+<text data-l="ov" transform="translate(-7.8 16.51) rotate(0)" y="0.1717" paint-order="stroke" stroke="#fffefa" stroke-width="0.1025" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.5125" fill="#057e81">CP1</text>
+<text data-l="ov" transform="translate(-19.88 18.2) rotate(0)" y="0.1717" paint-order="stroke" stroke="#fffefa" stroke-width="0.1025" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.5125" fill="#057e81">B</text>
+<text data-l="ov" transform="translate(-19.44 33) rotate(0)" y="0.1717" paint-order="stroke" stroke="#fffefa" stroke-width="0.1025" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.5125" fill="#057e81">C</text>
+<text data-l="ov" transform="translate(-19.44 49) rotate(0)" y="0.1717" paint-order="stroke" stroke="#fffefa" stroke-width="0.1025" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.5125" fill="#057e81">D</text>
+<text data-l="eq" transform="translate(18.5 10.44) rotate(0)" y="0.3308" paint-order="stroke" stroke="#fffefa" stroke-width="0.1975" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.9875" fill="#162e3b">C1     /     20.000 L</text>
+<text data-l="a" transform="translate(18.5 12.14) rotate(0)" y="0.227" paint-order="stroke" stroke="#fffefa" stroke-width="0.1355" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.6775" fill="#7a4d37">Duas funções para a água de chuva</text>
+<path d="M6.41 16.4 L10.53 16.4" data-l="ov" stroke="#057e81" stroke-width="0.125" fill="none" />
+<text data-l="ov" transform="translate(21.41 16.4) rotate(0)" y="0.2454" paint-order="stroke" stroke="#fffefa" stroke-width="0.1465" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.7325" fill="#057e81">E1     /     EXCESSO</text>
+<text data-l="t" transform="translate(21.04 18.59) rotate(0)" y="0.2035" paint-order="stroke" stroke="#fffefa" stroke-width="0.1215" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.6075" fill="#1c3936">52,14 m de percurso pela lateral</text>
+<text data-l="t" transform="translate(21.04 20.14) rotate(0)" y="0.2035" paint-order="stroke" stroke="#fffefa" stroke-width="0.1215" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.6075" fill="#1c3936">Queda de 24,5 cm até o jardim</text>
+<text data-l="t" transform="translate(21.04 21.69) rotate(0)" y="0.2035" paint-order="stroke" stroke="#fffefa" stroke-width="0.1215" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.6075" fill="#1c3936">CP1, B, C e D para inspeção</text>
+<path d="M6.41 27.5 L10.53 27.5" data-l="g" stroke="#007662" stroke-width="0.1225" fill="none" stroke-dasharray="0.2475 0.1525" />
+<text data-l="g" transform="translate(21.41 27.5) rotate(0)" y="0.2454" paint-order="stroke" stroke="#fffefa" stroke-width="0.1465" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.7325" fill="#007662">B2P     /     POMAR</text>
+<text data-l="t" transform="translate(21.04 29.69) rotate(0)" y="0.2035" paint-order="stroke" stroke="#fffefa" stroke-width="0.1215" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.6075" fill="#1c3936">Gotejo setorizado proposto</text>
+<text data-l="t" transform="translate(21.04 31.24) rotate(0)" y="0.2035" paint-order="stroke" stroke="#fffefa" stroke-width="0.1215" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.6075" fill="#1c3936">46,60 m até a distribuição</text>
+<text data-l="t" transform="translate(21.04 32.79) rotate(0)" y="0.2035" paint-order="stroke" stroke="#fffefa" stroke-width="0.1215" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.6075" fill="#1c3936">Seis frutíferas no setor inicial</text>
+<path d="M6.41 38.6 L10.53 38.6" data-l="qa" stroke="#bc5036" stroke-width="0.08" fill="none" stroke-dasharray="0.2475 0.1525" />
+<text data-l="qa" transform="translate(21.41 38.6) rotate(0)" y="0.2454" paint-order="stroke" stroke="#fffefa" stroke-width="0.1465" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.7325" fill="#bc5036">Q3     /     FACHADA</text>
+<text data-l="t" transform="translate(21.04 40.79) rotate(0)" y="0.2035" paint-order="stroke" stroke="#fffefa" stroke-width="0.1215" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.6075" fill="#1c3936">Painel leste   •   foto 53</text>
+<text data-l="t" transform="translate(21.04 42.34) rotate(0)" y="0.2035" paint-order="stroke" stroke="#fffefa" stroke-width="0.1215" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.6075" fill="#1c3936">67,35 m de rota até o poço</text>
+<text data-l="t" transform="translate(21.04 43.89) rotate(0)" y="0.2035" paint-order="stroke" stroke="#fffefa" stroke-width="0.1215" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.6075" fill="#1c3936">C21 no QDE   •   folha 28</text>
+<path d="M6.41 49.7 L10.53 49.7" data-l="b" stroke="#286aa5" stroke-width="0.1325" fill="none" />
+<text data-l="b" transform="translate(21.41 49.7) rotate(0)" y="0.2454" paint-order="stroke" stroke="#fffefa" stroke-width="0.1465" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.7325" fill="#286aa5">BC1     /     CABRAS</text>
+<text data-l="t" transform="translate(21.04 51.89) rotate(0)" y="0.2035" paint-order="stroke" stroke="#fffefa" stroke-width="0.1215" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.6075" fill="#1c3936">Bebedouro móvel em piso seco</text>
+<text data-l="t" transform="translate(21.04 53.44) rotate(0)" y="0.2035" paint-order="stroke" stroke="#fffefa" stroke-width="0.1215" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.6075" fill="#1c3936">Abastecimento manual com água limpa</text>
+<text data-l="t" transform="translate(21.04 54.99) rotate(0)" y="0.2035" paint-order="stroke" stroke="#fffefa" stroke-width="0.1215" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.6075" fill="#1c3936">Separado da chuva e de CB1</text>
 </svg>

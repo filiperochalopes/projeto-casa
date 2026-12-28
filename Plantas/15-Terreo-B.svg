@@ -223,9 +223,9 @@
 <path d="M11.1485 5.819 L11.6515 5.819 L11.6515 7.369 L11.1485 7.369 Z" data-l="m" stroke="#877966" stroke-width="0.018" fill="#e8dccb" />
 <path d="M10.76 6.384 L11.18 6.384 L11.18 6.83 L10.76 6.83 Z" data-l="m" stroke="#877966" stroke-width="0.018" fill="#fffefa" />
 <path d="M10.817 6.41 L10.817 6.81" data-l="m" stroke="#877966" stroke-width="0.018" fill="none" />
-<text data-l="t" transform="translate(3.14 3.528) rotate(0)" y="0.0838" paint-order="stroke" stroke="#fffefa" stroke-width="0.05" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.25" fill="#1c3936">QUARTO 1</text>
-<text data-l="t" transform="translate(9.95 3.36) rotate(0)" y="0.0838" paint-order="stroke" stroke="#fffefa" stroke-width="0.05" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.25" fill="#1c3936">QUARTO 2</text>
-<text data-l="t" transform="translate(9.744 6.19) rotate(0)" y="0.0838" paint-order="stroke" stroke="#fffefa" stroke-width="0.05" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.25" fill="#1c3936">QUARTO 3</text>
+<text data-l="t" transform="translate(3.14 3.528) rotate(0)" y="0.0838" paint-order="stroke" stroke="#fffefa" stroke-width="0.05" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.25" fill="#1c3936">SUÍTE 1</text>
+<text data-l="t" transform="translate(9.95 3.36) rotate(0)" y="0.0838" paint-order="stroke" stroke="#fffefa" stroke-width="0.05" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.25" fill="#1c3936">QUARTO A</text>
+<text data-l="t" transform="translate(9.744 6.19) rotate(0)" y="0.0838" paint-order="stroke" stroke="#fffefa" stroke-width="0.05" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.25" fill="#1c3936">QUARTO B</text>
 <path d="M6.95 10.05 L7.275 10.05 L7.275 10.2 L6.95 10.2 Z" data-l="w" stroke="#273433" stroke-width="0.028" fill="#344643" />
 <path d="M7.275 10.093 L8.225 10.093" data-l="d" stroke="#a66039" stroke-width="0.023" fill="none" />
 <path d="M7.275 10.157 L8.225 10.157" data-l="d" stroke="#a66039" stroke-width="0.023" fill="none" />

@@ -86,9 +86,15 @@
 <path d="M0.04 1.63 L0.41 1.63 L0.41 4.5 L0.04 4.5 Z" data-l="m" stroke="#877966" stroke-width="0.018" fill="#e8dccb" />
 <path d="M0.04 2.5867 L0.41 2.5867" data-l="m" stroke="#877966" stroke-width="0.018" fill="none" />
 <path d="M0.04 3.5433 L0.41 3.5433" data-l="m" stroke="#877966" stroke-width="0.018" fill="none" />
-<path d="M0.5 0.156 L2.42 0.156 L2.42 0.884 L0.5 0.884 Z" data-l="m" stroke="#877966" stroke-width="0.018" fill="#e8dccb" />
-<path d="M1.227 1.015 L1.673 1.015 L1.673 1.435 L1.227 1.435 Z" data-l="m" stroke="#877966" stroke-width="0.018" fill="#fffefa" />
-<path d="M1.252 1.385 L1.648 1.385" data-l="m" stroke="#877966" stroke-width="0.018" fill="none" />
+<path d="M3.64 1.12 L4.46 1.12 L4.46 3.32 L3.64 3.32 Z" data-l="m" stroke="#877966" stroke-width="0.018" fill="#e8dccb" />
+<path d="M3.001 2.01 L3.447 2.01 L3.447 2.43 L3.001 2.43 Z" data-l="m" stroke="#877966" stroke-width="0.018" fill="#fffefa" />
+<path d="M3.026 2.38 L3.422 2.38" data-l="m" stroke="#877966" stroke-width="0.018" fill="none" />
+<path d="M4 1.3 L4.184 1.88" data-l="eq" stroke="#162e3b" stroke-width="0.043" fill="none" />
+<path d="M4.184 1.92 L4.184 2.52" data-l="eq" stroke="#162e3b" stroke-width="0.043" fill="none" />
+<path d="M4.184 2.56 L4 3.14" data-l="eq" stroke="#162e3b" stroke-width="0.043" fill="none" />
+<path d="M3.79 2 L3.94 2 L3.94 2.44 L3.79 2.44 Z" data-l="n" stroke="#8a9a91" stroke-width="0.016" fill="#fffefa" />
+<text data-l="a" transform="translate(1.82 3.26) rotate(0)" y="0.063" paint-order="stroke" stroke="#fffefa" stroke-width="0.0376" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.188" fill="#7a4d37">CARPETE MODULAR</text>
+<text data-l="v" transform="translate(1.82 1.16) rotate(0)" y="0.0687" paint-order="stroke" stroke="#fffefa" stroke-width="0.041" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.205" fill="#277b87">VISOR LIVRE</text>
 <path d="M2.338 3.776 L3.234 3.776 L3.234 4.914 L2.338 4.914 Z" data-l="m" stroke="#877966" stroke-width="0.018" fill="#fffefa" />
 <path d="M6 7.15 L9.4 7.15 L9.4 7.95 L6 7.95 Z" data-l="m" stroke="#877966" stroke-width="0.018" fill="#e8dccb" />
 <path d="M8.64 5.42 L11.07 5.42 L11.07 5.92 L8.64 5.92 Z" data-l="m" stroke="#877966" stroke-width="0.018" fill="#e8dccb" />
@@ -115,7 +121,7 @@
 <text data-l="a" transform="translate(7.12 14.487) rotate(0)" y="0.0703" paint-order="stroke" stroke="#fffefa" stroke-width="0.042" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.21" fill="#7a4d37">VAGA</text>
 <path d="M9.33 12.125 L11.01 12.125 L11.01 12.295 L9.33 12.295 Z" data-l="m" stroke="#877966" stroke-width="0.018" fill="#dbd6cb" />
 <text data-l="a" transform="translate(10.17 14.487) rotate(0)" y="0.0703" paint-order="stroke" stroke="#fffefa" stroke-width="0.042" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.21" fill="#7a4d37">VAGA</text>
-<text data-l="t" transform="translate(2.29 2.86) rotate(0)" y="0.0838" paint-order="stroke" stroke="#fffefa" stroke-width="0.05" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.25" fill="#1c3936">ESCRITÓRIO</text>
+<text data-l="t" transform="translate(1.82 2.84) rotate(0)" y="0.0838" paint-order="stroke" stroke="#fffefa" stroke-width="0.05" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.25" fill="#1c3936">ESCRITÓRIO</text>
 <text data-l="t" transform="translate(9.2 2.622) rotate(0)" y="0.0838" paint-order="stroke" stroke="#fffefa" stroke-width="0.05" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.25" fill="#1c3936">DEPÓSITO</text>
 <text data-l="t" transform="translate(2.24 7.884) rotate(0)" y="0.0838" paint-order="stroke" stroke="#fffefa" stroke-width="0.05" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.25" fill="#1c3936">CASA TÉCNICA</text>
 <text data-l="t" transform="translate(8.1 6.539) rotate(0)" y="0.0838" paint-order="stroke" stroke="#fffefa" stroke-width="0.05" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.25" fill="#1c3936">OFICINA</text>

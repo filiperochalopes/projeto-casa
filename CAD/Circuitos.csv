@@ -1,11 +1,11 @@
 ﻿ID;Uso;Estado;Folha;Símbolos;Perfil;Proteção preliminar;Quadro;V (hipótese);VA previstos;Fração noite;Fração casa ocupada;Fração chuva;Ida m;Par em rede 220/127;Fase em rede 380/220;Ib A;DJ teste A;Fase teste mm²;Queda trecho %;Modelo definitivo;Icc kA;Proteção validada;Observações
 C01;Luz do subsolo;Proposto;25;9;B;Sobrecorrente, PE e DR até 30 mA;QDG;220;1400;0,25;0,4;0,5;26;BC;B;6,36;10;1,5;2,26;;;;Hipóteses. Rever pelo trajeto e cargas reais.
-C02;Escritório;Proposto;25;6;B;Sobrecorrente, PE e DR até 30 mA;QDG;220;1200;0,2;0,2;0,15;18;AB;A;5,45;10;2,5;0,8;;;;Hipóteses. Rever pelo trajeto e cargas reais.
+C02;Escritório e três telas;Proposto;25;6;B;Sobrecorrente, PE e DR até 30 mA;QDG;220;1200;0,2;0,2;0,15;18;AB;A;5,45;10;2,5;0,8;;;;Hipóteses. Rever pelo trajeto e cargas reais.
 C03;Bancada da oficina;Proposto;25;4;B;Sobrecorrente, PE e DR até 30 mA;QDG;220;2200;0;0,4;0;18;CA;C;10,0;10;2,5;1,47;;;;Hipóteses. Rever pelo trajeto e cargas reais.
 C04;Garagem e apoio técnico;Proposto;25;6;B;Sobrecorrente, PE e DR até 30 mA;QDG;220;1200;0,1;0,1;0,05;24;BC;B;5,45;10;2,5;1,07;;;;Hipóteses. Rever pelo trajeto e cargas reais.
 C05;Luz do térreo e escada;Proposto;26;20;B;Sobrecorrente, PE e DR até 30 mA;QDG;220;2600;0,45;0,65;0,25;32;BC;B;11,82;16;4;1,93;;;;Hipóteses. Rever pelo trajeto e cargas reais.
-C06;Quartos 1 e 2;Proposto;26;8;A;Sobrecorrente, PE e DR conforme uso;QDG;220;800;0,25;0,2;0,25;23;BC;B;3,64;10;2,5;0,68;;;;Hipóteses. Rever pelo trajeto e cargas reais.
-C07;Quarto 3 e salão;Proposto;26;11;A;Sobrecorrente, PE e DR conforme uso;QDG;220;1200;0,25;0,35;0,2;30;CA;C;5,45;10;2,5;1,34;;;;Hipóteses. Rever pelo trajeto e cargas reais.
+C06;Suíte 1 e quarto;Proposto;26;8;A;Sobrecorrente, PE e DR conforme uso;QDG;220;800;0,25;0,2;0,25;23;BC;B;3,64;10;2,5;0,68;;;;Hipóteses. Rever pelo trajeto e cargas reais.
+C07;Suíte 2 e salão;Proposto;26;11;A;Sobrecorrente, PE e DR conforme uso;QDG;220;1200;0,25;0,35;0,2;30;CA;C;5,45;10;2,5;1,34;;;;Hipóteses. Rever pelo trajeto e cargas reais.
 C08;Lavatórios do térreo;Proposto;26;3;B;Sobrecorrente, PE e DR até 30 mA;QDG;220;1800;0,15;0,1;0,05;21;AB;A;8,18;10;2,5;1,41;;;;Hipóteses. Rever pelo trajeto e cargas reais.
 C09;Bancada da cozinha;Proposto;26;5;B;Sobrecorrente, PE e DR até 30 mA;QDG;220;2000;0,1;0,85;0,2;16;CA;C;9,09;10;2,5;1,19;;;;Hipóteses. Rever pelo trajeto e cargas reais.
 C10;Cooktop a confirmar;A confirmar;26;1;B;Sobrecorrente, PE e DR até 30 mA;QDG;220;6500;0;0;0;19;;;;;;;;;;Reserva fora da soma
@@ -19,7 +19,7 @@ C17;E17 · tomada interna;Proposto;24;1;C;DDR exclusivo até 30 mA, PE e corte n
 C18;B4 · pressão para H17;Proposto;28;1;M;Motor, comando, PE, DR aplicável e seccionamento;QDG;220;1000;0;0;0;23;AB;A;4,55;10;2,5;0,86;;;;Hipóteses. Rever pelo trajeto e cargas reais.
 C19;B1 · caixa superior;Proposto;28;1;M;Motor, comando, PE, DR aplicável e seccionamento;QDG;220;1200;0,25;1;0;24;BC;B;5,45;10;2,5;1,07;;;;Hipóteses. Rever pelo trajeto e cargas reais.
 C20;B2 · água de chuva;Proposto;28;1;M;Motor, comando, PE, DR aplicável e seccionamento;QDG;220;1000;0;0,25;0;21;BC;B;4,55;10;2,5;0,78;;;;Hipóteses. Rever pelo trajeto e cargas reais.
-C21;Q3 e B3 · emergência;Proposto;28;1;E;Q3, proteção de motor e transferência independente;QDE;220;1500;0;0;1;54;BC;B;6,82;10;6;1,26;;;;Hipóteses. Rever pelo trajeto e cargas reais.
+C21;Q3 e B3 · emergência;Proposto;28;1;E;Q3, proteção de motor e transferência independente;QDE;220;1500;0;0;1;82;BC;B;6,82;10;10;1,14;;;;Hipóteses. Rever pelo trajeto e cargas reais.
 C22;Iluminação do caminho;Proposto;28;6;B;Sobrecorrente, PE e DR até 30 mA;QDG;220;600;1;0,5;1;77;AB;A;2,73;10;2,5;1,72;;;;Hipóteses. Rever pelo trajeto e cargas reais.
 C23;Portão e controle;Proposto;28;1;M;Motor, comando, PE, DR aplicável e seccionamento;QDG;220;800;0;0,2;0,2;62;CA;C;3,64;10;2,5;1,84;;;;Hipóteses. Rever pelo trajeto e cargas reais.
 C24;Lago · apoio a estudar;A confirmar;28;1;X;Área especial. Estudar zonas e proteção específica;QDG;220;600;0;0;0;36;;;;;;;;;;Reserva fora da soma

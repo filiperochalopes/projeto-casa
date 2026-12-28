@@ -15,7 +15,7 @@
 <path d="M0.2 2.993 L13.6 2.993 L13.6 3.949 L0.2 3.949 Z" data-l="base" stroke="#bdb7a7" stroke-width="0.015" fill="#fffefa" />
 <text data-l="t" transform="translate(1.2 3.471) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.25" fill="#1c3936">C02</text>
 <text data-l="eq" transform="translate(2.57 3.471) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.25" fill="#162e3b">25</text>
-<text data-l="t" transform="translate(6.92 3.471) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.25" fill="#1c3936">Escritório</text>
+<text data-l="t" transform="translate(6.92 3.471) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.25" fill="#1c3936">Escritório e três telas</text>
 <text data-l="eq" transform="translate(10.73 3.471) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.25" fill="#162e3b">6</text>
 <text data-l="eq" transform="translate(12.396 3.471) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.25" fill="#162e3b">B</text>
 <path d="M0.2 3.949 L13.6 3.949 L13.6 4.905 L0.2 4.905 Z" data-l="base" stroke="#bdb7a7" stroke-width="0.015" fill="#f2f6f2" />
@@ -39,13 +39,13 @@
 <path d="M0.2 6.817 L13.6 6.817 L13.6 7.773 L0.2 7.773 Z" data-l="base" stroke="#bdb7a7" stroke-width="0.015" fill="#fffefa" />
 <text data-l="t" transform="translate(1.2 7.295) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.25" fill="#1c3936">C06</text>
 <text data-l="eq" transform="translate(2.57 7.295) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.25" fill="#162e3b">26</text>
-<text data-l="t" transform="translate(6.92 7.295) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.25" fill="#1c3936">Quartos 1 e 2</text>
+<text data-l="t" transform="translate(6.92 7.295) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.25" fill="#1c3936">Suíte 1 e quarto</text>
 <text data-l="eq" transform="translate(10.73 7.295) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.25" fill="#162e3b">8</text>
 <text data-l="eq" transform="translate(12.396 7.295) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.25" fill="#162e3b">A</text>
 <path d="M0.2 7.773 L13.6 7.773 L13.6 8.729 L0.2 8.729 Z" data-l="base" stroke="#bdb7a7" stroke-width="0.015" fill="#f2f6f2" />
 <text data-l="t" transform="translate(1.2 8.251) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.25" fill="#1c3936">C07</text>
 <text data-l="eq" transform="translate(2.57 8.251) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.25" fill="#162e3b">26</text>
-<text data-l="t" transform="translate(6.92 8.251) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.25" fill="#1c3936">Quarto 3 e salão</text>
+<text data-l="t" transform="translate(6.92 8.251) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.25" fill="#1c3936">Suíte 2 e salão</text>
 <text data-l="eq" transform="translate(10.73 8.251) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.25" fill="#162e3b">11</text>
 <text data-l="eq" transform="translate(12.396 8.251) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.25" fill="#162e3b">A</text>
 <path d="M0.2 8.729 L13.6 8.729 L13.6 9.685 L0.2 9.685 Z" data-l="base" stroke="#bdb7a7" stroke-width="0.015" fill="#fffefa" />

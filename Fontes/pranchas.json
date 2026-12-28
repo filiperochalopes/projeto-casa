@@ -19,7 +19,7 @@
           "Chafariz, banco de 2 m e árvore de sombra.",
           "Gramado de brincar com traves removíveis.",
           "Limite tracejado sem cerca física.",
-          "JC1 · jardim de chuva na borda do pomar."
+          "JC1 · jardim entre o pomar e a Rua Norte."
         ]
       ],
       [
@@ -57,8 +57,9 @@
       [
         "Área de trabalho",
         [
-          "Escritório com visor para o lago.",
-          "Vão do visor de 3,60 × 1,40 m.",
+          "Mesa lateral de 2,20 m com três telas.",
+          "Visor livre de 3,60 × 1,40 m.",
+          "Carpete modular sobre base seca.",
           "Oficina com bancada e depósito ao fundo."
         ]
       ],
@@ -82,14 +83,14 @@
   ],
   [
     "03-Terreo-C",
-    "Térreo   /   Social e suíte 3",
+    "Térreo   /   Social e suíte 2",
     "±0,00 m     •     PRINCIPAL   /   C",
     [
       [
         "Acessos   /   C",
         [
           "Social 1 pelo salão, com exaustão EX1.",
-          "O antigo Social 2 atende só à suíte 3.",
+          "O antigo Social 2 atende só à suíte 2.",
           "Uma cuba e ducha de 1,10 × 1,155 m cada.",
           "EX1 segue pelo forro até a fachada."
         ]
@@ -97,8 +98,8 @@
       [
         "Área íntima",
         [
-          "Q1 com banho próprio e closet de entrada.",
-          "Q2 e Q3 com 0,93 m de passagem no closet.",
+          "Suíte 1 com banho próprio e closet.",
+          "Quarto e suíte 2 com 0,93 m nos closets.",
           "Closets com reboco e interiores brancos."
         ]
       ],
@@ -114,7 +115,7 @@
         "Como comparar",
         [
           "Compare as folhas 03, 06 e 15.",
-          "Detalhe da suíte 3 na folha 17.",
+          "Detalhe da suíte 2 na folha 17.",
           "Sentidos de giro das portas são indicativos."
         ]
       ]
@@ -224,8 +225,8 @@
       [
         "Área íntima",
         [
-          "Q1 com banho próprio e closet de entrada.",
-          "Q2 e Q3 com 0,93 m de passagem no closet.",
+          "Suíte 1 com banho próprio e closet.",
+          "Closets menores com passagem de 0,93 m.",
           "Closets com reboco e interiores brancos."
         ]
       ],
@@ -241,7 +242,7 @@
         "Como comparar",
         [
           "Compare as folhas 03, 06 e 15.",
-          "Detalhe da suíte 3 na folha 17.",
+          "Detalhe da suíte 2 na folha 17.",
           "Sentidos de giro das portas são indicativos."
         ]
       ]
@@ -465,7 +466,7 @@
       [
         "Ramais   /   C + I",
         [
-          "Social 1 e banho privativo do quarto 3.",
+          "Social 1 e banho privativo da suíte 2.",
           "Suíte com banho de casal e uma ducha.",
           "Compare as folhas 03 e 04 e a cena 19."
         ]
@@ -599,8 +600,8 @@
       [
         "Área íntima",
         [
-          "Q1 com banho próprio e closet de entrada.",
-          "Q2 e Q3 com 0,93 m de passagem no closet.",
+          "Suíte 1 com banho próprio e closet.",
+          "Closets menores com passagem de 0,93 m.",
           "Closets com reboco e interiores brancos."
         ]
       ],
@@ -616,7 +617,7 @@
         "Como comparar",
         [
           "Compare as folhas 03, 06 e 15.",
-          "Detalhe da suíte 3 na folha 17.",
+          "Detalhe da suíte 2 na folha 17.",
           "Sentidos de giro das portas são indicativos."
         ]
       ]
@@ -664,14 +665,14 @@
     ]
   ],
   [
-    "17-Suite-3",
-    "Suíte 3 e Social 1",
+    "17-Suite-2",
+    "Suíte 2 e Social 1",
     "TÉRREO    /    PROPOSTA C",
     [
       [
         "Uso independente",
         [
-          "O quarto 3 tem acesso privativo ao banho.",
+          "A suíte 2 tem acesso privativo ao banho.",
           "A parede do salão fecha o antigo acesso.",
           "Uma cuba e ducha de 1,10 × 1,155 m cada."
         ]
@@ -736,9 +737,9 @@
         ]
       ],
       [
-        "Quarto 1",
+        "Suíte 1",
         [
-          "O limite do quarto permanece em seu eixo.",
+          "O limite da suíte permanece em seu eixo.",
           "A passagem lateral atende a varanda.",
           "Conferir obra, rodapés e eletrodomésticos."
         ]
@@ -747,129 +748,128 @@
   ],
   [
     "19-Jardim-Chuva",
-    "Cisterna e jardim de chuva",
-    "PLANTA   /   NÍVEIS PROPOSTOS",
+    "Da cisterna à rua norte",
+    "IMPLANTAÇÃO    /    JARDIM E POMAR",
     [
       [
-        "01   /   Saída de C1",
+        "01   /   Gramado",
         [
-          "O extravasor E1 trabalha por gravidade.",
-          "CP1 permite acessar o trecho enterrado.",
-          "Na boca, prever tela removível e pedras",
-          "para dissipar energia e evitar erosão."
+          "Área de jogo livre, sem painel ou bacia.",
+          "A chuva segue em E1 pela lateral.",
+          "Verificar raízes e caixas de inspeção.",
+          "A bomba B3 fica em poço fechado."
         ]
       ],
       [
-        "02   /   Jardim rebaixado",
+        "02   /   Água para o pomar",
         [
-          "JC1 fica entre o pomar e o gramado.",
-          "A lâmina azul delimita o nível de S1.",
-          "Estudar infiltração e tempo de drenagem.",
-          "Preservar fundações, raízes e saneamento."
+          "Reservar filtro e setorização na linha B2P.",
+          "Avaliar pressão e vazão disponíveis em B2,",
+          "qualidade da água e usos permitidos.",
+          "O extravasor continua independente."
         ]
       ],
       [
-        "03   /   Chuvas fortes",
+        "03   /   Controle",
         [
-          "S1 recolhe a sobra para a caixa CP2.",
-          "S2 leva à bomba B3 por caminho próprio.",
-          "Confirmar receptor, cotas e autorização.",
-          "Prever rota superficial se houver obstrução."
+          "Q3 fixado à parede externa da casa.",
+          "Caminhos elétricos e água separados.",
+          "Rever cruzamentos em corte, comando,",
+          "proteção e parada local para serviço."
         ]
       ],
       [
-        "04   /   Conferência",
+        "04   /   Rua Norte",
         [
-          "Validar topografia, lençol e separações.",
-          "Checar recobrimento e interferências.",
-          "O lago, a horta e CB1 ficam fora da linha.",
-          "Ver os cortes na prancha 20."
+          "G e R são esperas dentro do terreno.",
+          "Só conectar após projeto e autorização.",
+          "Ver cortes 20, 22 e detalhe 21."
         ]
       ]
     ]
   ],
   [
     "20-Cortes-Chuva",
-    "Percurso da água",
-    "CORTES LOCAIS   /   COTAS EM METROS",
+    "Jardim   /   perfil e cotas",
+    "COTAS DE ESTUDO    •    METROS",
     [
       [
-        "A   /   Cota de partida",
+        "Traçado de E1",
         [
-          "E1 sai de C1 sem depender de bomba.",
-          "Checar o nível útil do reservatório e a",
-          "cota de chegada da coleta do telhado.",
-          "Validar a cobertura rasa junto à saída."
+          "Perfil desenvolvido e ampliado na vertical.",
+          "Fundo do tubo de −0,46 a −0,705 m.",
+          "Queda média de 0,47%. Verificar vazão,",
+          "recobrimento, perdas e risco de retorno."
         ]
       ],
       [
-        "B   /   Deságue",
+        "Leito e taludes",
         [
-          "A boca está 8 cm acima da grelha.",
-          "A diferença de cotas não garante proteção",
-          "contra remanso. Checar perdas, vazões,",
-          "nível do receptor e risco de retorno."
+          "Fundo com 5,30 × 2,60 m. Taludes 3H/1V.",
+          "A depressão total mede 84 cm.",
+          "A lâmina até S1 é de 19 cm. Cerca de",
+          "2.793 L brutos antes de pedras e plantas."
         ]
       ],
       [
-        "C   /   Volume geométrico",
+        "Cheia",
         [
-          "Borda de 7,00 × 9,70 m. Leito elíptico",
-          "de 2,60 × 5,30 m. Cerca de 2.128 L até",
-          "a grelha, antes dos descontos por pedras",
-          "e vegetação. Volume útil a confirmar."
+          "A entrada fica 9,5 cm acima de S1 e",
+          "4,5 cm acima de S2. Verificar remanso",
+          "com as grelhas submersas e prever rota",
+          "superficial segura para falha das saídas."
         ]
       ],
       [
-        "Saída de emergência",
+        "Limites",
         [
-          "Trecho S1 até CP2 com cerca de 3,05 m.",
-          "O receptor precisa ser definido em campo.",
-          "S2 atua 5 cm acima de S1. Conferir",
-          "o poço da bomba no corte 22."
+          "Sondar o lençol e ensaiar a infiltração.",
+          "Ver estabilidade e afastamento do muro.",
+          "Evitar lâmina permanente. Se necessário,",
+          "reduzir a escavação e rever as cotas."
         ]
       ]
     ]
   ],
   [
     "21-Rua-Norte",
-    "Drenagem de emergência",
-    "PLANTA   /   ATÉ A TESTADA NORTE",
+    "Jardim e bebedouro",
+    "RUA NORTE    /    DETALHE",
     [
       [
-        "A   /   Traçado parcial",
+        "01   /   Borda do pomar",
         [
-          "Recorte das duas vias pluviais no pomar.",
-          "Demais redes e edificações omitidas.",
-          "Checar raízes, fundações, profundidades",
-          "e acesso para inspeção."
+          "Cerca com portão de serviço travado.",
+          "Acesso reservado a manutenção.",
+          "Controlar a erosão e conferir as raízes,",
+          "a fundação do muro e a área de manobra."
         ]
       ],
       [
-        "B   /   Redundância",
+        "02   /   S1 e S2",
         [
-          "O ramal roxo tem captação própria.",
-          "A bomba pode operar mesmo com S1 ou",
-          "CP2 obstruídas, se houver alimentação,",
-          "nível no poço e destino livre."
+          "CP2 até G com 1,18 m e queda de 1%.",
+          "A linha RM segue 1,38 m do eixo do poço",
+          "até R. As esperas ficam 65 cm para dentro.",
+          "Conferir conexões, curvas e cotas reais."
         ]
       ],
       [
-        "C   /   Cotas de estudo",
+        "03   /   Cabras",
         [
-          "CP2 fica a 30,10 m da testada. Se PG",
-          "for prolongada até a divisa a 1%, a cota",
-          "de fundo seria −1,461 m. Não equivale",
-          "à cota real da drenagem pública."
+          "Bebedouro removível, fora da cerca.",
+          "Usar água limpa, com troca e lavagem.",
+          "Sem ligação a JC1 ou à chuva armazenada.",
+          "Impedir o acesso dos animais à bacia."
         ]
       ],
       [
-        "D   /   Antes da obra",
+        "04   /   Condições",
         [
-          "Levantar níveis e vazões permitidas.",
-          "Confirmar autorização e proteção contra",
-          "retorno. Reservar solução de contenção",
-          "interna para falha simultânea."
+          "G e R aguardam destino autorizado.",
+          "Proteger contra retorno e travar B3 se",
+          "o receptor não estiver disponível.",
+          "Ver painel na fachada, prancha 28."
         ]
       ]
     ]
@@ -882,8 +882,8 @@
       [
         "01   /   Água alta",
         [
-          "S1 recebe primeiro, na cota −0,66 m.",
-          "S2 recebe a partir de −0,61 m e desvia",
+          "S1 recebe primeiro, na cota −0,80 m.",
+          "S2 recebe a partir de −0,75 m e desvia",
           "água para o poço PB3 fora do jardim.",
           "As admissões são separadas."
         ]
@@ -893,12 +893,12 @@
         [
           "Liga em −1,13 m e para em −1,47 m.",
           "Avisa nível alto em −0,91 m. A sonda",
-          "do jardim alerta à parte em −0,55 m.",
+          "do jardim alerta à parte em −0,69 m.",
           "Rever níveis, ciclos e submergência."
         ]
       ],
       [
-        "03   /   Painel Q3",
+        "03   /   Q3 na parede leste",
         [
           "Prever comando automático, proteção",
           "contra operação a seco, falha e retorno.",
@@ -1164,9 +1164,9 @@
         ]
       ],
       [
-        "Emergência no pomar",
+        "Emergência na fachada",
         [
-          "C21 segue até Q3, em roxo. A alimentação",
+          "Q3 na parede leste, em roxo. A alimentação",
           "de reserva passa por transferência própria.",
           "Ver folhas 21, 22 e 31. Alarme com fonte",
           "independente. Manter o painel acessível."

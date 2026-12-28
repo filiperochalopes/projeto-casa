@@ -1,10 +1,28 @@
 # Casa de sítio · Bahia
 
-**R18  /  28 de dezembro de 2026  /  Estudo preliminar**
+**R19  /  28 de dezembro de 2026  /  Estudo preliminar**
 
 Abra [Abrir.html](Abrir.html) na pasta do projeto. A consulta é offline. O arquivo de trabalho é [Casa-Sitio.blend](Casa-Sitio.blend) e o [caderno A3](Plantas.pdf) reúne as 35 folhas. As subpastas R10 e R11 preservam as revisões anteriores.
 
-## O que mudou na R18
+## O que mudou na R19
+
+[Suíte 1](Perspectivas/F60.jpg) · [Quarto](Perspectivas/F12.jpg) · [Suíte 2](Perspectivas/F45.jpg) · [Suíte master](Perspectivas/F15.jpg)
+
+A [R18](https://github.com/filiperochalopes/projeto-casa/tree/5d2a0b7d6d74fc17c8dcb3de9b62b93444199a7d) registra o jardim e o escritório antes da mudança. Na planta principal, a **suíte 1** tem o banheiro original junto à lavanderia. O **quarto** permanece sem banheiro próprio. A **suíte 2** incorpora o antigo Social 2. A **suíte master** fica no piso superior. Nas alternativas de térreo sem o segundo banho privativo, os dormitórios desse lado são Quarto A e Quarto B. Mantive os números dos circuitos, câmeras e pranchas para comparação entre versões.
+
+### Escritório no subsolo
+
+A [vista do lago](Perspectivas/F20.jpg) fica desobstruída. [Mesa e telas](Perspectivas/F58.jpg) encostam na lateral junto à parede da escada, antes da porta deslizante. O tampo tem 2,20 × 0,82 m e começa a 1,12 m da parede do visor. Há três monitores ilustrativos de 27 polegadas em braços articulados, calha de cabos e cadeira giratória. Usar pontos laterais de C02. Conferir a potência do computador e periféricos frente à provisão de 1.200 VA. Ver as folhas [02](Plantas.pdf#page=2) e [25](Plantas.pdf#page=25).
+
+O carpete modular em placas de 50 × 50 cm, tom aveia, recobre aproximadamente 24,5 m² brutos. Selecionar pelo baixo adequado a rodízios, com sistema removível. Verificar umidade do contrapiso, estanqueidade do arrimo e do visor, ventilação e limites do fabricante antes da aplicação. Resolver infiltrações antes de instalar. Consultar as [orientações da EPA sobre materiais molhados](https://www.epa.gov/mold/mold-course-chapter-4).
+
+### Pomar e drenagem
+
+O [jardim de chuva](Perspectivas/F51.jpg) fica depois das frutíferas, entre o pomar e a Rua Norte. Um fechamento com portão de serviço separa a bacia do [bebedouro BC1](Perspectivas/F59.jpg). O [painel Q3](Perspectivas/F53.jpg) passa para a fachada leste da casa. O poço de B3 fica no setor cercado. Consulte as folhas [19 a 22](Plantas.pdf#page=19) e [28](Plantas.pdf#page=28).
+
+### Leitura dos quadros
+
+Os blocos brancos representam os circuitos propostos. Os laranja são reservas sem entrada na demanda, identificadas em C10, C24, C27, C29, C35 e C36. Os dois DPS do topo agora estão em azul. A cor vale só na apresentação. A frente funcional não define módulos DIN, tamanho real ou montagem dos dispositivos.
 
 O [quadro geral](Perspectivas/F57.jpg) passou para a casa técnica do subsolo. A escada leva ao patamar com a [torneira externa](Perspectivas/F56.jpg). Abra a porta para usar a [tomada interna](Perspectivas/S33.jpg). A [R17](https://github.com/filiperochalopes/projeto-casa/tree/d84af3846a1bcceac030a1330c0a315b0fc41939) registra a posição anterior.
 
@@ -45,9 +63,9 @@ A expressão “sala de vida” foi interpretada como sala de vídeo fechada. O 
 
 | Ambiente | Cálculo em m | m² | Pessoas + eletrônicos | Fator por m² | Carga em BTU/h | Evaporadora em BTU/h |
 |---|---|---:|---|---:|---:|---:|
-| Quarto 1 | 4,50 × 3,25 | 14,625 | 2 + 0 | 600 | 9.375 | 12.000 |
-| Quarto 2 | 4,60 × 4,30 − 1,60 × 3,31 | 14,484 | 2 + 0 | 700 | 10.739 | 12.000 |
-| Suíte 3 | 4,60 × 3,30 − 1,60 × 2,25 | 11,580 | 1 + 1 | 700 | 8.706 | 9.000 |
+| Suíte 1 | 4,50 × 3,25 | 14,625 | 2 + 0 | 600 | 9.375 | 12.000 |
+| Quarto | 4,60 × 4,30 − 1,60 × 3,31 | 14,484 | 2 + 0 | 700 | 10.739 | 12.000 |
+| Suíte 2 | 4,60 × 3,30 − 1,60 × 2,25 | 11,580 | 1 + 1 | 700 | 8.706 | 9.000 |
 | Suíte master | 4,50 × 3,90 | 17,550 | 2 + 0 | 600 | 11.130 | 12.000 |
 | Sala de vídeo | 4,60 × 5,90 | 27,140 | 4 + 2 | 700 | 21.998 | 24.000 |
 
@@ -86,12 +104,12 @@ As 36 posições funcionais incluem 6 previsões. A quantidade de símbolos repr
 | Circuito | Uso | Estado | Folha | Perfil de proteção |
 |---|---|---|---|---|
 | C01 | Luz do subsolo | Proposto | 25 | B · Sobrecorrente, PE e DR até 30 mA |
-| C02 | Escritório | Proposto | 25 | B · Sobrecorrente, PE e DR até 30 mA |
+| C02 | Escritório e três telas | Proposto | 25 | B · Sobrecorrente, PE e DR até 30 mA |
 | C03 | Bancada da oficina | Proposto | 25 | B · Sobrecorrente, PE e DR até 30 mA |
 | C04 | Garagem e apoio técnico | Proposto | 25 | B · Sobrecorrente, PE e DR até 30 mA |
 | C05 | Luz do térreo e escada | Proposto | 26 | B · Sobrecorrente, PE e DR até 30 mA |
-| C06 | Quartos 1 e 2 | Proposto | 26 | A · Sobrecorrente, PE e DR conforme uso |
-| C07 | Quarto 3 e salão | Proposto | 26 | A · Sobrecorrente, PE e DR conforme uso |
+| C06 | Suíte 1 e quarto | Proposto | 26 | A · Sobrecorrente, PE e DR conforme uso |
+| C07 | Suíte 2 e salão | Proposto | 26 | A · Sobrecorrente, PE e DR conforme uso |
 | C08 | Lavatórios do térreo | Proposto | 26 | B · Sobrecorrente, PE e DR até 30 mA |
 | C09 | Bancada da cozinha | Proposto | 26 | B · Sobrecorrente, PE e DR até 30 mA |
 | C10 | Cooktop a confirmar | A confirmar | 26 | B · Sobrecorrente, PE e DR até 30 mA |
@@ -143,14 +161,14 @@ A [R14](https://github.com/filiperochalopes/projeto-casa/tree/14b252bb65dd456c87
 | Tema | Solução ativa | Opção preservada |
 |---|---|---|
 | Chuva | E1 até JC1 com via passiva por S1 e bombeamento independente por S2 | [R13](https://github.com/filiperochalopes/projeto-casa/tree/8335e657d1c23a8037b00391b4481c4b7f7fb094) antes do jardim |
-| Térreo | C · Social 1 para o salão e banho privativo no quarto 3 | A · dois sociais pelo salão. B · um social ampliado |
+| Térreo | C · Social 1 para o salão e banho privativo na suíte 2 | A · dois sociais pelo salão. B · um social ampliado |
 | Suíte master | I · banheira de casal, duas cubas, uma ducha e vaso com porta e exaustão | D · duas duchas opostas, sem banheira |
 | Entrada | Duas folhas curvas de madeira, ferragens escuras, dois pilares de pedra e duas lanternas. Vão aberto acima do portão | Solução única |
 | Jardim | Três ciprestes à direita, clareira circular, área livre para brincar | Situação anterior no arquivo-base v9 |
 | Produção | Tilápias nos fundos, próximas das bananeiras e do galinheiro | Local anterior liberado para o gramado |
 | Água | B1 para água potável, B2 para chuva, B3 para emergência e B4 para serviço na torre | A v9 só indicava a tampa da cisterna pluvial |
 | Cobertura | Patamar ampliado e portão oeste. Ver folhas 05, 11 e 23. | Desembarque fechado na R15 |
-| Navegação | 57 câmeras fixas e uma de percurso, com 34 trechos | As versões anteriores estão nas pastas de histórico |
+| Navegação | 60 câmeras fixas e uma de percurso, com 34 trechos | As versões anteriores estão nas pastas de histórico |
 
 ## Plantas e orientação
 
@@ -158,7 +176,7 @@ A [R14](https://github.com/filiperochalopes/projeto-casa/tree/14b252bb65dd456c87
 |---|---|---|
 | 01 | Implantação | [DXF](CAD/01-Implantacao.dxf) · [SVG](Plantas/01-Implantacao.svg) |
 | 02 | Subsolo | [DXF](CAD/02-Subsolo.dxf) · [SVG](Plantas/02-Subsolo.svg) |
-| 03 | Térreo   /   Social e suíte 3 | [DXF](CAD/03-Terreo-C.dxf) · [SVG](Plantas/03-Terreo-C.svg) |
+| 03 | Térreo   /   Social e suíte 2 | [DXF](CAD/03-Terreo-C.dxf) · [SVG](Plantas/03-Terreo-C.svg) |
 | 04 | Mezanino   /   Suíte I | [DXF](CAD/04-Mezanino-I.dxf) · [SVG](Plantas/04-Mezanino-I.svg) |
 | 05 | Cobertura | [DXF](CAD/05-Cobertura.dxf) · [SVG](Plantas/05-Cobertura.svg) |
 | 06 | Térreo   /   Social A | [DXF](CAD/06-Terreo-A.dxf) · [SVG](Plantas/06-Terreo-A.svg) |
@@ -172,11 +190,11 @@ A [R14](https://github.com/filiperochalopes/projeto-casa/tree/14b252bb65dd456c87
 | 14 | Banho da suíte   /   dois lugares | [DXF](CAD/14-Banho-Casal.dxf) · [SVG](Plantas/14-Banho-Casal.svg) |
 | 15 | Térreo   /   Social B | [DXF](CAD/15-Terreo-B.dxf) · [SVG](Plantas/15-Terreo-B.svg) |
 | 16 | Ramais da casa | [DXF](CAD/16-Ramais-BI.dxf) · [SVG](Plantas/16-Ramais-BI.svg) |
-| 17 | Suíte 3 e Social 1 | [DXF](CAD/17-Suite-3.dxf) · [SVG](Plantas/17-Suite-3.svg) |
+| 17 | Suíte 2 e Social 1 | [DXF](CAD/17-Suite-2.dxf) · [SVG](Plantas/17-Suite-2.svg) |
 | 18 | Cozinha e despensa | [DXF](CAD/18-Despensa.dxf) · [SVG](Plantas/18-Despensa.svg) |
-| 19 | Cisterna e jardim de chuva | [DXF](CAD/19-Jardim-Chuva.dxf) · [SVG](Plantas/19-Jardim-Chuva.svg) |
-| 20 | Percurso da água | [DXF](CAD/20-Cortes-Chuva.dxf) · [SVG](Plantas/20-Cortes-Chuva.svg) |
-| 21 | Drenagem de emergência | [DXF](CAD/21-Rua-Norte.dxf) · [SVG](Plantas/21-Rua-Norte.svg) |
+| 19 | Da cisterna à rua norte | [DXF](CAD/19-Jardim-Chuva.dxf) · [SVG](Plantas/19-Jardim-Chuva.svg) |
+| 20 | Jardim   /   perfil e cotas | [DXF](CAD/20-Cortes-Chuva.dxf) · [SVG](Plantas/20-Cortes-Chuva.svg) |
+| 21 | Jardim e bebedouro | [DXF](CAD/21-Rua-Norte.dxf) · [SVG](Plantas/21-Rua-Norte.svg) |
 | 22 | Bomba de emergência | [DXF](CAD/22-Bomba-B3.dxf) · [SVG](Plantas/22-Bomba-B3.svg) |
 | 23 | Patamar e telhado | [DXF](CAD/23-Passarela.dxf) · [SVG](Plantas/23-Passarela.svg) |
 | 24 | Torre   /   água e tomada | [DXF](CAD/24-Torre-Servico.dxf) · [SVG](Plantas/24-Torre-Servico.svg) |
@@ -207,13 +225,13 @@ A [R14](https://github.com/filiperochalopes/projeto-casa/tree/14b252bb65dd456c87
 | Mezanino | +2,95 m. Sofá com as costas na parede de tijolos sob a janela. Teclado e banco junto à parede do lavabo e da rouparia, com a porta livre. Ver [F40](Perspectivas/F40.jpg) |
 | Escada em U | Subsolo, térreo e mezanino. Dois desníveis de 2,95 m. Há 17 degraus por desnível e patamares intermediários. Ver [corte isolado](Perspectivas/S09.jpg), [chegada](Perspectivas/F41.jpg) e folhas 02 a 04 |
 | Social 1 · padrão C | 2,20 × 2,15 m. Entrada de correr pelo salão, vão de 0,87 m antes dos acabamentos. Uma cuba, banho de 1,10 × 1,155 m e exaustão mecânica. Sem janela. Ver [F28](Perspectivas/F28.jpg) e [exaustor no teto](Perspectivas/F46.jpg) |
-| Suíte 3 · padrão C | Banho de 2,25 × 2,15 m com janela, uma cuba e ducha de 1,10 × 1,155 m. O antigo Social 2 só abre para o quarto, por porta de correr com vão de 0,92 m. Cama de solteiro de 0,90 × 1,90 m e mesa sob a janela. Ver [folha 17](Plantas/17-Suite-3.svg), [F39](Perspectivas/F39.jpg) e [F45](Perspectivas/F45.jpg) |
+| Suíte 2 · padrão C | Banho de 2,25 × 2,15 m com janela, uma cuba e ducha de 1,10 × 1,155 m. O antigo Social 2 só abre para o quarto, por porta de correr com vão de 0,92 m. Cama de solteiro de 0,90 × 1,90 m e mesa sob a janela. Ver [folha 17](Plantas/17-Suite-2.svg), [F39](Perspectivas/F39.jpg) e [F45](Perspectivas/F45.jpg) |
 | Social A · alternativa | Dois sanitários com entradas pelo salão. Folha 06 e cenas 10 e 12 |
 | Social B · alternativa | Área geométrica de 9,89 m². Uma cuba, ducha de 1,40 × 1,55 m, porta de correr com 0,90 m livres, banco no banho e barras. O giro de 1,50 m representa uma intenção de layout. Acessibilidade ainda não verificada |
 | Suíte I | Envoltória de 4,50 × 3,60 m incluindo o nicho sanitário. Banheira para dois de 1,90 × 1,35 m com dois encostos. Borda a 0,61 m e peitoril a 0,41 m. [Ducha aberta](Perspectivas/F50.jpg) de 1,50 × 1,55 m com um único painel de 0,69 m na lateral do vaso. Conferir respingos, caimentos, ralo e impermeabilização. São 1,05 m da borda ao vidro e 0,881 m até a bancada. Bica junto à janela. [Bancada com duas cubas](Perspectivas/F44.jpg). [Vaso com porta e EX2](Perspectivas/F43.jpg) |
 | Suíte D | Área de banho de 3,20 × 1,35 m, uma ducha de cada lado, dois painéis e vão central de 1,10 m |
-| Closets | Q1 tem cerca de 1,39 × 1,35 m diante das prateleiras. Q2 e Q3 têm 0,93 m de passagem e são os mais estreitos. A suíte tem cerca de 1,14 m entre frentes. Reboco e pintura brancos, prateleiras e nichos brancos. [Espelho de corpo inteiro](Perspectivas/F42.jpg) de 1,05 × 2,05 m à direita de quem entra pelo quarto da suíte master |
-| Despensa e garagem | Despensa de 3,35 × 1,47 m, [porta de correr fechada](Perspectivas/F10.jpg), reboco e alvenaria brancos. [Prateleiras](Perspectivas/F47.jpg) de 3,32 × 0,45 m e cerca de 1 m de circulação interna. O vão bruto de 0,96 m deixa aproximadamente 0,92 m entre batentes. Mesa para dois e quarto 1 mantido em sua área original. Ver folha 18. Na garagem, prateleiras de cerca de 5,86 × 0,60 m |
+| Closets | A suíte 1 tem cerca de 1,39 × 1,35 m diante das prateleiras. O quarto e a suíte 2 têm 0,93 m de passagem e são os mais estreitos. A suíte master tem cerca de 1,14 m entre frentes. Reboco e pintura brancos, prateleiras e nichos brancos. [Espelho de corpo inteiro](Perspectivas/F42.jpg) de 1,05 × 2,05 m à direita de quem entra pelo quarto da suíte master |
+| Despensa e garagem | Despensa de 3,35 × 1,47 m, [porta de correr fechada](Perspectivas/F10.jpg), reboco e alvenaria brancos. [Prateleiras](Perspectivas/F47.jpg) de 3,32 × 0,45 m e cerca de 1 m de circulação interna. O vão bruto de 0,96 m deixa aproximadamente 0,92 m entre batentes. Mesa para dois e suíte 1 mantida em sua área original. Ver folha 18. Na garagem, prateleiras de cerca de 5,86 × 0,60 m |
 
 ### Exaustão dos banheiros
 
@@ -233,10 +251,10 @@ A banheira de casal cabe em planta, com os dois assentos lado a lado. Ver folha 
 
 **Prioridade de investimento** — manter o beiral do gourmet a leste, testar sombra externa a oeste, aproveitar as janelas opostas do salão e prever ventiladores de teto. Reservar o reforço acústico para divisórias sensíveis. As intervenções abaixo são propostas para orçamento e teste, ainda sem alteração na envoltória do Blender. A orientação é a do desenho. Faltam município, norte medido, ventos, relevo e obstruções para validar o desempenho.
 
-1. **Manhã e tarde.** O sol nasce a leste. No lado oposto, conferir primeiro as janelas dos quartos 2 e 3 e do salão das 14 às 17 h. Testar venezianas externas móveis ou brises verticais orientáveis que cortem o sol baixo e deixem passar a brisa. Comparar com o custo de prolongar a cobertura. A sombra da tarde depende também das árvores vizinhas.
+1. **Manhã e tarde.** O sol nasce a leste. No lado oposto, conferir primeiro as janelas do quarto, da suíte 2 e do salão das 14 às 17 h. Testar venezianas externas móveis ou brises verticais orientáveis que cortem o sol baixo e deixem passar a brisa. Comparar com o custo de prolongar a cobertura. A sombra da tarde depende também das árvores vizinhas.
 2. **Salão.** As duas laterais têm vãos opostos, nas faixas de 11 a 14 m e 14,6 a 16,6 m do eixo Y. Especificar partes realmente móveis. Comparar área livre após telas e perfis, inclusive na saída. Abrir primeiro para a brisa mais fresca. Quando o ar interno estiver mais quente, uma bandeira operável alta sob o beiral, perto da galeria, pode ajudar a expulsá-lo. Proteger de chuva, insetos e acesso infantil. As faixas translúcidas do telhado atual dão luz, sem abertura modelada. Ventilação natural depende dos ventos e da diferença de temperatura. Não garante desumidificação.
 3. **Cobertura.** Já há telha sanduíche. Confirmar a resistência térmica do núcleo, vedação das juntas e continuidade nos apoios. As duas faixas translúcidas de 1,15 × 4,60 m no salão somam 10,58 m² em projeção. Comparar transmissão solar e luz difusa dos materiais antes de aumentar a área transparente. Estudar sombreamento sem sombrear módulos e coletores.
-4. **Quartos e sala de vídeo.** Prever ventiladores silenciosos com comando independente. Para ruído, orçar primeiro vedação perimetral de portas, depois uma contraparede desacoplada, com lã mineral de aproximadamente 50 mm e chapas de gesso, na face seca da parede cozinha/Q1, entre Q2 e suíte 3 e na sala de vídeo, conforme a fonte de ruído. Verificar frestas, passagens, vibração da tubulação, encontro com o forro e perda de área. Evitar grelhas abertas entre esses cômodos. Testar isolamento térmico localizado nas paredes oeste com ganho residual, verificando condensação. Sem duplicar todas as alvenarias por princípio.
+4. **Quartos e sala de vídeo.** Prever ventiladores silenciosos com comando independente. Para ruído, orçar primeiro vedação perimetral de portas, depois uma contraparede desacoplada, com lã mineral de aproximadamente 50 mm e chapas de gesso, na face seca da parede entre cozinha e suíte 1, entre o quarto e a suíte 2 e na sala de vídeo, conforme a fonte de ruído. Verificar frestas, passagens, vibração da tubulação, encontro com o forro e perda de área. Evitar grelhas abertas entre esses cômodos. Testar isolamento térmico localizado nas paredes oeste com ganho residual, verificando condensação. Sem duplicar todas as alvenarias por princípio.
 5. **Subsolo.** Usar a estabilidade térmica no próprio escritório. Separar a garagem e a oficina dos ambientes ocupados com fechamento vedado e exaustão independente para fora. Avaliar admissão de ar exterior pelo poço inglês protegido e drenado, longe de escapamentos e descargas. Nunca usar a garagem como tomada de ar do salão. Verificar impermeabilização externa, dreno do arrimo com destino verificado, barreira capilar sob o piso e ponto de inspeção. Instalar sensores de temperatura e umidade e prever detecção de CO. Comparar ponto de orvalho externo com a superfície interna mais fria. Se for igual ou maior, a entrada de ar úmido pode gerar condensação. Nessa situação, evitar a purga passiva extra, manter a renovação de ar exigida e avaliar desumidificação local. Dutos enterrados de ar direto ficam fora da proposta.
 6. **Antes de comprar.** Simular uma tarde quente e uma noite úmida com localização e ventos reais. Comparar sombreamento, abertura e ventiladores. Medir temperatura e umidade no quarto oeste, escritório, mezanino e exterior sombreado por uma semana quente quando possível. Verificar umidade, ruído e horas de desconforto com as portas na posição habitual antes de ampliar o isolamento. Não há estimativa validada de economia de energia.
 
@@ -254,27 +272,35 @@ A [planta 19](Plantas.pdf#page=19) mostra o trajeto proposto. Os [cortes 20](Pla
 | Trecho | Cota em metros | Função prevista |
 |---|---|---|
 | C1 → E1 | −0,46 | O excesso da cisterna de 20.000 L sai por gravidade, independente de B2. Confirmar volume útil na cota de partida |
-| CP1 | −0,513 | Caixa de inspeção com tampa, fora do campo de brincar. Uma parte do tubo passa enterrada sob o canto do gramado |
-| Entrada em JC1 | −0,58 | Fim de E1 com tela removível e leito de pedras. Queda total de 12 cm em 13,67 m de projeção, cerca de 0,88% |
-| JC1 | −0,15 na borda e −0,81 no fundo | Jardim ornamental rebaixado entre o gramado e a fileira de árvores. A clareira permanece livre |
-| Grelha S1 | −0,66 | A lâmina de referência tem 15 cm. A diferença de 8 cm até a boca não assegura descarga livre sob chuva intensa |
-| S1 → CP2 | −1,10 a −1,16 | Trecho secundário de 3,05 m até a caixa de inspeção. As cotas dos tubos são as do fundo interno |
+| CP1, B, C e D | −0,489 / −0,533 / −0,602 / −0,678 | Caixas de inspeção de E1. Trajeto pelo contorno do gramado e pela lateral do pomar |
+| Entrada em JC1 | −0,705 | Tela e leito dissipador. Queda de 24,5 cm em 52,14 m de projeção, cerca de 0,47% |
+| JC1 | −0,15 na borda e −0,99 no fundo | Depressão de 84 cm em área cercada, após as árvores da fileira norte |
+| Grelha S1 | −0,80 | Lâmina de referência de 19 cm. Há 9,5 cm de diferença até a boca e só 4,5 cm de diferença entre a boca e S2. Verificar remanso |
+| S1 → CP2 | −1,10 a −1,16 | Trajeto de 3,29 m até a inspeção. Indicação do fundo interno dos tubos |
+
+**Pomar.** A infiltração pode favorecer a umidade perto das frutíferas, mas o alcance das raízes e a permeabilidade são desconhecidos. Para ter controle, o ramal B2P prevê 46,60 m de linha a partir de C1 até a distribuição do primeiro setor, com derivações para seis árvores. Reservar filtro, válvula de setor, regulação e gotejamento localizado. Compatibilizar uso simultâneo de B2, vazão, tratamento, destinação da água e restrições sanitárias. Manter E1 independente da irrigação. Verificar afastamentos dos troncos e passagens sob raízes em campo.
+
+**Cabras.** BC1 é removível, em base drenada de 2,18 × 1,48 m fora da cerca. Abastecer manualmente com água limpa e lavar regularmente. Impedir acesso de animais ao jardim, às tampas e à irrigação. BC1 não tem ligação com JC1, CB1, a cisterna ou o lago. Referência de manejo em [Embrapa, instalações para caprinos e ovinos](https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/663753/1/MidiaInstalacoesparacaprinoseovinos2.pdf#page=2).
+
+**Condições para aprofundar.** Estudar taludes suaves de 3H para 1V, compatíveis com a [orientação de extensão da Universidade de Auburn](https://www.aces.edu/blog/topics/fish-water/how-to-install-a-rain-garden/). A margem ao muro é de aproximadamente 2,33 m até a testada. Sondar lençol, ensaiar infiltração, conferir estabilidade, fundação do muro e acessos às caixas, prever barreira com fechamento seguro e rota de extravasão superficial. Se a escavação for inadequada, reduzir o desnível e redimensionar a área e os níveis. Não destinar o jardim à retenção permanente.
 
 Compare o [leito seco](Perspectivas/F51.jpg), a [lâmina até a grelha](Perspectivas/S27.jpg) e a [boca de E1](Perspectivas/F52.jpg). A água ilustrada é uma hipótese estática. O jardim foi pensado para secar entre chuvas. Seu desempenho depende do solo.
 
 ### Segunda via de drenagem
 
-[Planta da frente norte](Plantas.pdf#page=21) · [Corte de B3](Plantas.pdf#page=22) · [Painel no pomar](Perspectivas/F53.jpg) · [Corte 3D](Perspectivas/S29.jpg) · [Traçado 3D](Perspectivas/S30.jpg)
+[Planta da frente norte](Plantas.pdf#page=21) · [Corte de B3](Plantas.pdf#page=22) · [Painel na fachada](Perspectivas/F53.jpg) · [Corte 3D](Perspectivas/S29.jpg) · [Traçado 3D](Perspectivas/S30.jpg)
 
 A primeira saída funciona por gravidade. A segunda tem grelha, poço e tubo de recalque próprios. B3 é uma bomba pluvial submersível dedicada à emergência. A bomba B2 continua atendendo ao reaproveitamento da água da cisterna.
 
 | Caminho | Hipótese de funcionamento |
 |---|---|
-| S1 → CP2 → CP3 → G | A primeira grelha fica a −0,66 m. A tubulação PG cai 1% nos 29,45 m entre CP2 e G. A caixa G tem previsão de retenção contra retorno |
-| S2 → PB3 → B3 → R | Com mais 5 cm de água, a segunda grelha, a −0,61 m, alimenta o poço por tubo independente. A bomba descarrega pelo recalque RM, com válvula de retenção e registro de isolamento |
-| Q3 | Painel com comando automático por nível, indicação de falha e espaço previsto para a interface de alimentação alternativa. Painel e tampas devem ter acesso restrito e ficar protegidos de inundação |
+| S1 → CP2 → G | A primeira grelha fica a −0,80 m. A tubulação PG cai 1% nos 1,18 m entre CP2 e G. A caixa G tem previsão de retenção contra retorno |
+| S2 → PB3 → B3 → R | Com mais 5 cm de água, a segunda grelha, a −0,75 m, alimenta o poço por tubo independente. A bomba descarrega pelo recalque RM de 1,38 m em planta entre os eixos de PB3 e R, com válvula de retenção e registro de isolamento |
+| Q3 | Painel fixado à alvenaria na fachada leste, com comando automático por nível, indicação de falha e espaço previsto para a interface de alimentação alternativa. Painel e tampas devem ter acesso restrito e ficar protegidos de inundação |
 
-**As duas esperas ficam dentro do terreno**, a 0,65 m da divisa. A cota de fundo de G é −1,4545 m. Um prolongamento reto de 65 cm a 1% chegaria à testada a −1,461 m. É uma hipótese geométrica. Faltam as cotas da rua e do receptor. Em R o eixo do tubo pressurizado foi representado a −0,63 m. A cota da saída real depende do receptor. Não há ligação à rua nem autorização de lançamento. Essas esperas não podem ser tratadas como descargas operacionais. Nunca ligar o recalque ao esgoto, ao lago ou ao tanque dos peixes.
+**As duas esperas ficam dentro do terreno**, a 0,65 m da divisa. A cota de fundo de G é −1,1718 m. Um prolongamento reto de 65 cm a 1% chegaria à testada a −1,1783 m. É uma hipótese geométrica. Faltam as cotas da rua e do receptor. Em R o eixo do tubo pressurizado foi representado a −0,63 m. A cota da saída real depende do receptor. Não há ligação à rua nem autorização de lançamento. Essas esperas não podem ser tratadas como descargas operacionais. Nunca ligar o recalque ao esgoto, ao lago ou ao tanque dos peixes.
+
+**Traçado elétrico da bomba.** O Q3 comanda B3 a partir da parede leste. Sem base ou coluna no gramado. O poço fica junto ao jardim, com remoção da bomba pela tampa travada. O percurso de referência de Q3 ao poço mede aproximadamente 67,35 m. C21 considera 82 m de ida desde QDE incluindo folgas. Recalcular pela instalação real, inclusive o trecho enterrado, a partida, perdas, comando de nível e sinal do alarme. Prever separação dos cabos, proteção contra surtos nas linhas longas, gabinete protegido e trancado, intertravamento, corte bloqueável e seccionamento de serviço apropriado junto à bomba. O comando remoto não comprova isolamento para manutenção.
 
 #### Lógica de comando a especificar
 
@@ -284,7 +310,7 @@ As cotas do poço são independentes das cotas da lâmina no jardim. Todas usam 
 |---|---|
 | S1 dá vazão | A água segue por gravidade. Com o poço vazio, B3 fica desligada |
 | Água acima de S2 e nível no poço em −1,13 m | Partida automática se a bomba estiver disponível e o receptor apto. A bomba funciona até −1,47 m. Prever proteção a seco e contra partidas excessivas |
-| Nível no poço em −0,91 m ou nível no jardim em −0,55 m | Alarme independente, local e remoto, com bateria própria. A sonda do jardim deve alertar mesmo se S2 entupir. Prever teste de alarme e diagnóstico de falha de partida |
+| Nível no poço em −0,91 m ou nível no jardim em −0,69 m | Alarme independente, local e remoto, com bateria própria. A sonda do jardim deve alertar mesmo se S2 entupir. Prever teste de alarme e diagnóstico de falha de partida |
 | Falta de energia | Reservar transferência automática para fonte auxiliar com potência de partida e autonomia calculadas. Sem essa fonte, resta apenas a gravidade, se disponível |
 | Receptor sem condição de descarga | Bloquear a partida ou parar B3, alertar e utilizar contenção de contingência no próprio lote. O sensor e o critério de liberação dependem da solução de lançamento aprovada |
 | Falha mecânica de B3 | Alertar. Se também faltar a gravidade, a água pode passar da borda. Estudar retenção adicional, caminho superficial seguro e eventual segunda bomba conforme o risco |
@@ -303,8 +329,8 @@ Referências de estudo — [FHWA, Urban Drainage Design, HEC-22, drenagem e esta
 ### Balanço ilustrativo
 
 - Área de 210 m² e rendimento de 80% dão 168 L por milímetro de chuva. Com 100 mm e 10.000 L iniciais, entram 16.800 L e sobram **6.800 L** em C1 para E1.
-- A borda elíptica do jardim mede 7,00 × 9,70 m. O fundo mede 2,60 × 5,30 m. Até S1, os dois semieixos aumentam linearmente em 0,50 m. Integrando a área das elipses ao longo de 0,15 m, obtém-se **2.128 L brutos** após arredondamento. As pedras e plantas reduzem o espaço livre.
-- Com o jardim inicialmente seco e sem infiltração, restariam **4.672 L** acima da referência de S1. Esse saldo pode se dividir entre as vias e a acumulação temporária adicional. Não representa o volume a bombear. A estimativa desconsidera chuva direta sobre o jardim, escoamento do terreno, consumo e vazão durante o evento. Não dimensiona o pico nem prevê o volume real descarregado.
+- A borda elíptica do jardim mede 10,34 × 7,64 m. O fundo mede 2,60 × 5,30 m. Até S1, os dois semieixos aumentam linearmente em 0,57 m. Integrando a área das elipses ao longo de 0,19 m, obtém-se **2.793 L brutos** após arredondamento. As pedras e plantas reduzem o espaço livre.
+- Com o jardim inicialmente seco e sem infiltração, restariam **4.007 L** acima da referência de S1. Esse saldo pode se dividir entre as vias e a acumulação temporária adicional. Não representa o volume a bombear. A estimativa desconsidera chuva direta sobre o jardim, escoamento do terreno, consumo e vazão durante o evento. Não dimensiona o pico nem prevê o volume real descarregado.
 
 ### Antes da obra
 
@@ -379,7 +405,7 @@ A [cena 18](Perspectivas/S18.jpg) mostra a rede sem o terreno. Compare [19 · C 
 
 | Cor | Percurso no modelo | Situação |
 |---|---|---|
-| Terracota | Vasos do Q1, Social 1, suíte 3, lavabo e suíte master → coletor → CI 01 a CI 05 → tanque de evapotranspiração | Rede exclusiva dos vasos. Sem saída para os corpos de água |
+| Terracota | Vasos da suíte 1, Social 1, suíte 2, lavabo e suíte master → coletor → CI 01 a CI 05 → tanque de evapotranspiração | Rede exclusiva dos vasos. Sem saída para os corpos de água |
 | Verde-azulado | Banhos, banheira de casal e lavatórios → CB 2 | Destino proposto para estudo |
 | Verde-azulado | Pias da cozinha e gourmet → caixa de gordura. Lavanderia entra depois → CB 1 | O círculo CB 3 junto ao lago fica sem ligação |
 | Violeta | Reservas de ventilação | Terminações acima da cobertura por resolver |
@@ -395,13 +421,13 @@ Cotas e espessuras são hipóteses para visualização. Dimensionar capacidade d
 
 ## Como navegar no Blender
 
-A cena 01 abre no quadro 57, na casa técnica do subsolo. A cena 03 mostra a planta padrão. As cenas 24 e 25 são a alternativa B. Veja o banho master em F17 e F50, a escada em F41, a despensa em F47, o lago em F48 e a horta em F49. F51 e F52 mostram o jardim. F53 mostra a manutenção da bomba. As cenas 27 e 28 mostram a lâmina de referência e o corte do sistema. Se necessário, use o menu **View → Cameras → Active Camera** ou o zero do teclado numérico. As setas mudam o quadro. A cena 01 é um índice de tomadas independentes. A cena 08 tem apenas uma câmera com movimento contínuo dentro de cada trecho. Use a linha do tempo para parar e observar detalhes. Entre ambientes distantes há cortes, sem atravessar paredes. Nenhum vídeo foi exportado.
+A cena 01 abre no quadro 20, no escritório. A cena 03 mostra a planta padrão. As cenas 24 e 25 são a alternativa B. Veja o banho master em F17 e F50, a escada em F41, a despensa em F47, o lago em F48 e a horta em F49. F51 e F52 mostram o jardim. F53 mostra o painel na fachada, F58 a estação com três telas e F59 o bebedouro. As cenas 27 e 28 mostram a lâmina de referência e o corte do sistema. Se necessário, use o menu **View → Cameras → Active Camera** ou o zero do teclado numérico. As setas mudam o quadro. A cena 01 é um índice de tomadas independentes. A cena 08 tem apenas uma câmera com movimento contínuo dentro de cada trecho. Use a linha do tempo para parar e observar detalhes. Entre ambientes distantes há cortes, sem atravessar paredes. Nenhum vídeo foi exportado.
 
 | Cena | Conteúdo |
 |---|---|
-| 01 | R18 PRINCIPAL · Casa e instalações · 57 vistas |
+| 01 | R19 PRINCIPAL · Casa e pomar · 60 vistas |
 | 02 | Subsolo |
-| 03 | Térreo C · social e suíte 3 |
+| 03 | Térreo C · social e suíte 2 |
 | 04 | Mezanino I · banho de casal |
 | 05 | Cobertura |
 | 06 | Explodida |
@@ -425,10 +451,10 @@ A cena 01 abre no quadro 57, na casa técnica do subsolo. A cena 03 mostra a pla
 | 24 | ALT · B · social único |
 | 25 | ALT · Térreo B · planta |
 | 26 | ALT · Ramais · B + I |
-| 27 | JC1 · chuva na cota da grelha |
-| 28 | E1 · extravasor e caminho de segurança |
+| 27 | JC1 · chuva na cota da primeira grelha |
+| 28 | C1 · E1 pela lateral do pomar |
 | 29 | B3 · corte da estação de emergência |
-| 30 | Rua Norte · duas esperas no lote |
+| 30 | Rua Norte · poço e esperas G e R |
 | 31 | Cobertura · acesso e três travessas |
 | 32 | Patamar · torre e saída oeste |
 | 33 | Torre · lado de dentro da porta |
@@ -450,32 +476,32 @@ A cena 01 abre no quadro 57, na casa técnica do subsolo. A cena 03 mostra a pla
 | 987–1238 | A casa e a varanda |
 | 1239–1478 | Salão e galeria |
 | 1479–1670 | Social 1 |
-| 1671–1862 | Cozinha | despensa fechada |
+| 1671–1862 | Cozinha · despensa fechada |
 | 1863–2054 | Dentro da despensa |
 | 2055–2246 | Varanda gourmet |
-| 2247–2438 | Closet do quarto 1 |
-| 2439–2630 | Quarto 2 e closet |
-| 2631–2822 | Suíte 3 | quarto |
-| 2823–3014 | Closet do quarto 3 |
-| 3015–3206 | Suíte 3 | banho |
+| 2247–2438 | Closet da suíte 1 |
+| 2439–2630 | Quarto e closet |
+| 2631–2822 | Suíte 2 · quarto |
+| 2823–3014 | Closet da suíte 2 |
+| 3015–3206 | Suíte 2 · banho |
 | 3207–3398 | Escada interna |
-| 3399–3590 | Mezanino | música |
+| 3399–3590 | Mezanino · música |
 | 3591–3830 | Cinema no mezanino |
 | 3831–4022 | Suíte master |
-| 4023–4214 | Closet | espelho |
-| 4215–4406 | Closet da suíte |
+| 4023–4214 | Closet · espelho |
+| 4215–4406 | Closet da suíte master |
 | 4407–4646 | Banho com vista |
 | 4647–4838 | Prateleiras da garagem |
 | 4839–5030 | Oficina |
-| 5031–5222 | Escritório e visor do lago |
+| 5031–5222 | Escritório · três telas e visor livre |
 | 5223–5414 | Lago e deck |
-| 5415–5606 | Lago | fundos |
+| 5415–5606 | Lago · fundos |
 | 5607–5798 | Horta e varanda |
 | 5799–5990 | Tanque e galinheiro |
 | 5991–6182 | O galinheiro |
 | 6183–6374 | O piquete das cabras |
 | 6375–6566 | Gramado |
-| 6567–6758 | Jardim de chuva |
+| 6567–6758 | Jardim de chuva · Rua Norte |
 | 6759–7046 | Clareira |
 | 7047–7358 | Vista do conjunto |
 
@@ -497,25 +523,25 @@ Os códigos F indicam o quadro da cena 01. Os códigos S indicam a cena correspo
 | F08 | Varanda gourmet | [Blender](Perspectivas/F08.jpg) |
 | F09 | Salão e galeria | [Blender](Perspectivas/F09.jpg) |
 | F10 | Cozinha · despensa fechada | [Blender](Perspectivas/F10.jpg) · [Estudo](Estudos/Cozinha.png) |
-| F11 | Closet do quarto 1 | [Blender](Perspectivas/F11.jpg) |
-| F12 | Quarto 2 e closet | [Blender](Perspectivas/F12.jpg) |
-| F13 | Closet do quarto 3 | [Blender](Perspectivas/F13.jpg) |
+| F11 | Closet da suíte 1 | [Blender](Perspectivas/F11.jpg) |
+| F12 | Quarto e closet | [Blender](Perspectivas/F12.jpg) |
+| F13 | Closet da suíte 2 | [Blender](Perspectivas/F13.jpg) |
 | F14 | Cinema no mezanino | [Blender](Perspectivas/F14.jpg) · [Estudo](Estudos/Cinema.png) |
 | F15 | Suíte master | [Blender](Perspectivas/F15.jpg) |
-| F16 | Closet da suíte | [Blender](Perspectivas/F16.jpg) |
-| F17 | Suíte · banho de casal e ducha aberta | [Blender](Perspectivas/F17.jpg) · [Estudo](Estudos/Banho.png) |
+| F16 | Closet da suíte master | [Blender](Perspectivas/F16.jpg) |
+| F17 | Suíte master · banho de casal e ducha aberta | [Blender](Perspectivas/F17.jpg) · [Estudo](Estudos/Banho.png) |
 | F18 | Prateleiras da garagem | [Blender](Perspectivas/F18.jpg) |
 | F19 | Oficina | [Blender](Perspectivas/F19.jpg) |
-| F20 | Escritório e visor do lago | [Blender](Perspectivas/F20.jpg) |
+| F20 | Escritório · mesa lateral e visor livre | [Blender](Perspectivas/F20.jpg) |
 | F21 | Lago e deck | [Blender](Perspectivas/F21.jpg) |
 | F22 | Vista do conjunto | [Blender](Perspectivas/F22.jpg) |
 | F23 | Vídeo · sofá e acesso | [Blender](Perspectivas/F23.jpg) |
 | F24 | Estar e varanda | [Blender](Perspectivas/F24.jpg) |
 | F25 | Testada · bloco e chapim | [Blender](Perspectivas/F25.jpg) |
-| F26 | Circulação do closet 2 | [Blender](Perspectivas/F26.jpg) |
+| F26 | Circulação do closet do quarto | [Blender](Perspectivas/F26.jpg) |
 | F27 | Recuo da rua | [Blender](Perspectivas/F27.jpg) |
 | F28 | Social 1 · uso comum | [Blender](Perspectivas/F28.jpg) |
-| F29 | Suíte 3 · banho privativo | [Blender](Perspectivas/F29.jpg) |
+| F29 | Suíte 2 · banho privativo | [Blender](Perspectivas/F29.jpg) |
 | F30 | Clareira · chegada | [Blender](Perspectivas/F30.jpg) · [Estudo](Estudos/Praca.png) |
 | F31 | Clareira · do banco | [Blender](Perspectivas/F31.jpg) |
 | F32 | Gramado livre | [Blender](Perspectivas/F32.jpg) |
@@ -525,27 +551,30 @@ Os códigos F indicam o quadro da cena 01. Os códigos S indicam a cena correspo
 | F36 | Casal · dois encostos | [Blender](Perspectivas/F36.jpg) |
 | F37 | Alameda · pedestres | [Blender](Perspectivas/F37.jpg) |
 | F38 | Praça · sob as copas | [Blender](Perspectivas/F38.jpg) |
-| F39 | Suíte 3 · cama de solteiro e mesa | [Blender](Perspectivas/F39.jpg) |
+| F39 | Suíte 2 · cama de solteiro e mesa | [Blender](Perspectivas/F39.jpg) |
 | F40 | Galeria · sofá e teclado | [Blender](Perspectivas/F40.jpg) · [Estudo](Estudos/Mezanino.png) |
 | F41 | Escada · térreo e mezanino | [Blender](Perspectivas/F41.jpg) · [Estudo](Estudos/Escada.png) |
 | F42 | Closet · espelho de corpo inteiro | [Blender](Perspectivas/F42.jpg) · [Estudo](Estudos/Closet.png) |
-| F43 | Suíte · vaso e exaustão | [Blender](Perspectivas/F43.jpg) |
-| F44 | Suíte · bancada de duas cubas | [Blender](Perspectivas/F44.jpg) |
-| F45 | Suíte 3 · porta para o banho | [Blender](Perspectivas/F45.jpg) · [Estudo](Estudos/Suite3.png) |
+| F43 | Suíte master · vaso e exaustão | [Blender](Perspectivas/F43.jpg) |
+| F44 | Suíte master · bancada de duas cubas | [Blender](Perspectivas/F44.jpg) |
+| F45 | Suíte 2 · porta para o banho | [Blender](Perspectivas/F45.jpg) · [Estudo](Estudos/Suite2.png) |
 | F46 | Social 1 · grelha de exaustão e saída | [Blender](Perspectivas/F46.jpg) |
 | F47 | Despensa · circulação interna | [Blender](Perspectivas/F47.jpg) |
 | F48 | Lago · dos fundos para a casa | [Blender](Perspectivas/F48.jpg) · [Estudo](Estudos/Lago.png) |
 | F49 | Horta · canteiros e varanda gourmet | [Blender](Perspectivas/F49.jpg) · [Estudo](Estudos/Horta.png) |
-| F50 | Suíte · uma lâmina de vidro | [Blender](Perspectivas/F50.jpg) |
-| F51 | Jardim de chuva · borda do pomar | [Blender](Perspectivas/F51.jpg) |
-| F52 | Jardim de chuva · entrada protegida | [Blender](Perspectivas/F52.jpg) |
-| F53 | Jardim · painel e acesso à bomba | [Blender](Perspectivas/F53.jpg) |
+| F50 | Suíte master · uma lâmina de vidro | [Blender](Perspectivas/F50.jpg) |
+| F51 | Depois do pomar · jardim junto à Rua Norte | [Blender](Perspectivas/F51.jpg) |
+| F52 | JC1 · chegada pelo leito de seixos | [Blender](Perspectivas/F52.jpg) |
+| F53 | Comando Q3 · fachada leste | [Blender](Perspectivas/F53.jpg) |
 | F54 | Torre · extensão oeste e portão | [Blender](Perspectivas/F54.jpg) |
 | F55 | Passarela · primeira travessa e coletores | [Blender](Perspectivas/F55.jpg) |
 | F56 | Patamar · somente água na fachada | [Blender](Perspectivas/F56.jpg) |
 | F57 | Subsolo · quadros na casa técnica | [Blender](Perspectivas/F57.jpg) |
+| F58 | Escritório · três monitores e carpete | [Blender](Perspectivas/F58.jpg) |
+| F59 | BC1 · bebedouro separado da chuva | [Blender](Perspectivas/F59.jpg) |
+| F60 | Suíte 1 · dormitório e acesso ao banho | [Blender](Perspectivas/F60.jpg) |
 | S02 | Subsolo | [Blender](Perspectivas/S02.jpg) |
-| S03 | Térreo C · social e suíte 3 | [Blender](Perspectivas/S03.jpg) |
+| S03 | Térreo C · social e suíte 2 | [Blender](Perspectivas/S03.jpg) |
 | S04 | Mezanino I · banho de casal | [Blender](Perspectivas/S04.jpg) |
 | S05 | Cobertura | [Blender](Perspectivas/S05.jpg) |
 | S06 | Explodida | [Blender](Perspectivas/S06.jpg) |
@@ -568,10 +597,10 @@ Os códigos F indicam o quadro da cena 01. Os códigos S indicam a cena correspo
 | S24 | ALT · B · social único | [Blender](Perspectivas/S24.jpg) |
 | S25 | ALT · Térreo B · planta | [Blender](Perspectivas/S25.jpg) |
 | S26 | ALT · Ramais · B + I | [Blender](Perspectivas/S26.jpg) |
-| S27 | JC1 · chuva na cota da grelha | [Blender](Perspectivas/S27.jpg) |
-| S28 | E1 · extravasor e caminho de segurança | [Blender](Perspectivas/S28.jpg) |
+| S27 | JC1 · chuva na cota da primeira grelha | [Blender](Perspectivas/S27.jpg) |
+| S28 | C1 · E1 pela lateral do pomar | [Blender](Perspectivas/S28.jpg) |
 | S29 | B3 · corte da estação de emergência | [Blender](Perspectivas/S29.jpg) |
-| S30 | Rua Norte · duas esperas no lote | [Blender](Perspectivas/S30.jpg) |
+| S30 | Rua Norte · poço e esperas G e R | [Blender](Perspectivas/S30.jpg) |
 | S31 | Cobertura · acesso e três travessas | [Blender](Perspectivas/S31.jpg) |
 | S32 | Patamar · torre e saída oeste | [Blender](Perspectivas/S32.jpg) |
 | S33 | Torre · lado de dentro da porta | [Blender](Perspectivas/S33.jpg) |
@@ -590,14 +619,14 @@ Os códigos F indicam o quadro da cena 01. Os códigos S indicam a cena correspo
 
 - [R11](R11/Abrir-R11.html) conserva a configuração com social único e a banheira de casal. A [R10](R10/Abrir.html) preserva a versão anterior. O [memorial de origem](R11/Fontes/Base/Memorial-original.html) está junto da base v9.
 - Mantenha os arquivos atuais na raiz da pasta. Para alterações, confira primeiro a opção C + I. As cenas de alternativa compartilham objetos com o modelo principal. Para editar apenas uma variante, duplique a geometria específica antes de modificá-la.
-- [R18.json](Fontes/R18.json) registra as medidas de estudo. [geometria.json](Fontes/geometria.json) registra as vistas, cenas e trechos. O [script de revisão](Fontes/revisao18.py) reproduz a mudança de R17 para R18 no Blender 5.2. Os componentes paramétricos e os desenhos compartilham algumas medidas. Uma edição manual do arquivo Blender exige atualizar os desenhos e as vistas correspondentes.
-- [plantas.py](Fontes/plantas.py) recompõe PDF, DXF, SVG e o índice das folhas com Python e ReportLab. [guia.py](Fontes/guia.py) lê os desenhos e [modelo.html](Fontes/modelo.html) e gera o memorial e o site. Use os comandos a partir da raiz. O primeiro comando prepara uma árvore separada da R17. O segundo gera uma cópia em Recriacao18, sem substituir o Blender de trabalho. O parâmetro --fotos refaz as perspectivas nessa cópia em equipamento com Metal. Os três últimos comandos atualizam os documentos da raiz.
+- [R19.json](Fontes/R19.json) registra as medidas de estudo. [geometria.json](Fontes/geometria.json) registra as vistas, cenas e trechos. O [script de revisão](Fontes/revisao19.py) reproduz a mudança de R18 para R19 no Blender 5.2. Os componentes paramétricos e os desenhos compartilham algumas medidas. Uma edição manual do arquivo Blender exige atualizar os desenhos e as vistas correspondentes.
+- [plantas.py](Fontes/plantas.py) recompõe PDF, DXF, SVG e o índice das folhas com Python e ReportLab. [guia.py](Fontes/guia.py) lê os desenhos e [modelo.html](Fontes/modelo.html) e gera o memorial e o site. Use os comandos a partir da raiz. O primeiro comando prepara uma árvore separada da R18. O segundo gera uma cópia em Recriacao19, sem substituir o Blender de trabalho. O parâmetro --fotos refaz as perspectivas nessa cópia em equipamento com Metal. Os três últimos comandos atualizam os documentos da raiz.
 
 ~~~
-git worktree add --detach ../referencia-r17 d84af38
-/Applications/Blender.app/Contents/MacOS/Blender -b --factory-startup ../referencia-r17/Casa-Sitio.blend -P Fontes/revisao18.py -- --fotos
+git worktree add --detach ../referencia-r18 5d2a0b7
+/Applications/Blender.app/Contents/MacOS/Blender -b --factory-startup ../referencia-r18/Casa-Sitio.blend -P Fontes/revisao19.py -- --fotos
 # Depois de conferir e incorporar o modelo, as perspectivas e a geometria
-python3 Fontes/calculo18.py
+python3 Fontes/calculo19.py
 python3 Fontes/plantas.py
 python3 Fontes/guia.py
 ~~~

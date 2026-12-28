@@ -64,8 +64,9 @@
 <path d="M5.2 3.27 L5.2 0.58 L6.4 0.58 L6.4 3.23" data-l="d" stroke="#a66039" stroke-width="0.0207" fill="none" />
 <path d="M6.28 3.01 L6.4 3.23 L6.52 3.01" data-l="d" stroke="#a66039" stroke-width="0.0207" fill="none" />
 <path d="M0.04 1.63 L0.41 1.63 L0.41 4.5 L0.04 4.5 Z" data-l="m" stroke="#877966" stroke-width="0.0162" fill="#f7f6f0" />
-<path d="M0.5 0.156 L2.42 0.156 L2.42 0.884 L0.5 0.884 Z" data-l="m" stroke="#877966" stroke-width="0.0162" fill="#f7f6f0" />
-<path d="M1.227 1.015 L1.673 1.015 L1.673 1.435 L1.227 1.435 Z" data-l="m" stroke="#877966" stroke-width="0.0162" fill="#f7f6f0" />
+<path d="M3.64 1.12 L4.46 1.12 L4.46 3.32 L3.64 3.32 Z" data-l="m" stroke="#877966" stroke-width="0.0162" fill="#f7f6f0" />
+<path d="M3.001 2.01 L3.447 2.01 L3.447 2.43 L3.001 2.43 Z" data-l="m" stroke="#877966" stroke-width="0.0162" fill="#f7f6f0" />
+<path d="M3.79 2 L3.94 2 L3.94 2.44 L3.79 2.44 Z" data-l="n" stroke="#8a9a91" stroke-width="0.0144" fill="#f7f6f0" />
 <path d="M2.338 3.776 L3.234 3.776 L3.234 4.914 L2.338 4.914 Z" data-l="m" stroke="#877966" stroke-width="0.0162" fill="#f7f6f0" />
 <path d="M6 7.15 L9.4 7.15 L9.4 7.95 L6 7.95 Z" data-l="m" stroke="#877966" stroke-width="0.0162" fill="#f7f6f0" />
 <path d="M8.64 5.42 L11.07 5.42 L11.07 5.92 L8.64 5.92 Z" data-l="m" stroke="#877966" stroke-width="0.0162" fill="#f7f6f0" />
@@ -158,7 +159,7 @@
 <text data-l="t" transform="translate(17.1253 1.4) rotate(0)" y="0.0648"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.1935" fill="#1c3936">Luz do subsolo</text>
 <path d="M13.69 1.7546 L19.855 1.7546 L19.855 2.2946 L13.69 2.2946 Z" data-l="base" stroke="#bdb7a7" stroke-width="0.0135" fill="#fffefa" />
 <text data-l="t" transform="translate(14.2147 2.0246) rotate(0)" y="0.0648"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.1935" fill="#1c3936">C02</text>
-<text data-l="t" transform="translate(17.1253 2.0246) rotate(0)" y="0.0648"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.1935" fill="#1c3936">Escritório</text>
+<text data-l="t" transform="translate(17.1253 2.0246) rotate(0)" y="0.0648"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.1935" fill="#1c3936">Escritório e três telas</text>
 <path d="M13.69 2.3792 L19.855 2.3792 L19.855 2.9192 L13.69 2.9192 Z" data-l="base" stroke="#bdb7a7" stroke-width="0.0135" fill="#f4f0e8" />
 <text data-l="t" transform="translate(14.2147 2.6492) rotate(0)" y="0.0648"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.1935" fill="#1c3936">C03</text>
 <text data-l="t" transform="translate(17.1253 2.6492) rotate(0)" y="0.0648"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.1935" fill="#1c3936">Bancada da oficina</text>

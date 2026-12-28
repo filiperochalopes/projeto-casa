@@ -48,27 +48,27 @@
     [
       2247,
       2438,
-      "Closet do quarto 1"
+      "Closet da suíte 1"
     ],
     [
       2439,
       2630,
-      "Quarto 2 e closet"
+      "Quarto e closet"
     ],
     [
       2631,
       2822,
-      "Suíte 3 | quarto"
+      "Suíte 2 | quarto"
     ],
     [
       2823,
       3014,
-      "Closet do quarto 3"
+      "Closet da suíte 2"
     ],
     [
       3015,
       3206,
-      "Suíte 3 | banho"
+      "Suíte 2 | banho"
     ],
     [
       3207,
@@ -98,7 +98,7 @@
     [
       4215,
       4406,
-      "Closet da suíte"
+      "Closet da suíte master"
     ],
     [
       4407,
@@ -118,7 +118,7 @@
     [
       5031,
       5222,
-      "Escritório e visor do lago"
+      "Escritório | três telas e visor livre"
     ],
     [
       5223,
@@ -158,7 +158,7 @@
     [
       6567,
       6758,
-      "Jardim de chuva"
+      "Jardim de chuva | Rua Norte"
     ],
     [
       6759,
@@ -180,21 +180,20 @@
     "7": "A casa e a varanda",
     "8": "Varanda gourmet",
     "9": "Salão e galeria",
-    "11": "Closet do quarto 1",
-    "12": "Quarto 2 e closet",
-    "13": "Closet do quarto 3",
+    "11": "Closet da suíte 1",
+    "12": "Quarto e closet",
+    "13": "Closet da suíte 2",
     "14": "Cinema no mezanino",
     "15": "Suíte master",
-    "16": "Closet da suíte",
+    "16": "Closet da suíte master",
     "18": "Prateleiras da garagem",
     "19": "Oficina",
-    "20": "Escritório e visor do lago",
     "21": "Lago e deck",
     "22": "Vista do conjunto",
     "23": "Vídeo | sofá e acesso",
     "24": "Estar e varanda",
     "25": "Testada | bloco e chapim",
-    "26": "Circulação do closet 2",
+    "26": "Circulação do closet do quarto",
     "27": "Recuo da rua",
     "2": "Alameda | lado direito",
     "30": "Clareira | chegada",
@@ -207,33 +206,37 @@
     "32": "Gramado livre",
     "38": "Praça | sob as copas",
     "28": "Social 1 | uso comum",
-    "29": "Suíte 3 | banho privativo",
-    "39": "Suíte 3 | cama de solteiro e mesa",
+    "29": "Suíte 2 | banho privativo",
+    "39": "Suíte 2 | cama de solteiro e mesa",
     "40": "Galeria | sofá e teclado",
     "41": "Escada | térreo e mezanino",
     "42": "Closet | espelho de corpo inteiro",
-    "43": "Suíte | vaso e exaustão",
-    "44": "Suíte | bancada de duas cubas",
-    "45": "Suíte 3 | porta para o banho",
+    "43": "Suíte master | vaso e exaustão",
+    "44": "Suíte master | bancada de duas cubas",
+    "45": "Suíte 2 | porta para o banho",
     "46": "Social 1 | grelha de exaustão e saída",
     "10": "Cozinha | despensa fechada",
-    "17": "Suíte | banho de casal e ducha aberta",
+    "17": "Suíte master | banho de casal e ducha aberta",
     "47": "Despensa | circulação interna",
     "48": "Lago | dos fundos para a casa",
     "49": "Horta | canteiros e varanda gourmet",
-    "50": "Suíte | uma lâmina de vidro",
-    "51": "Jardim de chuva | borda do pomar",
-    "52": "Jardim de chuva | entrada protegida",
-    "53": "Jardim | painel e acesso à bomba",
+    "50": "Suíte master | uma lâmina de vidro",
     "54": "Torre | extensão oeste e portão",
     "55": "Passarela | primeira travessa e coletores",
     "56": "Patamar | somente água na fachada",
-    "57": "Subsolo | quadros na casa técnica"
+    "57": "Subsolo | quadros na casa técnica",
+    "51": "Depois do pomar | jardim junto à Rua Norte",
+    "52": "JC1 | chegada pelo leito de seixos",
+    "53": "Comando Q3 | fachada leste",
+    "59": "BC1 | bebedouro separado da chuva",
+    "20": "Escritório | mesa lateral e visor livre",
+    "58": "Escritório | três monitores e carpete",
+    "60": "Suíte 1 | dormitório e acesso ao banho"
   },
   "cenas": {
-    "01": "R18 PRINCIPAL | Casa e instalações | 57 vistas",
+    "01": "R19 PRINCIPAL | Casa e pomar | 60 vistas",
     "02": "Subsolo",
-    "03": "Térreo C | social e suíte 3",
+    "03": "Térreo C | social e suíte 2",
     "04": "Mezanino I | banho de casal",
     "05": "Cobertura",
     "06": "Explodida",
@@ -257,10 +260,10 @@
     "24": "ALT | B | social único",
     "25": "ALT | Térreo B | planta",
     "26": "ALT | Ramais | B + I",
-    "27": "JC1 | chuva na cota da grelha",
-    "28": "E1 | extravasor e caminho de segurança",
+    "27": "JC1 | chuva na cota da primeira grelha",
+    "28": "C1 | E1 pela lateral do pomar",
     "29": "B3 | corte da estação de emergência",
-    "30": "Rua Norte | duas esperas no lote",
+    "30": "Rua Norte | poço e esperas G e R",
     "31": "Cobertura | acesso e três travessas",
     "32": "Patamar | torre e saída oeste",
     "33": "Torre | lado de dentro da porta",

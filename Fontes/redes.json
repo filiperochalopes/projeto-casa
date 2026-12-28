@@ -2,7 +2,7 @@
   "routes": [
     [
       "N",
-      "N01 • Q1",
+      "N01 • Suíte 1",
       "n",
       [
         [
@@ -355,7 +355,7 @@
     ],
     [
       "G",
-      "G04 • banho Q1",
+      "G04 • banho Suíte 1",
       "g",
       [
         [
@@ -382,7 +382,7 @@
     ],
     [
       "G",
-      "G05 • lavatório Q1",
+      "G05 • lavatório Suíte 1",
       "g",
       [
         [
@@ -880,7 +880,7 @@
     ],
     [
       "F",
-      "C • ramal privativo Q3",
+      "C • ramal privativo Suíte 2",
       "n",
       [
         [

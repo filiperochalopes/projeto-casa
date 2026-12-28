@@ -14,10 +14,10 @@
 <path d="M-1.81 0.84 L-0.558 0.91 L-0.558 1.06 L-1.81 0.99 Z" data-l="rm" stroke="#68419a" stroke-width="0.0078" fill="#f2eefb" />
 <path d="M-1.2649 0.9732 L-1.225 0.9525 L-1.2616 0.9263" data-l="rm" stroke="#68419a" stroke-width="0.0078" fill="none" />
 <text data-l="rm" transform="translate(-1.347 0.659) rotate(0)" y="0.0118" paint-order="stroke" stroke="#fffefa" stroke-width="0.007" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.0352" fill="#68419a">S2   /   CHEGADA</text>
-<path d="M-1.86 0.61 L-1.86 0.99" data-l="n" stroke="#8a9a91" stroke-width="0.0024" fill="none" />
-<path d="M-1.76 0.61 L-1.76 0.84" data-l="n" stroke="#8a9a91" stroke-width="0.0024" fill="none" />
-<path d="M-1.92 0.61 L-1.7 0.61" data-l="w" stroke="#273433" stroke-width="0.0042" fill="none" />
-<text data-l="rm" transform="translate(-1.57 0.473) rotate(0)" y="0.0113" paint-order="stroke" stroke="#fffefa" stroke-width="0.0068" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.0338" fill="#68419a">Grelha   −0,61</text>
+<path d="M-1.86 0.75 L-1.86 0.99" data-l="n" stroke="#8a9a91" stroke-width="0.0024" fill="none" />
+<path d="M-1.76 0.75 L-1.76 0.84" data-l="n" stroke="#8a9a91" stroke-width="0.0024" fill="none" />
+<path d="M-1.92 0.75 L-1.7 0.75" data-l="w" stroke="#273433" stroke-width="0.0042" fill="none" />
+<text data-l="rm" transform="translate(-1.57 0.473) rotate(0)" y="0.0113" paint-order="stroke" stroke="#fffefa" stroke-width="0.0068" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.0338" fill="#68419a">Grelha   −0,75</text>
 <path d="M-0.39 0.91 L0.57 0.91" data-l="qa" stroke="#bc5036" stroke-width="0.0048" fill="none" stroke-dasharray="0.0148 0.0091" />
 <circle cx="-0.394" cy="0.91" r="0.035" data-l="qa" stroke="#bc5036" stroke-width="0.0048" fill="#fffefa" />
 <path d="M-0.394 0.91 L-0.836 1.17" data-l="qa" stroke="#bc5036" stroke-width="0.0048" fill="none" />
