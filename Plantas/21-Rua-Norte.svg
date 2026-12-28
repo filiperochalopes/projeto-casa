@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="-20.81 44.69 22.64 18.32" role="img" aria-label="Jardim e bebedouro" stroke-linejoin="round" stroke-linecap="round">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-20.81 44.69 22.64 18.32" role="img" aria-label="Jardim e acesso de serviço" stroke-linejoin="round" stroke-linecap="round">
 <path d="M-20.38 45.51 L1.4 45.51 L1.4 60 L-20.38 60 Z" data-l="n" stroke="#8a9a91" stroke-width="0.0128" fill="#fbfcf6" />
 <path d="M-20.38 60 L0.65 60" data-l="w" stroke="#273433" stroke-width="0.0224" fill="none" />
 <path d="M0.65 60 L1.4 59.1" data-l="w" stroke="#273433" stroke-width="0.0224" fill="none" />
@@ -18,8 +18,6 @@
 <path d="M-17 59.78 L-17 49.65 L-6.2 49.65 L-6.2 56.8" data-l="n" stroke="#8a9a91" stroke-width="0.0128" fill="none" stroke-dasharray="0.0792 0.0488" />
 <path d="M-6.2 58.25 L-6.2 59.78" data-l="n" stroke="#8a9a91" stroke-width="0.0128" fill="none" stroke-dasharray="0.0792 0.0488" />
 <path d="M-6.2 56.8 L-6.2 58.25" data-l="po" stroke="#ba581d" stroke-width="0.0352" fill="none" />
-<path d="M-5.29 51.66 L-3.11 51.66 L-3.11 53.14 L-5.29 53.14 Z" data-l="m" stroke="#877966" stroke-width="0.0144" fill="#f4f0e8" />
-<path d="M-4.83 52.135 L-3.57 52.135 L-3.57 52.665 L-4.83 52.665 Z" data-l="b" stroke="#286aa5" stroke-width="0.0424" fill="#cae6e9" />
 <path d="M-17.7 49 L-13.36 52.87" data-l="ov" stroke="#057e81" stroke-width="0.04" fill="none" />
 <path d="M-15.7662 50.8924 L-15.53 50.935 L-15.5992 50.7052" data-l="ov" stroke="#057e81" stroke-width="0.04" fill="none" />
 <circle cx="-13.36" cy="52.87" r="0.2" data-l="ov" stroke="#057e81" stroke-width="0.04" fill="#fffefa" />
@@ -44,7 +42,7 @@
 <circle cx="-17.7" cy="49" r="0.18" data-l="ov" stroke="#057e81" stroke-width="0.04" fill="#fffefa" />
 <path d="M-17.18 45.51 L-17.18 58.05 L-14.08 58.05" data-l="qa" stroke="#bc5036" stroke-width="0.0256" fill="none" stroke-dasharray="0.0792 0.0488" />
 <text data-l="ov" transform="translate(-19.09 48.11) rotate(0)" y="0.0616" paint-order="stroke" stroke="#fffefa" stroke-width="0.0368" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.184" fill="#057e81">E1   /   D</text>
-<text data-l="qa" transform="translate(-17.62 54.24) rotate(-90)" y="0.0574" paint-order="stroke" stroke="#fffefa" stroke-width="0.0342" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.1712" fill="#bc5036">C21   /   VIA Q3 NA CASA</text>
+<text data-l="qa" transform="translate(-17.62 54.24) rotate(-90)" y="0.0574" paint-order="stroke" stroke="#fffefa" stroke-width="0.0342" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.1712" fill="#bc5036">C21   /   Q3 NO SUBSOLO</text>
 <text data-l="jc" transform="translate(-11.6 51.21) rotate(0)" y="0.0654" paint-order="stroke" stroke="#fffefa" stroke-width="0.039" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.1952" fill="#557838">JC1    /    LEITO VEGETADO</text>
 <text data-l="ov" transform="translate(-14.38 52.48) rotate(0)" y="0.0616" paint-order="stroke" stroke="#fffefa" stroke-width="0.0368" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.184" fill="#057e81">E1</text>
 <text data-l="so" transform="translate(-10.72 54.91) rotate(0)" y="0.0632" paint-order="stroke" stroke="#fffefa" stroke-width="0.0378" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.1888" fill="#b8592e">S1</text>
@@ -55,8 +53,7 @@
 <text data-l="so" transform="translate(-10.94 59.36) rotate(0)" y="0.063" paint-order="stroke" stroke="#fffefa" stroke-width="0.0376" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.188" fill="#b8592e">G</text>
 <text data-l="so" transform="translate(-10.26 56.48) rotate(0)" y="0.0616" paint-order="stroke" stroke="#fffefa" stroke-width="0.0368" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.184" fill="#b8592e">PG</text>
 <text data-l="rm" transform="translate(-14.04 56.13) rotate(0)" y="0.052" paint-order="stroke" stroke="#fffefa" stroke-width="0.031" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.1552" fill="#68419a">S2   /   PB3</text>
-<text data-l="b" transform="translate(-4.2 51.17) rotate(0)" y="0.0667" paint-order="stroke" stroke="#fffefa" stroke-width="0.0398" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.1992" fill="#286aa5">BC1   /   ÁGUA LIMPA</text>
-<text data-l="a" transform="translate(-4.2 53.64) rotate(0)" y="0.0574" paint-order="stroke" stroke="#fffefa" stroke-width="0.0342" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.1712" fill="#7a4d37">BASE DRENADA</text>
+<text data-l="jc" transform="translate(-4.2 52.17) rotate(0)" y="0.0665" paint-order="stroke" stroke="#fffefa" stroke-width="0.0397" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.1984" fill="#557838">GRAMADO</text>
 <text data-l="po" transform="translate(-3.05 56.3) rotate(0)" y="0.0646" paint-order="stroke" stroke="#fffefa" stroke-width="0.0386" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.1928" fill="#ba581d">ACESSO DE SERVIÇO</text>
 <path d="M-5.99 57.55 L-4.512 56.7" data-l="po" stroke="#ba581d" stroke-width="0.0352" fill="none" />
 <text data-l="a" transform="translate(-3 58.72) rotate(0)" y="0.0608" paint-order="stroke" stroke="#fffefa" stroke-width="0.0363" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.1816" fill="#7a4d37">PORTAL A OESTE   →</text>

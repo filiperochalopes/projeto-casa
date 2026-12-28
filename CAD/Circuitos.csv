@@ -19,7 +19,7 @@ C17;E17 · tomada interna;Proposto;24;1;C;DDR exclusivo até 30 mA, PE e corte n
 C18;B4 · pressão para H17;Proposto;28;1;M;Motor, comando, PE, DR aplicável e seccionamento;QDG;220;1000;0;0;0;23;AB;A;4,55;10;2,5;0,86;;;;Hipóteses. Rever pelo trajeto e cargas reais.
 C19;B1 · caixa superior;Proposto;28;1;M;Motor, comando, PE, DR aplicável e seccionamento;QDG;220;1200;0,25;1;0;24;BC;B;5,45;10;2,5;1,07;;;;Hipóteses. Rever pelo trajeto e cargas reais.
 C20;B2 · água de chuva;Proposto;28;1;M;Motor, comando, PE, DR aplicável e seccionamento;QDG;220;1000;0;0,25;0;21;BC;B;4,55;10;2,5;0,78;;;;Hipóteses. Rever pelo trajeto e cargas reais.
-C21;Q3 e B3 · emergência;Proposto;28;1;E;Q3, proteção de motor e transferência independente;QDE;220;1500;0;0;1;82;BC;B;6,82;10;10;1,14;;;;Hipóteses. Rever pelo trajeto e cargas reais.
+C21;Q3 no subsolo e B3;Proposto;28;1;E;Q3, proteção de motor e transferência independente;QDE;220;1500;0;0;1;82;BC;B;6,82;10;10;1,14;;;;Hipóteses. Rever pelo trajeto e cargas reais.
 C22;Iluminação do caminho;Proposto;28;6;B;Sobrecorrente, PE e DR até 30 mA;QDG;220;600;1;0,5;1;77;AB;A;2,73;10;2,5;1,72;;;;Hipóteses. Rever pelo trajeto e cargas reais.
 C23;Portão e controle;Proposto;28;1;M;Motor, comando, PE, DR aplicável e seccionamento;QDG;220;800;0;0,2;0,2;62;CA;C;3,64;10;2,5;1,84;;;;Hipóteses. Rever pelo trajeto e cargas reais.
 C24;Lago · apoio a estudar;A confirmar;28;1;X;Área especial. Estudar zonas e proteção específica;QDG;220;600;0;0;0;36;;;;;;;;;;Reserva fora da soma

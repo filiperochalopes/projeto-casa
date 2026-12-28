@@ -17,20 +17,19 @@
 <path d="M-17 59.78 L-17 49.65 L-6.2 49.65 L-6.2 56.8" data-l="n" stroke="#8a9a91" stroke-width="0.064" fill="none" stroke-dasharray="0.396 0.244" />
 <path d="M-6.2 58.25 L-6.2 59.78" data-l="n" stroke="#8a9a91" stroke-width="0.064" fill="none" stroke-dasharray="0.396 0.244" />
 <path d="M-6.2 56.8 L-6.2 58.25" data-l="po" stroke="#ba581d" stroke-width="0.176" fill="none" />
-<path d="M-5.29 51.66 L-3.11 51.66 L-3.11 53.14 L-5.29 53.14 Z" data-l="m" stroke="#877966" stroke-width="0.072" fill="#f4f0e8" />
-<path d="M-4.83 52.135 L-3.57 52.135 L-3.57 52.665 L-4.83 52.665 Z" data-l="b" stroke="#286aa5" stroke-width="0.212" fill="#cae6e9" />
 <text data-l="jc" transform="translate(-11.6 52.46) rotate(0)" y="0.2613" paint-order="stroke" stroke="#fffefa" stroke-width="0.156" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.78" fill="#557838">JC1</text>
-<text data-l="b" transform="translate(-4.14 54.54) rotate(0)" y="0.2546" paint-order="stroke" stroke="#fffefa" stroke-width="0.152" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.76" fill="#286aa5">BC1</text>
 <circle cx="-13.45" cy="57.97" r="0.68" data-l="eu" stroke="#84489c" stroke-width="0.136" fill="#fffefa" />
 <path d="M18.3 59.67 L18.3 44 L14 34 L14 19.1 L13 17.52 L13 7.48 L4.5 7.48" data-l="eq" stroke="#162e3b" stroke-width="0.172" fill="none" />
 <path d="M4.5 7.48 L3.46 6.12 L3.46 16.6 L-6.38 16.6 L-6.38 13.65" data-l="ef" stroke="#9e4b2a" stroke-width="0.16" fill="none" stroke-dasharray="0.396 0.244" />
 <path d="M-2.4 16.6 L-2.4 13" data-l="ef" stroke="#9e4b2a" stroke-width="0.16" fill="none" stroke-dasharray="0.396 0.244" />
-<path d="M4.5 8.28 L1.4 8.28 L1.4 10.66 L-0.32 10.66 L-0.32 17.64 L-17.18 17.64 L-17.18 58.05 L-14.08 58.05" data-l="eu" stroke="#84489c" stroke-width="0.136" fill="none" />
+<path d="M4.5 8.28 L4.5 8.95 L0.4 8.95 L0.4 10.66 L-0.32 10.66 L-0.32 17.64 L-17.18 17.64 L-17.18 58.05 L-14.08 58.05 L-13.45 57.97" data-l="eu" stroke="#84489c" stroke-width="0.136" fill="none" />
 <path d="M4.5 7.48 L4.65 3.28 L11.85 3.28 L11.85 4.93" data-l="ef" stroke="#9e4b2a" stroke-width="0.16" fill="none" />
 <path d="M3.92 6.72 L5.08 6.72 L5.08 8.24 L3.92 8.24 Z" data-l="eq" stroke="#162e3b" stroke-width="0.172" fill="#284252" />
 <path d="M11.27 4.17 L12.43 4.17 L12.43 5.69 L11.27 5.69 Z" data-l="eq" stroke="#162e3b" stroke-width="0.172" fill="#284252" />
-<path d="M-0.9 9.9 L0.26 9.9 L0.26 11.42 L-0.9 11.42 Z" data-l="eq" stroke="#162e3b" stroke-width="0.172" fill="#284252" />
+<path d="M3.92 8.19 L5.08 8.19 L5.08 9.71 L3.92 9.71 Z" data-l="eq" stroke="#162e3b" stroke-width="0.172" fill="#284252" />
 <path d="M17.72 58.91 L18.88 58.91 L18.88 60.43 L17.72 60.43 Z" data-l="eq" stroke="#162e3b" stroke-width="0.172" fill="#284252" />
+<circle cx="-0.15" cy="10.66" r="0.43" data-l="qa" stroke="#bc5036" stroke-width="0.128" fill="#bc5036" />
+<text data-l="qa" transform="translate(1.77 12.16) rotate(0)" y="0.3028" paint-order="stroke" stroke="#fffefa" stroke-width="0.1808" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.904" fill="#bc5036">M3</text>
 <circle cx="5.63" cy="53.82" r="0.9094" data-l="el" stroke="#aa580c" stroke-width="0.128" fill="#fff1d9" />
 <text data-l="el" transform="translate(5.63 53.82) rotate(0)" y="0.2551"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.7616" fill="#aa580c">22</text>
 <circle cx="11.67" cy="53.82" r="0.9094" data-l="el" stroke="#aa580c" stroke-width="0.128" fill="#fff1d9" />

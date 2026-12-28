@@ -187,4 +187,6 @@
 <text data-l="eq" transform="translate(3.84 7.48) rotate(0)" y="0.075" paint-order="stroke" stroke="#fffefa" stroke-width="0.0448" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.224" fill="#162e3b">QDG</text>
 <path d="M4.305 8.055 L4.5 8.055 L4.5 8.505 L4.305 8.505 Z" data-l="eg" stroke="#077356" stroke-width="0.037" fill="#244e47" />
 <text data-l="eg" transform="translate(3.84 8.28) rotate(0)" y="0.075" paint-order="stroke" stroke="#fffefa" stroke-width="0.0448" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.224" fill="#077356">QDE</text>
+<path d="M4.305 8.785 L4.5 8.785 L4.5 9.115 L4.305 9.115 Z" data-l="eu" stroke="#84489c" stroke-width="0.034" fill="#244e47" />
+<text data-l="eu" transform="translate(3.84 8.95) rotate(0)" y="0.075" paint-order="stroke" stroke="#fffefa" stroke-width="0.0448" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.224" fill="#84489c">Q3</text>
 </svg>

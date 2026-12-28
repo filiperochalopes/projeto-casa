@@ -280,6 +280,9 @@
 <text data-l="eu" transform="translate(7.71 2.43) rotate(0)" y="0.066" paint-order="stroke" stroke="#fffefa" stroke-width="0.0394" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.197" fill="#84489c">C17</text>
 <circle cx="4.575" cy="1.12" r="0.128" data-l="hb" stroke="#166589" stroke-width="0.044" fill="#fffefa" />
 <text data-l="hb" transform="translate(3.94 1.12) rotate(0)" y="0.068" paint-order="stroke" stroke="#fffefa" stroke-width="0.0406" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.203" fill="#166589">B4</text>
+<circle cx="-0.15" cy="10.66" r="0.125" data-l="qa" stroke="#bc5036" stroke-width="0.032" fill="#bc5036" />
+<text data-l="qa" transform="translate(-0.81 10.66) rotate(0)" y="0.065" paint-order="stroke" stroke="#fffefa" stroke-width="0.0388" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.194" fill="#bc5036">M3</text>
+<path d="M-0.15 10.66 L0.4 10.66 L0.4 8.95" data-l="qa" stroke="#bc5036" stroke-width="0.032" fill="none" stroke-dasharray="0.099 0.061" />
 <text data-l="t" transform="translate(5.78 3.31) rotate(0)" y="0.067" paint-order="stroke" stroke="#fffefa" stroke-width="0.04" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.2" fill="#1c3936">ESCADA</text>
 <circle cx="1.2" cy="0.84" r="0.203" data-l="el" stroke="#aa580c" stroke-width="0.032" fill="#fff1d9" />
 <text data-l="el" transform="translate(1.2 0.84) rotate(0)" y="0.057"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.17" fill="#aa580c">05</text>

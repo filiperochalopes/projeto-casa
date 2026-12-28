@@ -136,7 +136,7 @@
 <path d="M14.24 3.949 L27.64 3.949 L27.64 4.905 L14.24 4.905 Z" data-l="base" stroke="#bdb7a7" stroke-width="0.015" fill="#f2f6f2" />
 <text data-l="t" transform="translate(15.24 4.427) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.25" fill="#1c3936">C21</text>
 <text data-l="eq" transform="translate(16.61 4.427) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.25" fill="#162e3b">28</text>
-<text data-l="t" transform="translate(20.96 4.427) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.25" fill="#1c3936">Q3 e B3 · emergência</text>
+<text data-l="t" transform="translate(20.96 4.427) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.25" fill="#1c3936">Q3 no subsolo e B3</text>
 <text data-l="eq" transform="translate(24.77 4.427) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.25" fill="#162e3b">1</text>
 <text data-l="eq" transform="translate(26.436 4.427) rotate(0)" y="0.0838"  text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.25" fill="#162e3b">E</text>
 <path d="M14.24 4.905 L27.64 4.905 L27.64 5.861 L14.24 5.861 Z" data-l="base" stroke="#bdb7a7" stroke-width="0.015" fill="#fffefa" />

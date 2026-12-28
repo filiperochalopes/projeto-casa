@@ -224,17 +224,17 @@
     "54": "Torre | extensão oeste e portão",
     "55": "Passarela | primeira travessa e coletores",
     "56": "Patamar | somente água na fachada",
-    "57": "Subsolo | quadros na casa técnica",
     "51": "Depois do pomar | jardim junto à Rua Norte",
     "52": "JC1 | chegada pelo leito de seixos",
-    "53": "Comando Q3 | fachada leste",
-    "59": "BC1 | bebedouro separado da chuva",
     "20": "Escritório | mesa lateral e visor livre",
     "58": "Escritório | três monitores e carpete",
-    "60": "Suíte 1 | dormitório e acesso ao banho"
+    "60": "Suíte 1 | dormitório e acesso ao banho",
+    "53": "M3 | chave de pulso na varanda",
+    "57": "Subsolo | QDG, essenciais e comando Q3",
+    "59": "Cinema | persiana e guias laterais"
   },
   "cenas": {
-    "01": "R19 PRINCIPAL | Casa e pomar | 60 vistas",
+    "01": "R20 PRINCIPAL | Casa de sítio | 60 vistas",
     "02": "Subsolo",
     "03": "Térreo C | social e suíte 2",
     "04": "Mezanino I | banho de casal",

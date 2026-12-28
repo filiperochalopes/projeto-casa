@@ -76,8 +76,6 @@
 <path d="M-17 59.78 L-17 49.65 L-6.2 49.65 L-6.2 56.8" data-l="n" stroke="#8a9a91" stroke-width="0.064" fill="none" stroke-dasharray="0.396 0.244" />
 <path d="M-6.2 58.25 L-6.2 59.78" data-l="n" stroke="#8a9a91" stroke-width="0.064" fill="none" stroke-dasharray="0.396 0.244" />
 <path d="M-6.2 56.8 L-6.2 58.25" data-l="po" stroke="#ba581d" stroke-width="0.176" fill="none" />
-<path d="M-5.29 51.66 L-3.11 51.66 L-3.11 53.14 L-5.29 53.14 Z" data-l="m" stroke="#877966" stroke-width="0.072" fill="#f4f0e8" />
-<path d="M-4.83 52.135 L-3.57 52.135 L-3.57 52.665 L-4.83 52.665 Z" data-l="b" stroke="#286aa5" stroke-width="0.212" fill="#cae6e9" />
 <path d="M-3.5946 13.9719 L-8.3 17.8 L-17.7 18.15 L-17.7 33 L-17.7 49 L-13.36 52.87" data-l="ov" stroke="#057e81" stroke-width="0.2" fill="none" />
 <path d="M-5.5496 14.7538 L-5.9473 15.8859 L-4.7579 15.7269" data-l="ov" stroke="#057e81" stroke-width="0.2" fill="none" />
 <path d="M-12.001 17.3101 L-13.0 17.975 L-11.9543 18.5637" data-l="ov" stroke="#057e81" stroke-width="0.2" fill="none" />
@@ -108,7 +106,6 @@
 <path d="M-9 41.45 L-9 48.7" data-l="g" stroke="#007662" stroke-width="0.196" fill="none" stroke-dasharray="0.396 0.244" />
 <path d="M-3 41.45 L-3 48.7" data-l="g" stroke="#007662" stroke-width="0.196" fill="none" stroke-dasharray="0.396 0.244" />
 <text data-l="jc" transform="translate(-11.6 52.46) rotate(0)" y="0.2613" paint-order="stroke" stroke="#fffefa" stroke-width="0.156" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.78" fill="#557838">JC1</text>
-<text data-l="b" transform="translate(-4.14 54.54) rotate(0)" y="0.2546" paint-order="stroke" stroke="#fffefa" stroke-width="0.152" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.76" fill="#286aa5">BC1</text>
 <circle cx="5.82" cy="0.87" r="0.72" data-l="b" stroke="#286aa5" stroke-width="0.212" fill="#dbeaf4" />
 <path d="M-6.2 13.65 L-6.2 12 L-4.16 12 L-4.16 10.55 L4.575 10.55 L4.575 1.78 L5.82 1.78 L5.82 1.434" data-l="b" stroke="#286aa5" stroke-width="0.212" fill="none" />
 <path d="M6.2237 2.0779 L5.82 1.434 L5.4163 2.0779" data-l="b" stroke="#286aa5" stroke-width="0.212" fill="none" />

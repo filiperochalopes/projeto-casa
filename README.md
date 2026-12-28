@@ -4,11 +4,13 @@
 
 ![O lago visto dos fundos da casa, em estudo de iluminação com IA](Estudos/Web/Lago.jpg)
 
-## Revisão 19 · Escritório, pomar e drenagem
+## Revisão 20 · Cinema, escritório e comando pluvial
 
-[**Escritório**](https://filiperochalopes.github.io/projeto-casa/Abrir.html?v=19#escritorio) · [**Jardim de chuva**](https://filiperochalopes.github.io/projeto-casa/Abrir.html?v=19#chuva) · [**Quadros e cores**](https://filiperochalopes.github.io/projeto-casa/Abrir.html?v=19#eletrica) · [Revisão anterior](https://github.com/filiperochalopes/projeto-casa/tree/5d2a0b7d6d74fc17c8dcb3de9b62b93444199a7d)
+[**Visor do lago**](https://filiperochalopes.github.io/projeto-casa/Abrir.html?v=20#escritorio) · [**Cinema**](https://filiperochalopes.github.io/projeto-casa/Abrir.html?v=20#cinema) · [**Chave da bomba**](https://filiperochalopes.github.io/projeto-casa/Abrir.html?v=20#reserva) · [Revisão 19](https://github.com/filiperochalopes/projeto-casa/tree/baa782d40956afda430533598bbfb8d7894c549e)
 
-A cena 01 abre com o visor do lago livre. F58 mostra as três telas e o carpete modular. No térreo ficam a [suíte 1](Perspectivas/F60.jpg), o quarto e a suíte 2. A master fica acima. Veja o [ramal do pomar](Plantas/19-Jardim-Chuva.svg), o [bebedouro independente](Perspectivas/F59.jpg) e o [painel na fachada](Perspectivas/F53.jpg). A bacia proposta depois do pomar depende de sondagem, topografia e verificação hidráulica.
+A cena 01 abre no [escritório](Perspectivas/F20.jpg). A [imagem com IA](Estudos/Escritorio.png) ilustra o lago com peixes. Veja a [sala de vídeo](Perspectivas/F14.jpg), a [persiana](Perspectivas/F59.jpg) e a [folha 36](Plantas/36-Cinema.svg). As vedações são propostas preliminares. O isolamento precisa de medição.
+
+Na varanda a [chave M3](Perspectivas/F53.jpg) solicita um ciclo. O [Q3](Perspectivas/F57.jpg) na casa técnica recebe os sinais de nível. As duas esperas pluviais seguem sem ligação à rua. Confira o [comando](Plantas.pdf#page=31) e o [jardim depois do pomar](Plantas/19-Jardim-Chuva.svg).
 
 ## Revisão 18 · Climatização, quadros e baterias
 
@@ -35,7 +37,7 @@ Confira as vistas [F54](Perspectivas/F54.jpg) e [F55](Perspectivas/F55.jpg) e as
 
 [**Drenagem de reserva**](https://filiperochalopes.github.io/projeto-casa/Abrir.html?v=19#reserva) · [Planta 21](Plantas/21-Rua-Norte.svg) · [Corte 22](Plantas/22-Bomba-B3.svg)
 
-A primeira grelha escoa por gravidade. Uma segunda grelha alimenta o poço da bomba B3. O painel fica na parede da casa. Confira F53 e as cenas 29 e 30. **As duas linhas terminam dentro do lote.** Topografia, autorização, capacidade de descarga, alimentação auxiliar, contenção de contingência e dimensionamento ainda estão em estudo. A [R14](https://github.com/filiperochalopes/projeto-casa/tree/14b252bb65dd456c87cf3b50c7b7745c5d04f419) preserva a versão anterior.
+A primeira grelha escoa por gravidade. Uma segunda grelha alimenta o poço da bomba B3. A chave fica na varanda e o quadro fica no subsolo. Confira F53, F57 e as cenas 29 e 30. **As duas linhas terminam dentro do lote.** Topografia, autorização, capacidade de descarga, alimentação auxiliar, contenção de contingência e dimensionamento ainda estão em estudo. A [R14](https://github.com/filiperochalopes/projeto-casa/tree/14b252bb65dd456c87cf3b50c7b7745c5d04f419) preserva a versão anterior.
 
 A casa abre com o **Social 1 pelo salão e o segundo banheiro exclusivo da suíte 2**. Na suíte master, a banheira acomoda duas pessoas e a ducha é aberta. Confira os acessos nas folhas 03, 14, 17 e 18.
 

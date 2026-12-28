@@ -87,6 +87,8 @@
 <text data-l="eq" transform="translate(3.84 7.48) rotate(0)" y="0.0675" paint-order="stroke" stroke="#fffefa" stroke-width="0.0403" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.2016" fill="#162e3b">QDG</text>
 <path d="M4.305 8.055 L4.5 8.055 L4.5 8.505 L4.305 8.505 Z" data-l="eg" stroke="#077356" stroke-width="0.0333" fill="#244e47" />
 <text data-l="eg" transform="translate(3.84 8.28) rotate(0)" y="0.0675" paint-order="stroke" stroke="#fffefa" stroke-width="0.0403" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.2016" fill="#077356">QDE</text>
+<path d="M4.305 8.785 L4.5 8.785 L4.5 9.115 L4.305 9.115 Z" data-l="eu" stroke="#84489c" stroke-width="0.0306" fill="#244e47" />
+<text data-l="eu" transform="translate(3.84 8.95) rotate(0)" y="0.0675" paint-order="stroke" stroke="#fffefa" stroke-width="0.0403" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.2016" fill="#84489c">Q3</text>
 <path d="M4.5 7.48 L7.025 7.48 L7.025 2.43" data-l="eu" stroke="#84489c" stroke-width="0.0306" fill="none" stroke-dasharray="0.0891 0.0549" />
 <text data-l="eu" transform="translate(7.77 2.43) rotate(0)" y="0.0666" paint-order="stroke" stroke="#fffefa" stroke-width="0.0398" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.1989" fill="#84489c">C17</text>
 <text data-l="a" transform="translate(5.87 -1.27) rotate(0)" y="0.0663" paint-order="stroke" stroke="#fffefa" stroke-width="0.0396" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.198" fill="#7a4d37">COMANDO DA ESCADA EM C05</text>

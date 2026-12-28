@@ -1,10 +1,12 @@
 # Casa de sítio · Bahia
 
-**R19  /  28 de dezembro de 2026  /  Estudo preliminar**
+**R20  /  28 de dezembro de 2026  /  Estudo preliminar**
 
-Abra [Abrir.html](Abrir.html) na pasta do projeto. A consulta é offline. O arquivo de trabalho é [Casa-Sitio.blend](Casa-Sitio.blend) e o [caderno A3](Plantas.pdf) reúne as 35 folhas. As subpastas R10 e R11 preservam as revisões anteriores.
+Abra [Abrir.html](Abrir.html) na pasta do projeto. A consulta é offline. O arquivo de trabalho é [Casa-Sitio.blend](Casa-Sitio.blend) e o [caderno A3](Plantas.pdf) reúne as 36 folhas. As subpastas R10 e R11 preservam as revisões anteriores.
 
-## O que mudou na R19
+## O que mudou na R20
+
+A [R19](https://github.com/filiperochalopes/projeto-casa/tree/baa782d40956afda430533598bbfb8d7894c549e) preserva a situação anterior. A R20 separa a chamada na varanda do comando da bomba no subsolo, libera a área externa junto ao pomar e detalha a sala de vídeo na folha 36. A galeria compara o estudo do escritório com o render.
 
 [Suíte 1](Perspectivas/F60.jpg) · [Quarto](Perspectivas/F12.jpg) · [Suíte 2](Perspectivas/F45.jpg) · [Suíte master](Perspectivas/F15.jpg)
 
@@ -14,11 +16,27 @@ A [R18](https://github.com/filiperochalopes/projeto-casa/tree/5d2a0b7d6d74fc17c8
 
 A [vista do lago](Perspectivas/F20.jpg) fica desobstruída. [Mesa e telas](Perspectivas/F58.jpg) encostam na lateral junto à parede da escada, antes da porta deslizante. O tampo tem 2,20 × 0,82 m e começa a 1,12 m da parede do visor. Há três monitores ilustrativos de 27 polegadas em braços articulados, calha de cabos e cadeira giratória. Usar pontos laterais de C02. Conferir a potência do computador e periféricos frente à provisão de 1.200 VA. Ver as folhas [02](Plantas.pdf#page=2) e [25](Plantas.pdf#page=25).
 
+[Escritório com peixes · estudo com IA](Estudos/Escritorio.png) · [F20 · referência geométrica](Perspectivas/F20.jpg). A transparência da água, a fauna e os reflexos são ilustrativos.
+
 O carpete modular em placas de 50 × 50 cm, tom aveia, recobre aproximadamente 24,5 m² brutos. Selecionar pelo baixo adequado a rodízios, com sistema removível. Verificar umidade do contrapiso, estanqueidade do arrimo e do visor, ventilação e limites do fabricante antes da aplicação. Resolver infiltrações antes de instalar. Consultar as [orientações da EPA sobre materiais molhados](https://www.epa.gov/mold/mold-course-chapter-4).
+
+### Sala de vídeo no mezanino
+
+[36 · Planta e elevação](Plantas/36-Cinema.svg) · [F14 · Sala](Perspectivas/F14.jpg) · [F23 · Porta](Perspectivas/F23.jpg) · [F59 · Blackout](Perspectivas/F59.jpg)
+
+**Controle de luz.** O único vão de janela identificado nesta sala dá para o exterior, a oeste. O rolô manual fica na face interna. O vão mede 0,80 × 0,87 m, com peitoril a 1,50 m. A caixa superior, as guias laterais opacas e o perfil de base cobrem as frestas. Usar tecido opaco sem cordão pendente. Para ver a janela no Blender, oculte a coleção M 21 na cena 01. Durante a sessão, desligar as arandelas e verificar frestas na porta e luzes de equipamentos. Os renders mantêm luz de cena.
+
+**O que se ouve fora.** Ainda pode haver diálogo audível na galeria e graves nos ambientes vizinhos. Tapete, sofá, ripas sobre feltro e painéis traseiros reduzem reflexões. A persiana controla a luz. Nenhum desses componentes permite estimar o isolamento da sala. O som atravessa frestas e divisórias e também pode contornar a parede pela laje e pelas junções. Verificar a suíte master no mezanino, o quarto e a suíte 2 no térreo.
+
+1. Priorizar o conjunto de porta de núcleo maciço, marco e juntas contínuas, com vedação inferior automática. Conferir no local o contato com o piso. Vedar também as penetrações de cabos, tomadas e encontro com o forro.
+2. Especificar janela de pressão vedada e avaliar vidro laminado acústico pelo ensaio do conjunto. Não contar com a persiana como isolamento. Prever renovação de ar com atenuação sonora e cálculo de vazão, evitando grelha direta para a galeria.
+3. Usar apoios resilientes compatíveis com a carga das caixas de som. Testar à noite, com fala e graves no volume de uso, e medir a transmissão nos cômodos vizinhos. Se necessário, dimensionar revestimento desacoplado com lã mineral e chapas ou forro antivibratório onde a medição apontar a passagem. Não há desempenho em decibéis garantido.
+
+Referências de projeto · [Caminhos de transmissão entre ambientes, NRC Canadá](https://nrc.canada.ca/en/research-development/products-services/software-applications/soundpaths-web-application-predict-sound-transmission-between-rooms) · [Portas e esquadrias, Universidade de Calgary](https://www.ucalgary.ca/live-uc-ucalgary-site/sites/default/files/teams/223/Design%20Standards/4.2%20Room%20Acoustics%20Version%201.0%20July%202023.pdf#page=5).
 
 ### Pomar e drenagem
 
-O [jardim de chuva](Perspectivas/F51.jpg) fica depois das frutíferas, entre o pomar e a Rua Norte. Um fechamento com portão de serviço separa a bacia do [bebedouro BC1](Perspectivas/F59.jpg). O [painel Q3](Perspectivas/F53.jpg) passa para a fachada leste da casa. O poço de B3 fica no setor cercado. Consulte as folhas [19 a 22](Plantas.pdf#page=19) e [28](Plantas.pdf#page=28).
+O [jardim de chuva](Perspectivas/F51.jpg) fica depois das frutíferas, entre o pomar e a Rua Norte. Mantêm-se o fechamento com portão de serviço e o gotejo. O poço de B3 fica no setor cercado. A [chave de pulso M3](Perspectivas/F53.jpg) fica na varanda e o [quadro Q3](Perspectivas/F57.jpg) na casa técnica do subsolo. Consulte as folhas [19 a 22](Plantas.pdf#page=19), [25](Plantas.pdf#page=25), [26](Plantas.pdf#page=26), [28](Plantas.pdf#page=28) e [31](Plantas.pdf#page=31).
 
 ### Leitura dos quadros
 
@@ -49,13 +67,13 @@ A medição fica na testada da Rua Norte. QDG e quadro de essenciais (QDE) ficam
 | [32](Plantas.pdf#page=32) · [33](Plantas.pdf#page=33) | Climatização, áreas e pré-dimensionamento elétrico |
 | [34](Plantas.pdf#page=34) · [35](Plantas.pdf#page=35) | Demanda, fases, alimentação de reserva e autonomia |
 
-**Surtos e descargas atmosféricas.** Estudar DPS em derivação na origem e no QDG, coordenados entre si e com os dispositivos junto aos equipamentos distantes, incluindo Q3, inversor e linhas externas de controle e dados. Verificar se a origem e o QDG coincidem eletricamente para evitar duplicação sem função. Avaliar risco e necessidade de SPDA. Onde houver corrente parcial de raio, especificar tipo 1 ou combinado 1+2 conforme cálculo. Prever tipo 2 coordenado nos quadros conforme a exposição e tipo 3 perto de equipamento sensível se necessário. Definir topologia, Uc, Up, In, Imax ou Iimp, suportabilidade ao curto e proteção de retaguarda pelo esquema de rede e fichas dos fabricantes. Minimizar comprimentos de ligação e prever indicação de estado e acesso para troca.
+**Surtos e descargas atmosféricas.** Estudar DPS em derivação na origem e no QDG, coordenados entre si e com os dispositivos junto aos equipamentos e circuitos expostos, incluindo a linha Q3–B3, inversor e linhas externas de controle e dados. Verificar se a origem e o QDG coincidem eletricamente para evitar duplicação sem função. Avaliar risco e necessidade de SPDA. Onde houver corrente parcial de raio, especificar tipo 1 ou combinado 1+2 conforme cálculo. Prever tipo 2 coordenado nos quadros conforme a exposição e tipo 3 perto de equipamento sensível se necessário. Definir topologia, Uc, Up, In, Imax ou Iimp, suportabilidade ao curto e proteção de retaguarda pelo esquema de rede e fichas dos fabricantes. Minimizar comprimentos de ligação e prever indicação de estado e acesso para troca.
 
 **Choque e sobrecorrente.** Dimensionar seccionamento, proteção geral e por circuito contra curto e sobrecarga. Prever proteção diferencial de alta sensibilidade nos casos exigidos, inclusive tomadas externas, com divisão que preserve a continuidade dos serviços críticos. Selecionar tipo de DR segundo corrente residual e eletrônica de cada carga. Não compartilhar neutro após DR distintos. Prever barramento de equipotencialização principal (BEP), PE contínuo, identificação dos condutores e ligação das massas aplicáveis. Avaliar torre, patamar, passarelas, suportes solares e estruturas metálicas em conjunto com o SPDA. Definir esquema de aterramento com a distribuidora. Não unir novamente N e PE após a separação.
 
 **Geração.** A potência nominal prevista é de 30,6 kWp em corrente contínua para 51 módulos. A potência do inversor está em aberto. Projetar agrupamento por MPPT, polaridade, tensão máxima a frio e proteção por série quando necessária. Prever seccionamento e DPS específicos para CC fotovoltaica, proteção CA no ramal de geração e DPS coordenado com o QDG, proteção anti-ilhamento, sinalização de múltiplas fontes e procedimento de emergência. Avaliar detecção de arco, desligamento rápido, distâncias e exigências de incêndio vigentes. Validar compatibilidade do inversor com o DR, inclusive componente contínua. A geração conectada à rede não assegura energia durante apagão.
 
-**Drenagem.** C21 alimenta o painel Q3 da B3, com proteção própria, comando de nível e alarme independente com bateria. C17, C18 e C21 não compartilham DR terminal. Validar seletividade a montante. A fonte auxiliar e a transferência intertravada ainda dependem de dimensionamento e ensaio, inclusive partida do motor, autonomia, neutro, aterramento e desligamento automático nas duas fontes. Impedir paralelismo e retorno à rede. Manter a via passiva e a restrição de descarga a destino livre e autorizado.
+**Drenagem.** C21 alimenta o painel Q3 no subsolo e a bomba B3, com proteção própria, comando de nível e alarme independente com bateria. C17, C18 e C21 não compartilham DR terminal. Validar seletividade a montante. A fonte auxiliar e a transferência intertravada ainda dependem de dimensionamento e ensaio, inclusive partida do motor, autonomia, neutro, aterramento e desligamento automático nas duas fontes. Impedir paralelismo e retorno à rede. Manter a via passiva e a restrição de descarga a destino livre e autorizado.
 
 ### Climatização por ambiente
 
@@ -123,7 +141,7 @@ As 36 posições funcionais incluem 6 previsões. A quantidade de símbolos repr
 | C18 | B4 · pressão para H17 | Proposto | 28 | M · Motor, comando, PE, DR aplicável e seccionamento |
 | C19 | B1 · caixa superior | Proposto | 28 | M · Motor, comando, PE, DR aplicável e seccionamento |
 | C20 | B2 · água de chuva | Proposto | 28 | M · Motor, comando, PE, DR aplicável e seccionamento |
-| C21 | Q3 e B3 · emergência | Proposto | 28 | E · Q3, proteção de motor e transferência independente |
+| C21 | Q3 no subsolo e B3 | Proposto | 28 | E · Q3, proteção de motor e transferência independente |
 | C22 | Iluminação do caminho | Proposto | 28 | B · Sobrecorrente, PE e DR até 30 mA |
 | C23 | Portão e controle | Proposto | 28 | M · Motor, comando, PE, DR aplicável e seccionamento |
 | C24 | Lago · apoio a estudar | A confirmar | 28 | X · Área especial. Estudar zonas e proteção específica |
@@ -194,7 +212,7 @@ A [R14](https://github.com/filiperochalopes/projeto-casa/tree/14b252bb65dd456c87
 | 18 | Cozinha e despensa | [DXF](CAD/18-Despensa.dxf) · [SVG](Plantas/18-Despensa.svg) |
 | 19 | Da cisterna à rua norte | [DXF](CAD/19-Jardim-Chuva.dxf) · [SVG](Plantas/19-Jardim-Chuva.svg) |
 | 20 | Jardim   /   perfil e cotas | [DXF](CAD/20-Cortes-Chuva.dxf) · [SVG](Plantas/20-Cortes-Chuva.svg) |
-| 21 | Jardim e bebedouro | [DXF](CAD/21-Rua-Norte.dxf) · [SVG](Plantas/21-Rua-Norte.svg) |
+| 21 | Jardim e acesso de serviço | [DXF](CAD/21-Rua-Norte.dxf) · [SVG](Plantas/21-Rua-Norte.svg) |
 | 22 | Bomba de emergência | [DXF](CAD/22-Bomba-B3.dxf) · [SVG](Plantas/22-Bomba-B3.svg) |
 | 23 | Patamar e telhado | [DXF](CAD/23-Passarela.dxf) · [SVG](Plantas/23-Passarela.svg) |
 | 24 | Torre   /   água e tomada | [DXF](CAD/24-Torre-Servico.dxf) · [SVG](Plantas/24-Torre-Servico.svg) |
@@ -209,6 +227,7 @@ A [R14](https://github.com/filiperochalopes/projeto-casa/tree/14b252bb65dd456c87
 | 33 | Cargas por circuito | [DXF](CAD/33-Cargas.dxf) · [SVG](Plantas/33-Cargas.svg) |
 | 34 | Demanda e entrada | [DXF](CAD/34-Demanda.dxf) · [SVG](Plantas/34-Demanda.svg) |
 | 35 | Reserva   /   cargas essenciais | [DXF](CAD/35-Banco.dxf) · [SVG](Plantas/35-Banco.svg) |
+| 36 | Cinema   /   Luz e som | [DXF](CAD/36-Cinema.dxf) · [SVG](Plantas/36-Cinema.svg) |
 
 - Terreno de 60 × 80 m, com 4.800 m². Norte na parte inferior da planta, na rua. Leste à esquerda de quem entra. A referência (0,0) é o canto interno sudeste da casa.
 - O desenho adota X crescente para oeste e Y crescente para norte, para baixo na tela. Blender usa (X, −Y, Z) em metros. DXF usa (1.000 × X, −1.000 × Y) em milímetros. As plantas em coordenadas do lote têm a mesma origem. Os detalhes de corte e elevação das folhas 10 e 11 usam eixos locais.
@@ -280,7 +299,7 @@ A [planta 19](Plantas.pdf#page=19) mostra o trajeto proposto. Os [cortes 20](Pla
 
 **Pomar.** A infiltração pode favorecer a umidade perto das frutíferas, mas o alcance das raízes e a permeabilidade são desconhecidos. Para ter controle, o ramal B2P prevê 46,60 m de linha a partir de C1 até a distribuição do primeiro setor, com derivações para seis árvores. Reservar filtro, válvula de setor, regulação e gotejamento localizado. Compatibilizar uso simultâneo de B2, vazão, tratamento, destinação da água e restrições sanitárias. Manter E1 independente da irrigação. Verificar afastamentos dos troncos e passagens sob raízes em campo.
 
-**Cabras.** BC1 é removível, em base drenada de 2,18 × 1,48 m fora da cerca. Abastecer manualmente com água limpa e lavar regularmente. Impedir acesso de animais ao jardim, às tampas e à irrigação. BC1 não tem ligação com JC1, CB1, a cisterna ou o lago. Referência de manejo em [Embrapa, instalações para caprinos e ovinos](https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/663753/1/MidiaInstalacoesparacaprinoseovinos2.pdf#page=2).
+**Faixa de serviço.** Manter o acesso ao portão livre e impedir a entrada de animais na bacia e junto às tampas e à irrigação.
 
 **Condições para aprofundar.** Estudar taludes suaves de 3H para 1V, compatíveis com a [orientação de extensão da Universidade de Auburn](https://www.aces.edu/blog/topics/fish-water/how-to-install-a-rain-garden/). A margem ao muro é de aproximadamente 2,33 m até a testada. Sondar lençol, ensaiar infiltração, conferir estabilidade, fundação do muro e acessos às caixas, prever barreira com fechamento seguro e rota de extravasão superficial. Se a escavação for inadequada, reduzir o desnível e redimensionar a área e os níveis. Não destinar o jardim à retenção permanente.
 
@@ -288,7 +307,7 @@ Compare o [leito seco](Perspectivas/F51.jpg), a [lâmina até a grelha](Perspect
 
 ### Segunda via de drenagem
 
-[Planta da frente norte](Plantas.pdf#page=21) · [Corte de B3](Plantas.pdf#page=22) · [Painel na fachada](Perspectivas/F53.jpg) · [Corte 3D](Perspectivas/S29.jpg) · [Traçado 3D](Perspectivas/S30.jpg)
+[Planta da frente norte](Plantas.pdf#page=21) · [Corte de B3](Plantas.pdf#page=22) · [Chave M3 na varanda](Perspectivas/F53.jpg) · [Corte 3D](Perspectivas/S29.jpg) · [Traçado 3D](Perspectivas/S30.jpg)
 
 A primeira saída funciona por gravidade. A segunda tem grelha, poço e tubo de recalque próprios. B3 é uma bomba pluvial submersível dedicada à emergência. A bomba B2 continua atendendo ao reaproveitamento da água da cisterna.
 
@@ -296,15 +315,18 @@ A primeira saída funciona por gravidade. A segunda tem grelha, poço e tubo de 
 |---|---|
 | S1 → CP2 → G | A primeira grelha fica a −0,80 m. A tubulação PG cai 1% nos 1,18 m entre CP2 e G. A caixa G tem previsão de retenção contra retorno |
 | S2 → PB3 → B3 → R | Com mais 5 cm de água, a segunda grelha, a −0,75 m, alimenta o poço por tubo independente. A bomba descarrega pelo recalque RM de 1,38 m em planta entre os eixos de PB3 e R, com válvula de retenção e registro de isolamento |
-| Q3 | Painel fixado à alvenaria na fachada leste, com comando automático por nível, indicação de falha e espaço previsto para a interface de alimentação alternativa. Painel e tampas devem ter acesso restrito e ficar protegidos de inundação |
+| Q3 | Comando e proteção de B3 na casa técnica seca no subsolo, ao lado do QDE. Verificar cota de inundação, acesso restrito e alimentação de emergência |
+| M3 | Chave com retorno por mola, na varanda, com indicadores Bomba e Alerta. Espelho de 95 × 145 mm. Somente sinal de comando. Especificar proteção contra intempéries e acionamento acidental |
 
 **As duas esperas ficam dentro do terreno**, a 0,65 m da divisa. A cota de fundo de G é −1,1718 m. Um prolongamento reto de 65 cm a 1% chegaria à testada a −1,1783 m. É uma hipótese geométrica. Faltam as cotas da rua e do receptor. Em R o eixo do tubo pressurizado foi representado a −0,63 m. A cota da saída real depende do receptor. Não há ligação à rua nem autorização de lançamento. Essas esperas não podem ser tratadas como descargas operacionais. Nunca ligar o recalque ao esgoto, ao lago ou ao tanque dos peixes.
 
-**Traçado elétrico da bomba.** O Q3 comanda B3 a partir da parede leste. Sem base ou coluna no gramado. O poço fica junto ao jardim, com remoção da bomba pela tampa travada. O percurso de referência de Q3 ao poço mede aproximadamente 67,35 m. C21 considera 82 m de ida desde QDE incluindo folgas. Recalcular pela instalação real, inclusive o trecho enterrado, a partida, perdas, comando de nível e sinal do alarme. Prever separação dos cabos, proteção contra surtos nas linhas longas, gabinete protegido e trancado, intertravamento, corte bloqueável e seccionamento de serviço apropriado junto à bomba. O comando remoto não comprova isolamento para manutenção.
+**Traçado elétrico da bomba.** O Q3 comanda B3 a partir da casa técnica. Sem base ou coluna no gramado. O poço fica junto ao jardim, com remoção da bomba pela tampa travada. O percurso de referência de Q3 ao poço mede aproximadamente 74,52 m em planta até o centro de PB3. C21 considera 82 m de ida desde QDE incluindo folgas. Recalcular pela instalação real, inclusive o trecho enterrado, a partida, perdas, comando de nível e sinal do alarme. Prever separação dos cabos, proteção contra surtos nas linhas longas, gabinete protegido e trancado, intertravamento, corte bloqueável e seccionamento de serviço apropriado junto à bomba. O comando remoto não comprova isolamento para manutenção.
 
 #### Lógica de comando a especificar
 
-As cotas do poço são independentes das cotas da lâmina no jardim. Todas usam o térreo como zero.
+As cotas do poço são independentes das cotas da lâmina no jardim. Todas usam o térreo como zero. Os sinais são discretos, por exemplo por boias adequadas ao poço. Não se prevê indicação contínua do nível. O alarme do jardim tem detecção própria. [Exemplo de funções de um controlador de nível](https://api.grundfos.com/literature/Grundfosliterature-5439592.pdf#page=24), sem escolha de marca.
+
+**Um toque para solicitar um ciclo.** Girar M3 e soltar. A mola retorna a AUTO. O pedido não fica em fila. Q3 só pode aceitar se houver energia, volume suficiente para o tempo mínimo, saída liberada e disponível, sem falhas, bloqueio de manutenção ou restrição de partidas. Dimensionar o permissivo de nível mínimo conforme a bomba e o poço. Se o comando ainda não puder validar esse volume, inibir a antecipação. Parar no nível baixo ou diante da perda de condição segura. A solicitação não substitui o seccionamento de serviço nem contorna as proteções.
 
 | Situação | Ação de projeto |
 |---|---|
@@ -421,11 +443,11 @@ Cotas e espessuras são hipóteses para visualização. Dimensionar capacidade d
 
 ## Como navegar no Blender
 
-A cena 01 abre no quadro 20, no escritório. A cena 03 mostra a planta padrão. As cenas 24 e 25 são a alternativa B. Veja o banho master em F17 e F50, a escada em F41, a despensa em F47, o lago em F48 e a horta em F49. F51 e F52 mostram o jardim. F53 mostra o painel na fachada, F58 a estação com três telas e F59 o bebedouro. As cenas 27 e 28 mostram a lâmina de referência e o corte do sistema. Se necessário, use o menu **View → Cameras → Active Camera** ou o zero do teclado numérico. As setas mudam o quadro. A cena 01 é um índice de tomadas independentes. A cena 08 tem apenas uma câmera com movimento contínuo dentro de cada trecho. Use a linha do tempo para parar e observar detalhes. Entre ambientes distantes há cortes, sem atravessar paredes. Nenhum vídeo foi exportado.
+A cena 01 abre no quadro 20, no escritório. A cena 03 mostra a planta padrão. As cenas 24 e 25 são a alternativa B. Veja o banho master em F17 e F50, a escada em F41, a despensa em F47, o lago em F48 e a horta em F49. F51 e F52 mostram o jardim. F53 mostra a chave na varanda, F57 os quadros e F58 a estação com três telas. F14, F23 e F59 mostram a sala de vídeo e a persiana. As cenas 27 e 28 mostram a lâmina de referência e o corte do sistema. Se necessário, use o menu **View → Cameras → Active Camera** ou o zero do teclado numérico. As setas mudam o quadro. A cena 01 é um índice de tomadas independentes. A cena 08 tem apenas uma câmera com movimento contínuo dentro de cada trecho. Use a linha do tempo para parar e observar detalhes. Entre ambientes distantes há cortes, sem atravessar paredes. Nenhum vídeo foi exportado.
 
 | Cena | Conteúdo |
 |---|---|
-| 01 | R19 PRINCIPAL · Casa e pomar · 60 vistas |
+| 01 | R20 PRINCIPAL · Casa de sítio · 60 vistas |
 | 02 | Subsolo |
 | 03 | Térreo C · social e suíte 2 |
 | 04 | Mezanino I · banho de casal |
@@ -532,7 +554,7 @@ Os códigos F indicam o quadro da cena 01. Os códigos S indicam a cena correspo
 | F17 | Suíte master · banho de casal e ducha aberta | [Blender](Perspectivas/F17.jpg) · [Estudo](Estudos/Banho.png) |
 | F18 | Prateleiras da garagem | [Blender](Perspectivas/F18.jpg) |
 | F19 | Oficina | [Blender](Perspectivas/F19.jpg) |
-| F20 | Escritório · mesa lateral e visor livre | [Blender](Perspectivas/F20.jpg) |
+| F20 | Escritório · mesa lateral e visor livre | [Blender](Perspectivas/F20.jpg) · [Estudo](Estudos/Escritorio.png) |
 | F21 | Lago e deck | [Blender](Perspectivas/F21.jpg) |
 | F22 | Vista do conjunto | [Blender](Perspectivas/F22.jpg) |
 | F23 | Vídeo · sofá e acesso | [Blender](Perspectivas/F23.jpg) |
@@ -565,13 +587,13 @@ Os códigos F indicam o quadro da cena 01. Os códigos S indicam a cena correspo
 | F50 | Suíte master · uma lâmina de vidro | [Blender](Perspectivas/F50.jpg) |
 | F51 | Depois do pomar · jardim junto à Rua Norte | [Blender](Perspectivas/F51.jpg) |
 | F52 | JC1 · chegada pelo leito de seixos | [Blender](Perspectivas/F52.jpg) |
-| F53 | Comando Q3 · fachada leste | [Blender](Perspectivas/F53.jpg) |
+| F53 | M3 · chave de pulso na varanda | [Blender](Perspectivas/F53.jpg) |
 | F54 | Torre · extensão oeste e portão | [Blender](Perspectivas/F54.jpg) |
 | F55 | Passarela · primeira travessa e coletores | [Blender](Perspectivas/F55.jpg) |
 | F56 | Patamar · somente água na fachada | [Blender](Perspectivas/F56.jpg) |
-| F57 | Subsolo · quadros na casa técnica | [Blender](Perspectivas/F57.jpg) |
+| F57 | Subsolo · QDG, essenciais e comando Q3 | [Blender](Perspectivas/F57.jpg) |
 | F58 | Escritório · três monitores e carpete | [Blender](Perspectivas/F58.jpg) |
-| F59 | BC1 · bebedouro separado da chuva | [Blender](Perspectivas/F59.jpg) |
+| F59 | Cinema · persiana e guias laterais | [Blender](Perspectivas/F59.jpg) |
 | F60 | Suíte 1 · dormitório e acesso ao banho | [Blender](Perspectivas/F60.jpg) |
 | S02 | Subsolo | [Blender](Perspectivas/S02.jpg) |
 | S03 | Térreo C · social e suíte 2 | [Blender](Perspectivas/S03.jpg) |
@@ -619,14 +641,14 @@ Os códigos F indicam o quadro da cena 01. Os códigos S indicam a cena correspo
 
 - [R11](R11/Abrir-R11.html) conserva a configuração com social único e a banheira de casal. A [R10](R10/Abrir.html) preserva a versão anterior. O [memorial de origem](R11/Fontes/Base/Memorial-original.html) está junto da base v9.
 - Mantenha os arquivos atuais na raiz da pasta. Para alterações, confira primeiro a opção C + I. As cenas de alternativa compartilham objetos com o modelo principal. Para editar apenas uma variante, duplique a geometria específica antes de modificá-la.
-- [R19.json](Fontes/R19.json) registra as medidas de estudo. [geometria.json](Fontes/geometria.json) registra as vistas, cenas e trechos. O [script de revisão](Fontes/revisao19.py) reproduz a mudança de R18 para R19 no Blender 5.2. Os componentes paramétricos e os desenhos compartilham algumas medidas. Uma edição manual do arquivo Blender exige atualizar os desenhos e as vistas correspondentes.
-- [plantas.py](Fontes/plantas.py) recompõe PDF, DXF, SVG e o índice das folhas com Python e ReportLab. [guia.py](Fontes/guia.py) lê os desenhos e [modelo.html](Fontes/modelo.html) e gera o memorial e o site. Use os comandos a partir da raiz. O primeiro comando prepara uma árvore separada da R18. O segundo gera uma cópia em Recriacao19, sem substituir o Blender de trabalho. O parâmetro --fotos refaz as perspectivas nessa cópia em equipamento com Metal. Os três últimos comandos atualizam os documentos da raiz.
+- [R20.json](Fontes/R20.json) registra as medidas de estudo. [geometria.json](Fontes/geometria.json) registra as vistas, cenas e trechos. O [script de revisão](Fontes/revisao20.py) reproduz a mudança de R19 para R20 no Blender 5.2. Os componentes paramétricos e os desenhos compartilham algumas medidas. Uma edição manual do arquivo Blender exige atualizar os desenhos e as vistas correspondentes.
+- [plantas.py](Fontes/plantas.py) recompõe PDF, DXF, SVG e o índice das folhas com Python e ReportLab. [guia.py](Fontes/guia.py) lê os desenhos e [modelo.html](Fontes/modelo.html) e gera o memorial e o site. Use os comandos a partir da raiz. O primeiro comando prepara uma árvore separada da R19. O segundo gera uma cópia em Recriacao20, sem substituir o Blender de trabalho. O parâmetro --fotos refaz as perspectivas nessa cópia em equipamento com Metal. Os três últimos comandos atualizam os documentos da raiz.
 
 ~~~
-git worktree add --detach ../referencia-r18 5d2a0b7
-/Applications/Blender.app/Contents/MacOS/Blender -b --factory-startup ../referencia-r18/Casa-Sitio.blend -P Fontes/revisao19.py -- --fotos
+git worktree add --detach ../referencia-r19 baa782d
+/Applications/Blender.app/Contents/MacOS/Blender -b --factory-startup ../referencia-r19/Casa-Sitio.blend -P Fontes/revisao20.py -- --fotos
 # Depois de conferir e incorporar o modelo, as perspectivas e a geometria
-python3 Fontes/calculo19.py
+python3 Fontes/calculo20.py
 python3 Fontes/plantas.py
 python3 Fontes/guia.py
 ~~~

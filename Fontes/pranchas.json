@@ -147,7 +147,7 @@
         "Lazer",
         [
           "Sala de vídeo com tela de 3,77 m e sofá.",
-          "Lavabo e rouparia ao lado da sala.",
+          "Persiana e vedação na prancha 36.",
           "Sofá lateral, porta da rouparia livre."
         ]
       ],
@@ -273,7 +273,7 @@
         "Lazer",
         [
           "Sala de vídeo com tela de 3,77 m e sofá.",
-          "Lavabo e rouparia ao lado da sala.",
+          "Persiana e vedação na prancha 36.",
           "Sofá lateral, porta da rouparia livre."
         ]
       ],
@@ -772,7 +772,7 @@
       [
         "03   /   Controle",
         [
-          "Q3 fixado à parede externa da casa.",
+          "Q3 na técnica e M3 na varanda.",
           "Caminhos elétricos e água separados.",
           "Rever cruzamentos em corte, comando,",
           "proteção e parada local para serviço."
@@ -833,7 +833,7 @@
   ],
   [
     "21-Rua-Norte",
-    "Jardim e bebedouro",
+    "Jardim e acesso de serviço",
     "RUA NORTE    /    DETALHE",
     [
       [
@@ -855,12 +855,12 @@
         ]
       ],
       [
-        "03   /   Cabras",
+        "03   /   Acesso",
         [
-          "Bebedouro removível, fora da cerca.",
-          "Usar água limpa, com troca e lavagem.",
-          "Sem ligação a JC1 ou à chuva armazenada.",
-          "Impedir o acesso dos animais à bacia."
+          "O portão lateral serve à manutenção.",
+          "Manter o entorno livre para inspeção.",
+          "Comando remoto M3 na varanda.",
+          "O painel Q3 fica no subsolo."
         ]
       ],
       [
@@ -869,7 +869,7 @@
           "G e R aguardam destino autorizado.",
           "Proteger contra retorno e travar B3 se",
           "o receptor não estiver disponível.",
-          "Ver painel na fachada, prancha 28."
+          "Ver Q3 e M3 nas folhas 25, 26 e 28."
         ]
       ]
     ]
@@ -889,7 +889,7 @@
         ]
       ],
       [
-        "02   /   Comando no poço",
+        "02   /   Sensores no poço",
         [
           "Liga em −1,13 m e para em −1,47 m.",
           "Avisa nível alto em −0,91 m. A sonda",
@@ -898,12 +898,12 @@
         ]
       ],
       [
-        "03   /   Q3 na parede leste",
+        "03   /   Q3 no subsolo",
         [
-          "Prever comando automático, proteção",
-          "contra operação a seco, falha e retorno.",
-          "Alarme independente e energia auxiliar",
-          "com transferência e autonomia a calcular."
+          "M3 na varanda solicita um ciclo a Q3.",
+          "A chave retorna ao modo automático.",
+          "Bloquear em falta de água, manutenção,",
+          "falha ou destino fechado. Alarme à parte."
         ]
       ],
       [
@@ -1027,7 +1027,7 @@
         [
           "Confirmar ventilação, umidade e alagamento.",
           "Manter quadros fora de áreas inundáveis.",
-          "Definir máquinas e tomadas da oficina.",
+          "Q3 ao lado do QDE, dedicado à B3.",
           "Separar dados do escritório e potência."
         ]
       ],
@@ -1069,7 +1069,7 @@
       [
         "Neste nível",
         [
-          "QDG e QDE no subsolo, folha 25.",
+          "M3 na varanda, sinal ao Q3 no subsolo.",
           "C17 sobe pela lateral da escada.",
           "QFV e inversor na face oeste, em estudo.",
           "Separar trajetos de potência e de água."
@@ -1164,9 +1164,9 @@
         ]
       ],
       [
-        "Emergência na fachada",
+        "B3   /   Automático",
         [
-          "Q3 na parede leste, em roxo. A alimentação",
+          "Q3 no subsolo, M3 na varanda. A energia",
           "de reserva passa por transferência própria.",
           "Ver folhas 21, 22 e 31. Alarme com fonte",
           "independente. Manter o painel acessível."
@@ -1493,6 +1493,49 @@
           "cenário. Confirmar pico, autonomia real,",
           "neutro, PE, DR e anti-ilhamento. Integrar",
           "com FV apenas com aparelhos compatíveis."
+        ]
+      ]
+    ]
+  ],
+  [
+    "36-Cinema",
+    "Cinema   /   Luz e som",
+    "MEZANINO     •     +2,95 m",
+    [
+      [
+        "01   /   Escurecimento",
+        [
+          "P01 cobre o vão da fachada oeste.",
+          "Caixa superior, guias laterais e barra",
+          "inferior limitam frestas de luz. Verificar",
+          "alcance, abertura e acesso para limpeza."
+        ]
+      ],
+      [
+        "02   /   Isolamento",
+        [
+          "P02 separa a sala da galeria. Especificar",
+          "conjunto ensaiado de folha e batente.",
+          "Conferir vedação da esquadria, vidro,",
+          "tomadas, rodapé e passagens no forro."
+        ]
+      ],
+      [
+        "03   /   Som na sala",
+        [
+          "Tapete, sofá e painéis reduzem reflexos.",
+          "Prever bases resilientes nas caixas.",
+          "O grave pode passar pela laje. Verificar",
+          "o quarto de baixo e a suíte master."
+        ]
+      ],
+      [
+        "04   /   Verificação",
+        [
+          "Prever renovação de ar com atenuação.",
+          "Medir ruído de fundo e transmissão em",
+          "obra. O desempenho acústico depende",
+          "do conjunto e ainda não foi medido."
         ]
       ]
     ]
