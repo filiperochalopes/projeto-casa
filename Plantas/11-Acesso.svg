@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="-0.515 -10.515 14.15 11.45" role="img" aria-label="Acesso à caixa superior" stroke-linejoin="round" stroke-linecap="round">
-<path d="M3.5 -7.451 L8.02 -7.451 L8.02 0.15 L3.5 0.15 Z" data-l="n" stroke="#8a9a91" stroke-width="0.008" fill="#f4f0e8" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0.485 -10.515 14.15 11.45" role="img" aria-label="Acesso à caixa superior" stroke-linejoin="round" stroke-linecap="round">
+<path d="M3.5 -7.451 L10.42 -7.451 L10.42 0.15 L3.5 0.15 Z" data-l="n" stroke="#8a9a91" stroke-width="0.008" fill="#f4f0e8" />
 <path d="M4.05 -9.85 L7.6 -9.85 L7.6 -7.59 L4.05 -7.59 Z" data-l="r" stroke="#415356" stroke-width="0.013" fill="#e8dccb" />
 <path d="M3.91 -9.965 L7.74 -9.965 L7.74 -9.85 L3.91 -9.85 Z" data-l="w" stroke="#273433" stroke-width="0.014" fill="#566965" />
 <path d="M6.35 -9.664 L7.38 -9.664 L7.38 -7.59 L6.35 -7.59 Z" data-l="d" stroke="#a66039" stroke-width="0.0115" fill="#fffefa" />
@@ -14,14 +14,17 @@
 <path d="M6.524 -9.411 L7.212 -9.411" data-l="r" stroke="#415356" stroke-width="0.013" fill="none" />
 <path d="M6.524 -9.446 L7.212 -9.446" data-l="r" stroke="#415356" stroke-width="0.013" fill="none" />
 <circle cx="6.51" cy="-8.59" r="0.041" data-l="d" stroke="#a66039" stroke-width="0.0115" fill="none" />
-<path d="M2.34 0.15 L8.37 0.15" data-l="p" stroke="#729071" stroke-width="0.008" fill="none" />
-<path d="M4.605 -7.59 L7.54 -7.59 L7.54 -7.45 L4.605 -7.45 Z" data-l="r" stroke="#415356" stroke-width="0.013" fill="#536859" />
+<path d="M2.34 0.15 L10.48 0.15" data-l="p" stroke="#729071" stroke-width="0.008" fill="none" />
+<path d="M4.605 -7.59 L10.105 -7.59 L10.105 -7.45 L4.605 -7.45 Z" data-l="r" stroke="#415356" stroke-width="0.013" fill="#536859" />
 <path d="M4.63 -8.714 L4.63 -7.59" data-l="w" stroke="#273433" stroke-width="0.014" fill="none" />
 <path d="M5.2 -8.714 L5.2 -7.59" data-l="w" stroke="#273433" stroke-width="0.014" fill="none" />
 <path d="M5.82 -8.714 L5.82 -7.59" data-l="w" stroke="#273433" stroke-width="0.014" fill="none" />
 <path d="M6.54 -8.714 L6.54 -7.59" data-l="w" stroke="#273433" stroke-width="0.014" fill="none" />
 <path d="M7.5 -8.714 L7.5 -7.59" data-l="w" stroke="#273433" stroke-width="0.014" fill="none" />
-<path d="M4.63 -8.714 L7.5 -8.714" data-l="w" stroke="#273433" stroke-width="0.014" fill="none" />
+<path d="M8.37 -8.714 L8.37 -7.59" data-l="w" stroke="#273433" stroke-width="0.014" fill="none" />
+<path d="M9.25 -8.714 L9.25 -7.59" data-l="w" stroke="#273433" stroke-width="0.014" fill="none" />
+<path d="M10.07 -8.714 L10.07 -7.59" data-l="w" stroke="#273433" stroke-width="0.014" fill="none" />
+<path d="M4.63 -8.714 L10.07 -8.714" data-l="w" stroke="#273433" stroke-width="0.014" fill="none" />
 <path d="M4.67 -8.714 L4.67 -7.59" data-l="r" stroke="#415356" stroke-width="0.013" fill="none" />
 <path d="M4.767 -8.714 L4.767 -7.59" data-l="r" stroke="#415356" stroke-width="0.013" fill="none" />
 <path d="M4.864 -8.714 L4.864 -7.59" data-l="r" stroke="#415356" stroke-width="0.013" fill="none" />
@@ -46,6 +49,32 @@
 <path d="M7.289 -8.714 L7.289 -7.59" data-l="r" stroke="#415356" stroke-width="0.013" fill="none" />
 <path d="M7.386 -8.714 L7.386 -7.59" data-l="r" stroke="#415356" stroke-width="0.013" fill="none" />
 <path d="M7.483 -8.714 L7.483 -7.59" data-l="r" stroke="#415356" stroke-width="0.013" fill="none" />
+<path d="M7.58 -8.714 L7.58 -7.59" data-l="r" stroke="#415356" stroke-width="0.013" fill="none" />
+<path d="M7.677 -8.714 L7.677 -7.59" data-l="r" stroke="#415356" stroke-width="0.013" fill="none" />
+<path d="M7.774 -8.714 L7.774 -7.59" data-l="r" stroke="#415356" stroke-width="0.013" fill="none" />
+<path d="M7.871 -8.714 L7.871 -7.59" data-l="r" stroke="#415356" stroke-width="0.013" fill="none" />
+<path d="M7.968 -8.714 L7.968 -7.59" data-l="r" stroke="#415356" stroke-width="0.013" fill="none" />
+<path d="M8.065 -8.714 L8.065 -7.59" data-l="r" stroke="#415356" stroke-width="0.013" fill="none" />
+<path d="M8.162 -8.714 L8.162 -7.59" data-l="r" stroke="#415356" stroke-width="0.013" fill="none" />
+<path d="M8.259 -8.714 L8.259 -7.59" data-l="r" stroke="#415356" stroke-width="0.013" fill="none" />
+<path d="M8.356 -8.714 L8.356 -7.59" data-l="r" stroke="#415356" stroke-width="0.013" fill="none" />
+<path d="M8.453 -8.714 L8.453 -7.59" data-l="r" stroke="#415356" stroke-width="0.013" fill="none" />
+<path d="M8.55 -8.714 L8.55 -7.59" data-l="r" stroke="#415356" stroke-width="0.013" fill="none" />
+<path d="M8.647 -8.714 L8.647 -7.59" data-l="r" stroke="#415356" stroke-width="0.013" fill="none" />
+<path d="M8.744 -8.714 L8.744 -7.59" data-l="r" stroke="#415356" stroke-width="0.013" fill="none" />
+<path d="M8.841 -8.714 L8.841 -7.59" data-l="r" stroke="#415356" stroke-width="0.013" fill="none" />
+<path d="M8.938 -8.714 L8.938 -7.59" data-l="r" stroke="#415356" stroke-width="0.013" fill="none" />
+<path d="M9.035 -8.714 L9.035 -7.59" data-l="r" stroke="#415356" stroke-width="0.013" fill="none" />
+<path d="M9.132 -8.714 L9.132 -7.59" data-l="r" stroke="#415356" stroke-width="0.013" fill="none" />
+<path d="M9.229 -8.714 L9.229 -7.59" data-l="r" stroke="#415356" stroke-width="0.013" fill="none" />
+<path d="M9.326 -8.714 L9.326 -7.59" data-l="r" stroke="#415356" stroke-width="0.013" fill="none" />
+<path d="M9.423 -8.714 L9.423 -7.59" data-l="r" stroke="#415356" stroke-width="0.013" fill="none" />
+<path d="M9.52 -8.714 L9.52 -7.59" data-l="r" stroke="#415356" stroke-width="0.013" fill="none" />
+<path d="M9.617 -8.714 L9.617 -7.59" data-l="r" stroke="#415356" stroke-width="0.013" fill="none" />
+<path d="M9.714 -8.714 L9.714 -7.59" data-l="r" stroke="#415356" stroke-width="0.013" fill="none" />
+<path d="M9.811 -8.714 L9.811 -7.59" data-l="r" stroke="#415356" stroke-width="0.013" fill="none" />
+<path d="M9.908 -8.714 L9.908 -7.59" data-l="r" stroke="#415356" stroke-width="0.013" fill="none" />
+<path d="M10.005 -8.714 L10.005 -7.59" data-l="r" stroke="#415356" stroke-width="0.013" fill="none" />
 <path d="M5.22 -7.59 L5.22 -2.326" data-l="w" stroke="#273433" stroke-width="0.014" fill="none" />
 <path d="M5.22 -2.326 L5.22 0.15" data-l="d" stroke="#a66039" stroke-width="0.0115" fill="none" stroke-dasharray="0.0495 0.0305" />
 <path d="M5.8 -7.59 L5.8 -2.326" data-l="w" stroke="#273433" stroke-width="0.014" fill="none" />
@@ -100,34 +129,22 @@
 <path d="M5.903 -1.251 L6.57 -1.251" data-l="a" stroke="#7a4d37" stroke-width="0.0095" fill="none" />
 <text data-l="a" transform="translate(7.366 -1.251) rotate(0)" y="0.035" paint-order="stroke" stroke="#fffefa" stroke-width="0.0209" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.1045" fill="#7a4d37">Trecho removível</text>
 <text data-l="t" transform="translate(5.81 0.546) rotate(0)" y="0.0409" paint-order="stroke" stroke="#fffefa" stroke-width="0.0244" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.122" fill="#1c3936">ELEVAÇÃO   /   FUNDOS</text>
-<text data-l="t" transform="translate(11.23 -9.68) rotate(0)" y="0.0394" paint-order="stroke" stroke="#fffefa" stroke-width="0.0235" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.1175" fill="#1c3936">PLANTA  /  NÍVEL +7,59</text>
-<path d="M9.537 -7.053 L13.087 -7.053 L13.087 -3.803 L9.537 -3.803 Z" data-l="r" stroke="#415356" stroke-width="0.013" fill="#f4f0e8" />
-<path d="M9.687 -6.903 L12.937 -6.903 L12.937 -3.953 L9.687 -3.953 Z" data-l="base" stroke="#bdb7a7" stroke-width="0.0075" fill="#fffefa" />
-<path d="M10.087 -8.543 L13.027 -8.543 L13.027 -7.053 L10.087 -7.053 Z" data-l="r" stroke="#415356" stroke-width="0.013" fill="#e4f0ed" />
-<path d="M12.811 -6.965 L12.811 -6.036" data-l="d" stroke="#a66039" stroke-width="0.0115" fill="none" />
-<path d="M11.882 -6.965 L11.8855 -6.884 L11.8961 -6.8037 L11.9137 -6.7246 L11.938 -6.6473 L11.969 -6.5724 L12.0065 -6.5005 L12.05 -6.4322 L12.0993 -6.3678 L12.1541 -6.3081 L12.2139 -6.2533 L12.2782 -6.204 L12.3465 -6.1605 L12.4184 -6.123 L12.4933 -6.092 L12.5706 -6.0677 L12.6497 -6.0501 L12.73 -6.0395 L12.811 -6.036" data-l="d" stroke="#a66039" stroke-width="0.0115" fill="none" stroke-dasharray="0.0495 0.0305" />
-<path d="M10.707 -8.803 L11.287 -8.803 L11.287 -8.543 L10.707 -8.543 Z" data-l="w" stroke="#273433" stroke-width="0.014" fill="#e8dccb" />
-<text data-l="t" transform="translate(11.43 -7.868) rotate(0)" y="0.036" paint-order="stroke" stroke="#fffefa" stroke-width="0.0215" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.1075" fill="#1c3936">PATAMAR</text>
-<circle cx="11.307" cy="-5.433" r="0.606" data-l="b" stroke="#286aa5" stroke-width="0.0265" fill="#cae6e9" />
-<text data-l="t" transform="translate(11.307 -5.433) rotate(0)" y="0.0352" paint-order="stroke" stroke="#fffefa" stroke-width="0.021" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.105" fill="#1c3936">1.000 L</text>
-<path d="M10.087 -8.842 L10.087 -9.2715" data-l="c" stroke="#79533e" stroke-width="0.008" fill="none" />
-<path d="M10.0525 -9.1705 L10.1215 -9.2395" data-l="c" stroke="#79533e" stroke-width="0.008" fill="none" />
-<path d="M13.027 -8.842 L13.027 -9.2715" data-l="c" stroke="#79533e" stroke-width="0.008" fill="none" />
-<path d="M12.9925 -9.1705 L13.0615 -9.2395" data-l="c" stroke="#79533e" stroke-width="0.008" fill="none" />
-<path d="M10.044 -9.205 L13.07 -9.205" data-l="c" stroke="#79533e" stroke-width="0.008" fill="none" />
-<text data-l="c" transform="translate(11.557 -9.281) rotate(0)" y="0.0363" paint-order="stroke" stroke="#fffefa" stroke-width="0.0217" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.1085" fill="#79533e">2,94</text>
-<path d="M10.028 -8.543 L9.4735 -8.543" data-l="c" stroke="#79533e" stroke-width="0.008" fill="none" />
-<path d="M9.5745 -8.5775 L9.5055 -8.5085" data-l="c" stroke="#79533e" stroke-width="0.008" fill="none" />
-<path d="M10.028 -7.053 L9.4735 -7.053" data-l="c" stroke="#79533e" stroke-width="0.008" fill="none" />
-<path d="M9.5745 -7.0875 L9.5055 -7.0185" data-l="c" stroke="#79533e" stroke-width="0.008" fill="none" />
-<path d="M9.54 -8.586 L9.54 -7.01" data-l="c" stroke="#79533e" stroke-width="0.008" fill="none" />
-<text data-l="c" transform="translate(9.464 -7.798) rotate(-90)" y="0.0363" paint-order="stroke" stroke="#fffefa" stroke-width="0.0217" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.1085" fill="#79533e">1,49</text>
-<text data-l="t" transform="translate(11.28 -2.738) rotate(0)" y="0.0397" paint-order="stroke" stroke="#fffefa" stroke-width="0.0237" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.1185" fill="#1c3936">BASE DA ESCADA</text>
-<path d="M9.747 -2.273 L12.92 -2.273 L12.92 -1.76 L9.747 -1.76 Z" data-l="n" stroke="#8a9a91" stroke-width="0.008" fill="#f4f0e8" />
-<text data-l="t" transform="translate(11.33 -2.021) rotate(0)" y="0.0338" paint-order="stroke" stroke="#fffefa" stroke-width="0.0202" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.101" fill="#1c3936">GRELHA DO POÇO INGLÊS</text>
-<path d="M10.674 -1.652 L11.979 -1.652 L11.979 0.102 L10.674 0.102 Z" data-l="r" stroke="#415356" stroke-width="0.013" fill="#e4f0ed" />
-<path d="M11.03 -0.94 L11.62 -0.94" data-l="w" stroke="#273433" stroke-width="0.014" fill="none" />
-<circle cx="11.03" cy="-0.94" r="0.065" data-l="w" stroke="#273433" stroke-width="0.014" fill="none" />
-<circle cx="11.62" cy="-0.94" r="0.065" data-l="w" stroke="#273433" stroke-width="0.014" fill="none" />
-<text data-l="a" transform="translate(11.33 0.455) rotate(0)" y="0.0345" paint-order="stroke" stroke="#fffefa" stroke-width="0.0206" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.103" fill="#7a4d37">MÓDULO SOBRE BASE PRÓPRIA</text>
+<path d="M4.605 -8.769 L4.605 -10.2375" data-l="c" stroke="#79533e" stroke-width="0.008" fill="none" />
+<path d="M4.5705 -10.1365 L4.6395 -10.2055" data-l="c" stroke="#79533e" stroke-width="0.008" fill="none" />
+<path d="M10.105 -8.769 L10.105 -10.2375" data-l="c" stroke="#79533e" stroke-width="0.008" fill="none" />
+<path d="M10.0705 -10.1365 L10.1395 -10.2055" data-l="c" stroke="#79533e" stroke-width="0.008" fill="none" />
+<path d="M4.562 -10.171 L10.148 -10.171" data-l="c" stroke="#79533e" stroke-width="0.008" fill="none" />
+<text data-l="c" transform="translate(7.355 -10.247) rotate(0)" y="0.0363" paint-order="stroke" stroke="#fffefa" stroke-width="0.0217" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.1085" fill="#79533e">5,50 m   /   PATAMAR</text>
+<path d="M8.98 -8.66 L9.88 -8.66 L9.88 -7.606 L8.98 -7.606 Z" data-l="po" stroke="#ba581d" stroke-width="0.022" fill="none" />
+<text data-l="po" transform="translate(9.422 -8.098) rotate(0)" y="0.0342" paint-order="stroke" stroke="#fffefa" stroke-width="0.0204" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.102" fill="#ba581d">SAÍDA</text>
+<path d="M10.11 -8.17 L11.46 -8.17" data-l="po" stroke="#ba581d" stroke-width="0.022" fill="none" />
+<text data-l="a" transform="translate(12.414 -8.17) rotate(0)" y="0.04" paint-order="stroke" stroke="#fffefa" stroke-width="0.0239" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.1195" fill="#7a4d37">VER 23</text>
+<text data-l="t" transform="translate(11.63 -4.263) rotate(0)" y="0.0397" paint-order="stroke" stroke="#fffefa" stroke-width="0.0237" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.1185" fill="#1c3936">BASE DA ESCADA</text>
+<path d="M10.047 -3.783 L13.22 -3.783 L13.22 -3.27 L10.047 -3.27 Z" data-l="n" stroke="#8a9a91" stroke-width="0.008" fill="#f4f0e8" />
+<text data-l="t" transform="translate(11.63 -3.531) rotate(0)" y="0.0338" paint-order="stroke" stroke="#fffefa" stroke-width="0.0202" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="0.101" fill="#1c3936">GRELHA DO POÇO INGLÊS</text>
+<path d="M10.974 -3.162 L12.279 -3.162 L12.279 -1.408 L10.974 -1.408 Z" data-l="r" stroke="#415356" stroke-width="0.013" fill="#e4f0ed" />
+<path d="M11.33 -2.45 L11.92 -2.45" data-l="w" stroke="#273433" stroke-width="0.014" fill="none" />
+<circle cx="11.33" cy="-2.45" r="0.065" data-l="w" stroke="#273433" stroke-width="0.014" fill="none" />
+<circle cx="11.92" cy="-2.45" r="0.065" data-l="w" stroke="#273433" stroke-width="0.014" fill="none" />
+<text data-l="a" transform="translate(11.63 -1.06) rotate(0)" y="0.0345" paint-order="stroke" stroke="#fffefa" stroke-width="0.0206" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="0.103" fill="#7a4d37">MÓDULO SOBRE BASE PRÓPRIA</text>
 </svg>

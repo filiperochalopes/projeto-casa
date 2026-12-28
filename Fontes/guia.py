@@ -1,14 +1,14 @@
-"""Recria o índice de desenhos, a navegação e o memorial da pasta R15."""
+"""Recria o índice de desenhos, a navegação e o memorial da pasta R16."""
 from pathlib import Path
 import json,html
 src=Path(__file__).resolve().parent
 base=src.parent
 def get(f):return json.loads((src/(f+'.json')).read_text())
-g=get('geometria');params=get('R15');sheets=get('pranchas')
+g=get('geometria');params=get('R16');sheets=get('pranchas')
 views={'F%02d'%int(n):s.replace(' | ',' · ') for n,s in sorted(g['fotos'].items(),key=lambda row:int(row[0]))}
 views.update({'S'+k:s.replace(' | ',' · ') for k,s in sorted(g['cenas'].items()) if k not in ['01','08']})
 ai={'F07':'Casa','F17':'Banho','F14':'Cinema','F30':'Praca'}
-ai.update({'F40': 'Mezanino', 'F42': 'Closet', 'F45': 'Suite3', 'F17': 'Banho', 'F10': 'Cozinha', 'F48': 'Lago', 'F49': 'Horta', 'F41': 'Escada', 'S15': 'Torre'})
+ai.update({'F40': 'Mezanino', 'F42': 'Closet', 'F45': 'Suite3', 'F17': 'Banho', 'F10': 'Cozinha', 'F48': 'Lago', 'F49': 'Horta', 'F41': 'Escada'})
 for k in views:assert (base/'Perspectivas'/(k+'.jpg')).is_file()
 for n in ai.values():assert (base/'Estudos'/(n+'.png')).is_file()
 def path(n):return 'Perspectivas/'+n+'.jpg'
@@ -16,11 +16,13 @@ def bullet(a):return '\n'.join('- '+i for i in a)
 idx='\n'.join('| '+a[:2]+' | '+b+' | [DXF](CAD/'+a+'.dxf) · [SVG](Plantas/'+a+'.svg) |' for a,b,*_ in sheets)
 md="""# Casa de sítio · Bahia
 
-**R15  /  27 de dezembro de 2026  /  Estudo preliminar**
+**R16  /  28 de dezembro de 2026  /  Estudo preliminar**
 
-Abra [Abrir.html](Abrir.html) na pasta do projeto. A consulta é offline. O arquivo de trabalho é [Casa-Sitio.blend](Casa-Sitio.blend) e o [caderno A3](Plantas.pdf) reúne as 22 folhas. As subpastas R10 e R11 preservam as revisões anteriores.
+Abra [Abrir.html](Abrir.html) na pasta do projeto. A consulta é offline. O arquivo de trabalho é [Casa-Sitio.blend](Casa-Sitio.blend) e o [caderno A3](Plantas.pdf) reúne as 23 folhas. As subpastas R10 e R11 preservam as revisões anteriores.
 
 ## O que mudou
+
+O patamar da [R15](https://github.com/filiperochalopes/projeto-casa/tree/da12282f809f3d3773d77910b5f464adcd0c65e7) terminava em um guarda-corpo. Na R16, passa de **2,94 para 5,50 m de comprimento**, com os mesmos 1,49 m de profundidade. A porta da caixa permanece independente. Um portão de correr dá para uma passarela com três travessas. A proteção contra quedas, os apoios, a retirada de módulos e os recuos do campo solar dependem de projeto executivo.
 
 A [R14](https://github.com/filiperochalopes/projeto-casa/tree/14b252bb65dd456c87cf3b50c7b7745c5d04f419) preserva a versão anterior à bomba. Para localizar o conjunto, abra as folhas 21 e 22 e as cenas 29 e 30 do Blender.
 
@@ -33,7 +35,8 @@ A [R14](https://github.com/filiperochalopes/projeto-casa/tree/14b252bb65dd456c87
 | Jardim | Três ciprestes à direita, clareira circular, área livre para brincar | Situação anterior no arquivo-base v9 |
 | Produção | Tilápias nos fundos, próximas das bananeiras e do galinheiro | Local anterior liberado para o gramado |
 | Água | B1 para água potável, B2 para chuva e B3 para emergência | A v9 só indicava a tampa da cisterna pluvial |
-| Navegação | 53 câmeras fixas e uma de percurso, com 34 trechos | As versões anteriores estão nas pastas de histórico |
+| Cobertura | Patamar ampliado e portão oeste. Ver folhas 05, 11 e 23. | Desembarque fechado na R15 |
+| Navegação | 55 câmeras fixas e uma de percurso, com 34 trechos | As versões anteriores estão nas pastas de histórico |
 
 ## Plantas e orientação
 
@@ -93,7 +96,7 @@ Referências de projeto — [ventilação natural, DOE](https://bsesc.energy.gov
 
 ## Água de chuva e extravasão
 
-- **Modelado na R15** — B2H é uma derivação fechada e tampada da rede pluvial B2 perto da horta. Ver [folha 08](Plantas.pdf#page=8) e [vista dos canteiros](Perspectivas/F49.jpg). B1 e as prumadas de distribuição seguem a lateral da escada. Reservar uma faixa técnica com inspeção e verificar passagens antes de executar a estrutura.
+- **Modelado na R16** — B2H é uma derivação fechada e tampada da rede pluvial B2 perto da horta. Ver [folha 08](Plantas.pdf#page=8) e [vista dos canteiros](Perspectivas/F49.jpg). B1 e as prumadas de distribuição seguem a lateral da escada. Reservar uma faixa técnica com inspeção e verificar passagens antes de executar a estrutura.
 - **Proposta** — na entrada de C1, prever tela de folhas, descarte da primeira água dimensionado para o telhado, retenção de sedimentos e reservatório fechado, com ventilação e extravasor telados. Filtrar antes do gotejamento para proteger os emissores. Analisar e tratar para o uso previsto. Até validar a qualidade, usar água potável nas hortaliças comestíveis. O jardim de chuva e o filtro de sedimentos não desinfetam a água.
 
 ### Quando a cisterna enche
@@ -195,6 +198,33 @@ Na R10 havia uma veneziana voltada para a cobertura, sem via de manutenção rep
 
 Para trabalho em altura, avaliar os meios de acesso prioritários, necessidade de escada vertical, bloqueio, suporte estrutural, proteção contra quedas e resgate com profissional habilitado. Ver [NR-35, Anexo III, itens 4 e 5](https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/normas-regulamentadora/normas-regulamentadoras-vigentes/nr-35-atualizada-2025-1.pdf#page=16).
 
+### Acesso à cobertura · R16
+
+[Ver as quatro vistas no guia](Abrir.html#telhado) · [Planta de cobertura](Plantas.pdf#page=5) · [Elevação sul](Plantas.pdf#page=11) · [Patamar ampliado em 1/25](Plantas.pdf#page=23)
+
+A **escada dos fundos** chega à portinhola do patamar. O primeiro degrau fixo e o bloqueio inferior foram preservados. A posição da porta da torre permite manter as visitas à caixa independentes do acesso à cobertura. A ampliação acrescenta 2,56 m para oeste, cerca de 3,82 m² de piso. O novo retângulo mede 5,50 × 1,49 m e tem cerca de 8,20 m² brutos.
+
+| Posição | O que o desenho prevê | Onde conferir |
+|---|---|---|
+| Chegada | Patamar com piso vazado, guarda-corpo e rodapé. A porta da caixa gira para dentro. | [F54](Perspectivas/F54.jpg) |
+| Extremidade oeste | Portão de correr com trava, recolhido ao lado da torre quando aberto. Soleira no encontro do piso horizontal com o trecho inclinado, em +7,59 m. | [S32](Perspectivas/S32.jpg) |
+| T1 | A faixa longitudinal segue o caimento de 10° ao norte. A primeira travessa fica diante dos três coletores de água quente. | [F55](Perspectivas/F55.jpg) |
+| T2 e T3 | Em T2, o eixo se desloca 12 cm para oeste para contornar a faixa translúcida. T3 passa antes da fileira deitada. A rota termina antes da calha. | [S31](Perspectivas/S31.jpg) |
+
+A largura de **0,90 m** está representada em projeção horizontal. A medida útil precisa ser verificada entre ferragens, guias, proteções e equipamentos. O desenho prevê grelha metálica antiderrapante com apoios independentes da pele da telha. As bordas coloridas são sinalização gráfica. Não representam linhas de vida ou ancoragens certificadas.
+
+**Alcance e troca de módulos.** A proposta aproxima a equipe dos coletores e das fileiras centrais. Não dá acesso manual a toda a superfície. A menor distância horizontal dos módulos FV 01 a 03 até a travessa T1 é 3,03 m. Consulte as distâncias individuais na seção Telhado do guia. O cálculo compara os retângulos projetados de cada módulo e das seis partes do piso, sem avaliar obstáculos ou alcance humano. Para limpeza, avaliar primeiro meios que evitem a subida e seguir o manual dos fabricantes. Para as fileiras distantes, especialmente a primeira ao sul e as extremidades, reservar acesso complementar por plataforma adequada, com área de estabilização e alcance a verificar no terreno. Projetar o içamento separado de módulos e ferramentas. Não transportar placas pela escada nem usar as telhas, placas, coletores ou superfícies translúcidas como piso.
+
+**Antes de executar**
+
+- Um responsável habilitado deve comparar os meios de acesso e verificar a estrutura, ações de vento, cargas concentradas, consoles, inclinação e aderência do piso, compatibilidade dos metais, drenagem e impermeabilização. As peças de apoio mostram a intenção espacial.
+- Projetar a proteção contínua desde a subida, antes da abertura do portão, nos cruzamentos, nos extremos e junto a superfícies frágeis. Priorizar proteção coletiva. Definir ancoragens, restrição de acesso, análise de risco, suspensão por condições climáticas e resgate. O guarda-corpo do patamar não foi dimensionado para ancoragem. A passarela está **sem proteção lateral executiva**.
+- Compatibilizar a instalação elétrica fotovoltaica e a hidráulica solar com a rota. A operação e a manutenção dependem de procedimentos específicos de segurança elétrica e térmica, equipe habilitada e orientações dos fabricantes.
+- A distribuição em planta conserva 46 módulos em pé e 5 deitados, de 600 Wp cada, totalizando 30,6 kWp de placa. Há pontos a apenas 8,5 cm do limite teórico da cobertura. Afastamentos úteis dos rufos são ainda menores. Rever fixações, bordas, faixas de segurança, exigências locais, drenagem, incidência de sombras da torre e do guarda-corpo, corredores de emergência e acesso para substituição. Se necessário, reduzir o número de módulos. A produção e os recuos ainda não foram validados.
+
+Referências para o projeto profissional · [NR-35, trabalho em altura](https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/normas-regulamentadora/normas-regulamentadoras-vigentes/nr-35-atualizada-2025.pdf) e [alteração do Anexo III, Portaria MTE 1.259/2026](https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/inspecao-do-trabalho/seguranca-e-saude-no-trabalho/sst-portarias/2026-1/portaria-mte-no-1-259-alteracao-do-anexo-iii-da-nr-35.pdf/view). Conferir o texto vigente na data de execução. Este estudo não libera o acesso nem substitui os projetos executivos.
+
+
 ## Esgoto e tratamento proposto
 
 A [cena 18](Perspectivas/S18.jpg) mostra a rede sem o terreno. Compare [19 · C + I](Perspectivas/S19.jpg), [23 · A + D](Perspectivas/S23.jpg) e [26 · B + I](Perspectivas/S26.jpg). O ramal do antigo Social 2 acompanha a posição do vaso junto à parede do salão na opção C. As coleções HS ficam excluídas das vistas arquitetônicas. No Outliner da cena técnica, expanda HS para isolar o setor. Ver [redes.json](Fontes/redes.json) e folhas 09, 12, 13 e 16. A letra F no JSON identifica os ramais do térreo C. O código C da rede identifica a cozinha e a lavanderia.
@@ -231,6 +261,8 @@ A cena 01 abre no quadro 45, na entrada do banho privativo da suíte 3. A cena 0
 
 ### Catálogo de imagens
 
+As vistas F54, F55, S31 e S32 mostram o acesso técnico. A antiga interpretação da torre com IA foi retirada da galeria ativa. Prefira os originais para verificar a cobertura.
+
 Os códigos F indicam o quadro da cena 01. Os códigos S indicam a cena correspondente. As imagens no diretório Estudos são interpretações fotográficas feitas com IA a partir de renders da casa, incluindo estudos reaproveitados da fachada, praça e cinema. Podem mudar folhagem, texturas, esquadrias e detalhes. Use CAD e Blender para medidas.
 
 | Código | Vista | Imagem |
@@ -244,18 +276,18 @@ Os códigos F indicam o quadro da cena 01. Os códigos S indicam a cena correspo
 
 - [R11](R11/Abrir-R11.html) conserva a configuração com social único e a banheira de casal. A [R10](R10/Abrir.html) preserva a versão anterior. O [memorial de origem](R11/Fontes/Base/Memorial-original.html) está junto da base v9.
 - Mantenha os arquivos atuais na raiz da pasta. Para alterações, confira primeiro a opção C + I. As cenas de alternativa compartilham objetos com o modelo principal. Para editar apenas uma variante, duplique a geometria específica antes de modificá-la.
-- [R15.json](Fontes/R15.json) registra as medidas de estudo. [geometria.json](Fontes/geometria.json) registra as vistas, cenas e trechos. O [script de revisão](Fontes/revisao15.py) reproduz a mudança de R14 para R15 no Blender 5.2.5. Os componentes paramétricos e os desenhos compartilham algumas medidas. Uma edição manual do arquivo Blender exige atualizar os desenhos e as vistas correspondentes.
-- [plantas.py](Fontes/plantas.py) recompõe PDF, DXF, SVG e o índice das folhas com Python e ReportLab. [guia.py](Fontes/guia.py) lê os desenhos e [modelo.html](Fontes/modelo.html) e gera o memorial e o site. Use os comandos a partir da raiz. O primeiro comando prepara uma árvore separada da R14. O segundo gera uma cópia em Recriacao15, sem substituir o Blender de trabalho. O parâmetro --fotos refaz as perspectivas nessa cópia em equipamento com Metal. Os outros dois comandos atualizam os documentos da raiz.
+- [R16.json](Fontes/R16.json) registra as medidas de estudo. [geometria.json](Fontes/geometria.json) registra as vistas, cenas e trechos. O [script de revisão](Fontes/revisao16.py) reproduz a mudança de R15 para R16 no Blender 5.2. Os componentes paramétricos e os desenhos compartilham algumas medidas. Uma edição manual do arquivo Blender exige atualizar os desenhos e as vistas correspondentes.
+- [plantas.py](Fontes/plantas.py) recompõe PDF, DXF, SVG e o índice das folhas com Python e ReportLab. [guia.py](Fontes/guia.py) lê os desenhos e [modelo.html](Fontes/modelo.html) e gera o memorial e o site. Use os comandos a partir da raiz. O primeiro comando prepara uma árvore separada da R15. O segundo gera uma cópia em Recriacao16, sem substituir o Blender de trabalho. O parâmetro --fotos refaz as perspectivas nessa cópia em equipamento com Metal. Os outros dois comandos atualizam os documentos da raiz.
 
 ~~~
-git worktree add --detach ../referencia-r14 14b252b
-/Applications/Blender.app/Contents/MacOS/Blender -b --factory-startup ../referencia-r14/Casa-Sitio.blend -P Fontes/revisao15.py -- --fotos
+git worktree add --detach ../referencia-r15 da12282
+/Applications/Blender.app/Contents/MacOS/Blender -b --factory-startup ../referencia-r15/Casa-Sitio.blend -P Fontes/revisao16.py -- --fotos
 # Depois de conferir e incorporar o modelo, as perspectivas e a geometria
 python3 Fontes/plantas.py
 python3 Fontes/guia.py
 ~~~
 """
 (base/'Projeto.md').write_text(md)
-payload={'views':views,'tour':g['passeio'],'ai':ai,'sheets':sheets,'pl':[(base/'Plantas'/(x[0]+'.svg')).read_text() for x in sheets],'dxf':[(base/'CAD'/(x[0]+'.dxf')).read_text() for x in sheets]}
+payload={'cobertura':params['acesso'],'views':views,'tour':g['passeio'],'ai':ai,'sheets':sheets,'pl':[(base/'Plantas'/(x[0]+'.svg')).read_text() for x in sheets],'dxf':[(base/'CAD'/(x[0]+'.dxf')).read_text() for x in sheets]}
 (base/'Abrir.html').write_text((src/'modelo.html').read_text().replace('/*PROJETO*/',json.dumps(payload,ensure_ascii=False).replace('</','<\\/')))
 

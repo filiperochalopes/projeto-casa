@@ -166,35 +166,43 @@
     "10°     •     CAIMENTO AO NORTE",
     [
       [
-        "Energia",
+        "01   /   Chegada pelo sul",
         [
-          "51 módulos de 600 Wp representados em azul.",
-          "Potência nominal de 30,6 kWp no estudo.",
-          "A produção efetiva ainda não foi estimada."
+          "Escada externa e patamar em +7,59 m.",
+          "Portão de correr na extremidade oeste.",
+          "A porta da torre continua independente.",
+          "Ver os detalhes nas folhas 11 e 23."
         ]
       ],
       [
-        "Água quente",
+        "02   /   Faixas em verde",
         [
-          "Três coletores solares em ocre.",
-          "Na torre, caixa de água fria de 1.000 L",
-          "e boiler de 500 L em nível inferior."
+          "Piso vazado de 0,90 m nominal em planta.",
+          "T1 atende à frente dos coletores térmicos.",
+          "T2 desvia das superfícies translúcidas.",
+          "T3 precede a última fila deitada.",
+          "O acesso termina antes da calha norte."
         ]
       ],
       [
-        "Captação pluvial",
+        "03   /   Conjunto solar",
         [
-          "Calha no bordo norte junto à varanda.",
-          "O memorial usa 210 m² de área de captação.",
-          "Confirmar a superfície efetivamente ligada",
-          "aos condutores antes de dimensionar."
+          "Em azul, 46 módulos em pé e 5 deitados.",
+          "51 × 600 Wp = 30,6 kWp nominais.",
+          "Três coletores de água quente em ocre.",
+          "Validar vento, sombras e recuos de borda.",
+          "A quantidade final pode mudar.",
+          "FV 01 a 03 ficam a 3,03 m de T1 em planta."
         ]
       ],
       [
-        "Luz natural",
+        "04   /   Segurança em estudo",
         [
-          "Em verde, as faixas translúcidas e as",
-          "claraboias da suíte, conforme o modelo 3D."
+          "Sem pisar nas telhas, placas ou claraboias.",
+          "Prever proteção contra quedas, inclusive",
+          "nas pontas, e apoios na estrutura da casa.",
+          "Prever acesso complementar aos módulos",
+          "fora de alcance. Ver memorial e cena 31."
         ]
       ]
     ]
@@ -426,7 +434,7 @@
           "O trecho ocre representa o módulo removível.",
           "O encaixe e a base ficam fora da grelha.",
           "O patamar tem guarda-corpo e portinhola.",
-          "A porta abre para o interior da torre."
+          "Porta para dentro e portão para o telhado."
         ]
       ],
       [
@@ -904,6 +912,51 @@
           "perdas, desnível e nível do receptor.",
           "Intertravar o bombeamento sem destino",
           "livre. B3 não elimina o risco de inundação."
+        ]
+      ]
+    ]
+  ],
+  [
+    "23-Passarela",
+    "Patamar e telhado",
+    "PLANTA     /     SAÍDA OESTE",
+    [
+      [
+        "01   /   Chegada",
+        [
+          "A escada técnica permanece no eixo original.",
+          "Portinhola na frente do patamar e guarda-corpo",
+          "nos lados expostos. A posição dos consoles",
+          "é indicativa. Ver elevação na folha 11."
+        ]
+      ],
+      [
+        "02   /   Torre",
+        [
+          "A porta abre para dentro. A extensão lateral",
+          "separa a circulação do acesso à caixa.",
+          "Cota do patamar em relação ao térreo.",
+          "Desnível até o terreno de 7,74 m."
+        ]
+      ],
+      [
+        "03   /   Cobertura",
+        [
+          "Portão de correr com trava. A linha tracejada",
+          "indica o recolhimento ao lado da torre.",
+          "Transição sem degrau no estudo. Confirmar",
+          "vão livre, soleira, drenagem e arremates.",
+          "Não usar o guarda-corpo como ancoragem."
+        ]
+      ],
+      [
+        "04   /   Antes de executar",
+        [
+          "Projetar apoios, proteção coletiva e resgate.",
+          "Prever proteção contínua desde a subida,",
+          "incluindo transição, laterais e fins de curso.",
+          "Planejar o içamento de peças separadamente.",
+          "Ver cenas 31, 32 e vistas F54 e F55."
         ]
       ]
     ]

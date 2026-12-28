@@ -1,4 +1,4 @@
-"""R15. Gera DXF ASCII R12 em mm, SVG e caderno A3 a partir da mesma geometria."""
+"""R16. Gera DXF ASCII R12 em mm, SVG e caderno A3 a partir da mesma geometria."""
 import math,json,html,unicodedata
 from pathlib import Path
 from math import pi,sin,cos
@@ -8,7 +8,7 @@ from reportlab.lib.units import mm
 D=Path(__file__).resolve().parent
 root=D.parent
 G=json.loads((D/'geometria.json').read_text())
-P=json.loads((D/'R15.json').read_text())
+P=json.loads((D/'R16.json').read_text())
 A=P['agua']
 # camada, cor (SVG e PDF), espessura no papel, cor ACI
 style={
@@ -19,12 +19,13 @@ style={
 style.update({'ex':('M-EXAUSTAO','65528c',.31,6),'hn':('H-ESGOTO','ab4724',.54,30),'hg':('H-CINZAS','00777a',.46,4),'hv':('H-VENT','80598e',.32,6),'hs':('H-ESPERA','c48326',.36,2)})
 style.update({'ov':('H-EXTRAVASOR','057e81',.50,4),'so':('H-EMERGENCIA','b8592e',.46,30),'jc':('L-JARDIM-CHUVA','557838',.34,3)})
 style.update({'rm':('H-RECALQUE-B3','68419a',.52,190),'qa':('E-ALARME','bc5036',.32,10)})
+style.update({'pt':('A-PASSARELA','127363',.31,3),'po':('A-PORTAO','ba581d',.44,30)})
 white='fffefa';warm='f4f0e8'; wet='e4f0ed';garden='eef3e7';wood='e8dccb';water='cae6e9'
 def fmt(n):return ('%.2f'%n).replace('.',',')
 def safe(s):return unicodedata.normalize('NFKD',str(s).replace('×','x').replace('Ø','D').replace('→','>').replace('−','-').replace('•','-').replace('°',' graus')).encode('ascii','ignore').decode()
 def lim(n):return str(round(n,4))
 book=canvas.Canvas(str(root/'Plantas.pdf'),pagesize=(420*mm,297*mm))
-book.setTitle('Casa de sítio  /  Caderno de plantas  R15');book.setAuthor('Casa de sítio • Estudos de arquitetura')
+book.setTitle('Casa de sítio  /  Caderno de plantas  R16');book.setAuthor('Casa de sítio • Estudos de arquitetura')
 def ink(c):return HexColor('#'+c)
 def txt(x,y,msg,size=9,c='253b38',font='Helvetica',align='left'):
     book.setFont(font,size);book.setFillColor(ink(c))
@@ -96,8 +97,9 @@ class Sheet:
         start=v
  def write(s,notes):
     k=s.k;vx,vy,w,h=s.vb
-    head=[0,'SECTION',2,'HEADER',9,'$ACADVER',1,'AC1009',9,'$EXTMIN',10,vx*1000,20,-(vy+h)*1000,30,0,9,'$EXTMAX',10,(vx+w)*1000,20,-vy*1000,30,0,9,'$LUNITS',70,2,9,'$LUPREC',70,0,0,'ENDSEC',0,'SECTION',2,'TABLES',0,'TABLE',2,'LTYPE',70,1,0,'LTYPE',2,'CONTINUOUS',70,0,3,'Solid line',72,65,73,0,40,0.0,0,'ENDTAB',0,'TABLE',2,'LAYER',70,len(style)+1]
-    for name,_,__,c in [('0','',0,7),*style.values()]:head.extend([0,'LAYER',2,name,70,0,62,c,6,'CONTINUOUS'])
+    camadas={l:v for l,v in style.items() if l not in ('pt','po') or v[0] in s.dx}
+    head=[0,'SECTION',2,'HEADER',9,'$ACADVER',1,'AC1009',9,'$EXTMIN',10,vx*1000,20,-(vy+h)*1000,30,0,9,'$EXTMAX',10,(vx+w)*1000,20,-vy*1000,30,0,9,'$LUNITS',70,2,9,'$LUPREC',70,0,0,'ENDSEC',0,'SECTION',2,'TABLES',0,'TABLE',2,'LTYPE',70,1,0,'LTYPE',2,'CONTINUOUS',70,0,3,'Solid line',72,65,73,0,40,0.0,0,'ENDTAB',0,'TABLE',2,'LAYER',70,len(camadas)+1]
+    for name,_,__,c in [('0','',0,7),*camadas.values()]:head.extend([0,'LAYER',2,name,70,0,62,c,6,'CONTINUOUS'])
     head.extend([0,'ENDTAB',0,'TABLE',2,'STYLE',70,1,0,'STYLE',2,'STANDARD',70,0,40,0,41,1,50,0,71,0,42,2.5,3,'txt',4,'',0,'ENDTAB',0,'ENDSEC',0,'SECTION',2,'BLOCKS',0,'ENDSEC',0,'SECTION',2,'ENTITIES'])
     def emit(x):return lim(x) if type(x)==float else str(x)
     dx=head+s.dx+[0,'ENDSEC',0,'EOF']
@@ -105,7 +107,7 @@ class Sheet:
     svg=['<svg xmlns="http://www.w3.org/2000/svg" viewBox="%s" role="img" aria-label="%s" stroke-linejoin="round" stroke-linecap="round">'%(' '.join(map(lim,s.vb)),s.name)]
     panel(0,0,420,297,white);panel(308,0,112,297,'f4f4ed')
     txt(14,13,'C A S A    D E    S Í T I O      /      B A H I A',9,'455e51','Helvetica-Bold')
-    txt(296,13,'ESTUDO PRELIMINAR      /      R15',8,'697a71','Helvetica-Bold','right')
+    txt(296,13,'ESTUDO PRELIMINAR      /      R16',8,'697a71','Helvetica-Bold','right')
     txt(14,29,s.name,26,'193f37','Times-Roman')
     txt(296,28,s.sub,10,'a45733','Helvetica-Bold','right');rule(14,35,296,35)
     book.saveState();book.translate(14*mm,(297-38)*mm);book.scale(k*mm,-k*mm);book.translate(-vx,-vy)
@@ -149,7 +151,7 @@ class Sheet:
      txt(295,281,'N',10,'204436','Helvetica-Bold','right')
      for x,y in [(289,275),(287.5,280.2),(290.5,280.2)]:rule(x,y,289,283.3,'224739',.44)
     txt(319,18,'ARQ   /   '+s.code[:2],12,'a45733','Helvetica-Bold')
-    txt(407,18,'27  DEZ  2026',8,'526457','Helvetica-Bold','right');rule(319,25,407,25)
+    txt(407,18,'28  DEZ  2026',8,'526457','Helvetica-Bold','right');rule(319,25,407,25)
     y=40
     for title,lines in notes:
         txt(319,y,title,13,'224338','Helvetica-Bold');y+=8
@@ -377,24 +379,34 @@ def basement():
  s.dim(5.60,11.70,18.67,19.48)
  s.write([('Chegada',['Rampa de 6,10 × 15,00 m.','Acesso frontal à garagem no subsolo.','Prateleiras abertas em alvenaria à esquerda.']),('Área de trabalho',['Escritório com visor para o lago.','Vão do visor de 3,60 × 1,40 m.','Oficina com bancada e depósito ao fundo.']),('Infraestrutura',['Arrimos laterais de 0,30 m no estudo.','Reservas enterradas fora da casa.','Ver a implantação hidráulica na ARQ 08.']),('Pontos de revisão',['Compatibilizar arrimo, visor, drenagem,','ventilação e impermeabilização.','A planta não dimensiona esses sistemas.'])])
 def roof():
- s=Sheet('05-Cobertura','Cobertura','10°     •     CAIMENTO AO NORTE',125,(4.281,9.00))
+ s=Sheet('05-Cobertura','Cobertura','10°     •     CAIMENTO AO NORTE',110,(4.281,8.60))
  s.box(-4.04,-.15,-1.15,10.39,'r',warm);s.box(-.65,12.35,-.76,19.50,'r','f5f6f4')
  for j in range(32):s.line(-.45+.4*j,-.76,-.45+.4*j,19.5,'base')
  for j in range(24):s.line(-4.04,-.87+.48*j,-.65,-.87+.48*j,'base')
+ A=P['acesso']
  for n,x,y,a,b,c,d in G['elementos']:
     if n.startswith('FV •'):
-        s.box(a,b,c,d,'fv','d6e2e7');s.line(x,c,x,d,'fv');s.line(a,y,b,y,'fv')
+        a,b,c,d=A['modulos'][int(n.split('•')[1].split()[0])-1];x=(a+b)/2;y=(c+d)/2
+        s.box(a,b,c,d,'fv','d6e2e7');s.line(x,c,x,d,'fv');s.line(a,y,b,y,'fv');s.text(x,y,n.split('•')[1].split()[0],.186,'fv')
     elif n.startswith('Coletor'):s.box(a,b,c,d,'h','f1e0c3')
     elif n.startswith(('Faixa','Claraboia')):s.box(a,b,c,d,'v',water);s.line(a,c,b,d,'v')
  s.box(3.91,7.74,-.89,2.64,'w',wood);s.text(5.82,.61,'TORRE');s.text(5.82,1.05,'1.000 L  +  boiler',.197,'a')
- s.box(4.605,7.54,-2.24,-.75,'r',wet);s.box(5.18,5.84,-2.53,-2.24,'d',wood)
- s.line(6.38,-.756,7.35,-.756,'d');s.line(7.57,-1.51,8.82,-1.51,'a');s.text(10.67,-1.51,'ACESSO  /  11',.222,'a')
+ s.box(*A['patamar'],'pt','bcddd0');s.box(5.18,5.84,-2.53,-2.24,'d',wood)
+ s.line(6.38,-.756,7.35,-.756,'d');s.line(10.12,-1.51,11.12,-1.51,'a');s.text(12.69,-1.51,'VER 11 E 23',.222,'a')
+ for i,(x,X,y,Y) in enumerate(A['passarelas']):
+    s.box(x,X,y,Y,'pt','b5ded0')
+    if i%2:
+        s.text(5.85,(y+Y)/2,'T%d   /   0,90 m'%((i+1)//2),.231,'t',False)
+        for xx in [x+.09,X-.17]:s.box(xx,xx+.08,y+.05,Y-.05,'po','c8662f')
+    else:
+        for yy in (y+.5,Y-.5):s.path([((x+X)/2-.17,yy-.15),((x+X)/2,yy+.09),((x+X)/2+.17,yy-.15)],'pt')
+ s.line(8.98,-.75,9.88,-.75,'po');s.text(7.36,-1.49,'PATAMAR',.234,'t',False)
  s.box(-.66,12.36,19.51,19.7,'h','f1e0c3')
  s.text(-2.41,4.63,'GOURMET',.241,ang=90);s.text(5.85,20.07,'CALHA NORTE',.216,'a')
  for x in (-.115,11.91):s.circ(x,19.26,.095,'h')
  s.dim(-.65,12.35,-1.15,-3.22);s.dim(-4.04,-.65,-1.15,-3.22);s.dim(-.76,19.50,12.35,13.43,True)
  s.line(14.51,4.06,14.51,13.28,'d');s.path([(14.29,12.83),(14.51,13.28),(14.73,12.83)],'d');s.text(14.976,8.575,'10°  /  NORTE',.255,'a',ang=90)
- s.write([('Energia',['51 módulos de 600 Wp representados em azul.','Potência nominal de 30,6 kWp no estudo.','A produção efetiva ainda não foi estimada.']),('Água quente',['Três coletores solares em ocre.','Na torre, caixa de água fria de 1.000 L','e boiler de 500 L em nível inferior.']),('Captação pluvial',['Calha no bordo norte junto à varanda.','O memorial usa 210 m² de área de captação.','Confirmar a superfície efetivamente ligada','aos condutores antes de dimensionar.']),('Luz natural',['Em verde, as faixas translúcidas e as','claraboias da suíte, conforme o modelo 3D.'])])
+ s.write([('01   /   Chegada pelo sul',['Escada externa e patamar em +7,59 m.','Portão de correr na extremidade oeste.','A porta da torre continua independente.','Ver os detalhes nas folhas 11 e 23.']),('02   /   Faixas em verde',['Piso vazado de 0,90 m nominal em planta.','T1 atende à frente dos coletores térmicos.','T2 desvia das superfícies translúcidas.','T3 precede a última fila deitada.','O acesso termina antes da calha norte.']),('03   /   Conjunto solar',['Em azul, 46 módulos em pé e 5 deitados.','51 × 600 Wp = 30,6 kWp nominais.','Três coletores de água quente em ocre.','Validar vento, sombras e recuos de borda.','A quantidade final pode mudar.','FV 01 a 03 ficam a 3,03 m de T1 em planta.']),('04   /   Segurança em estudo',['Sem pisar nas telhas, placas ou claraboias.','Prever proteção contra quedas, inclusive','nas pontas, e apoios na estrutura da casa.','Prever acesso complementar aos módulos','fora de alcance. Ver memorial e cena 31.'])])
 
 
 def site(waterplan=False):
@@ -543,15 +555,15 @@ def corte11():
  s.write([('Forma proposta',['Bacia externa de 8,00 × 2,40 m.','O leito tem 1,50 m abaixo do terreno.','A base chega à cota −1,784 m.','A seção representa o eixo da galeria.']),('Camadas do modelo',['0,40 m de solo com bananeiras.','0,30 m de areia sobre 0,30 m de brita.','0,50 m de recepção com galeria em arco.','Espessuras ilustrativas.']),('Entrada',['Somente esgoto dos vasos sanitários.','O ramal N05 vem da CI 05.','A câmara fica sob o material filtrante.','Ver cenas 17 e 22 no Blender.']),('Estudo preliminar',['Validar população, clima, solo, estanqueidade,','inspeção e solução para sobrecarga.','Conferir o local antes de definir a tecnologia.'])])
 
 def acesso11():
- s=Sheet('11-Acesso','Acesso à caixa superior','FUNDOS    /    TORRE TÉCNICA',50,(6.56,-4.79))
- s.box(3.5,8.02,-7.451,.15,'n',warm);s.box(4.05,7.60,-9.85,-7.59,'r',wood)
+ s=Sheet('11-Acesso','Acesso à caixa superior','FUNDOS    /    TORRE TÉCNICA',50,(7.56,-4.79))
+ s.box(3.5,10.42,-7.451,.15,'n',warm);s.box(4.05,7.60,-9.85,-7.59,'r',wood)
  s.box(3.91,7.74,-9.965,-9.85,'w','566965');s.box(6.35,7.38,-9.664,-7.59,'d',white)
  for i in range(10):s.line(6.524,-9.131-i*.035,7.212,-9.131-i*.035,'r')
- s.circ(6.51,-8.59,.041,'d');s.line(2.34,.15,8.37,.15,'p')
- s.box(4.605,7.54,-7.59,-7.45,'r','536859')
- for x in [4.63,5.2,5.82,6.54,7.5]:s.line(x,-8.714,x,-7.59,'w')
- s.line(4.63,-8.714,7.5,-8.714,'w')
- for j in range(30):
+ s.circ(6.51,-8.59,.041,'d');s.line(2.34,.15,10.48,.15,'p')
+ s.box(4.605,10.105,-7.59,-7.45,'r','536859')
+ for x in [4.63,5.2,5.82,6.54,7.5,8.37,9.25,10.07]:s.line(x,-8.714,x,-7.59,'w')
+ s.line(4.63,-8.714,10.07,-8.714,'w')
+ for j in range(56):
     x=4.67+j*.097
     if x<5.195 or x>5.82:s.line(x,-8.714,x,-7.59,'r')
  for x in [5.22,5.80]:
@@ -563,20 +575,16 @@ def acesso11():
  for z,t in [(-7.15,'Piso a +7,59'),(-5.74,'Escada fixa'),(-3.17,'Painel com chave'),(-1.251,'Trecho removível')]:
     s.line(5.903,z,6.57,z,'a');s.text(7.366,z,t,.209,'a')
  s.text(5.81,.546,'ELEVAÇÃO   /   FUNDOS',.244)
- x=5.487;y=-6.303
- s.text(11.23,-9.68,'PLANTA  /  NÍVEL +7,59',.235)
- s.box(4.05+x,7.6+x,-.75+y,2.5+y,'r',warm);s.box(4.2+x,7.45+x,-.6+y,2.35+y,'base',white)
- s.box(4.6+x,7.54+x,-2.24+y,-.75+y,'r',wet)
- s.line(7.324+x,y-.662,7.324+x,y+.267,'d');s.path([(7.324+x-.929*cos(i*pi/36),y-.662+.929*sin(i*pi/36)) for i in range(19)],'d',dash=True)
- s.box(5.22+x,5.8+x,y-2.5,y-2.24,'w',wood);s.text(11.43,y-1.565,'PATAMAR',.215)
- s.circ(5.82+x,y+.87,.606,'b',water);s.text(5.82+x,y+.87,'1.000 L',.21)
- s.dim(4.6+x,7.54+x,y-2.50,y-2.902);s.dim(-2.24+y,-.75+y,4.58+x,9.54,True)
- s.text(11.28,-2.738,'BASE DA ESCADA',.237)
- s.box(9.747,12.92,-2.273,-1.76,'n',warm);s.text(11.33,-2.021,'GRELHA DO POÇO INGLÊS',.202)
- s.box(10.674,11.979,-1.652,.102,'r',wet);s.line(11.03,-.94,11.62,-.94,'w')
- for a in [11.03,11.62]:s.circ(a,-.94,.065,'w')
- s.text(11.33,.455,'MÓDULO SOBRE BASE PRÓPRIA',.206,'a')
- s.write([('Uso normal',['Primeiro degrau fixo a 2,52 m do terreno.','Painel liso com chave na parte baixa.','O trecho inferior fica guardado.','Ver cenas 15 e 16.']),('Acesso de serviço',['O trecho ocre representa o módulo removível.','O encaixe e a base ficam fora da grelha.','O patamar tem guarda-corpo e portinhola.','A porta abre para o interior da torre.']),('Torre',['O patamar fica 7,74 m acima do terreno.','Caixa de 1.000 L sobre boiler de 500 L.','Examinar as cenas 20 e 21 em corte.']),('Revisão obrigatória',['Comparar meios de acesso, fixação, resgate,','espaço de manutenção e proteção de queda.','Estudar como retirar a tampa e o reservatório.','A proposta ainda requer projeto técnico.'])])
+ s.dim(4.605,10.105,-8.73,-10.171,lab='5,50 m   /   PATAMAR')
+ s.box(8.98,9.88,-8.66,-7.606,'po',None)
+ s.text(9.422,-8.098,'SAÍDA',.204,'po')
+ s.line(10.11,-8.17,11.46,-8.17,'po');s.text(12.414,-8.17,'VER 23',.239,'a')
+ s.text(11.63,-4.263,'BASE DA ESCADA',.237)
+ s.box(10.047,13.22,-3.783,-3.27,'n',warm);s.text(11.63,-3.531,'GRELHA DO POÇO INGLÊS',.202)
+ s.box(10.974,12.279,-3.162,-1.408,'r',wet);s.line(11.33,-2.45,11.92,-2.45,'w')
+ for x in [11.33,11.92]:s.circ(x,-2.45,.065,'w')
+ s.text(11.63,-1.06,'MÓDULO SOBRE BASE PRÓPRIA',.206,'a')
+ s.write([('Uso normal',['Primeiro degrau fixo a 2,52 m do terreno.','Painel liso com chave na parte baixa.','O trecho inferior fica guardado.','Ver cenas 15 e 16.']),('Acesso de serviço',['O trecho ocre representa o módulo removível.','O encaixe e a base ficam fora da grelha.','O patamar tem guarda-corpo e portinhola.','Porta para dentro e portão para o telhado.']),('Torre',['O patamar fica 7,74 m acima do terreno.','Caixa de 1.000 L sobre boiler de 500 L.','Examinar as cenas 20 e 21 em corte.']),('Revisão obrigatória',['Comparar meios de acesso, fixação, resgate,','espaço de manutenção e proteção de queda.','Estudar como retirar a tampa e o reservatório.','A proposta ainda requer projeto técnico.'])])
 def interno11(alt):
  single=alt==2;alt=alt==1;lab='B + I' if single else 'A + D' if alt else 'C + I'
  s=Sheet('16-Ramais-BI' if single else '13-Ramais-AD' if alt else '12-Ramais-CI','Ramais da casa','SOBREPOSIÇÃO DE PAVIMENTOS    /    '+lab,100,(5.17,7.817))
@@ -835,8 +843,51 @@ def bomba():
  t(0,2.61,'Cotas relativas ao térreo    •    Tubos rebatidos no corte    •    Bomba e níveis para estudo',.212,'a')
  s.write([('01   /   Água alta',['S1 recebe primeiro, na cota −0,66 m.','S2 recebe a partir de −0,61 m e desvia','água para o poço PB3 fora do jardim.','As admissões são separadas.']),('02   /   Comando no poço',['Liga em −1,13 m e para em −1,47 m.','Avisa nível alto em −0,91 m. A sonda','do jardim alerta à parte em −0,55 m.','Rever níveis, ciclos e submergência.']),('03   /   Painel Q3',['Prever comando automático, proteção','contra operação a seco, falha e retorno.','Alarme independente e energia auxiliar','com transferência e autonomia a calcular.']),('04   /   Limites da proposta',['Dimensionar pela chuva local, vazão,','perdas, desnível e nível do receptor.','Intertravar o bombeamento sem destino','livre. B3 não elimina o risco de inundação.'])])
 
+def patamar():
+ s=Sheet('23-Passarela','Patamar e telhado','PLANTA     /     SAÍDA OESTE',25,(7.34,-.41))
+ a=P['acesso'];x,X,y,Y=a['patamar'];g,G,_=a['portao']
+ s.box(3.965,10.615,-.75,2.005,'n','f4f5f0')
+ for i in range(32):s.line(4.1+.2*i,-.75,4.1+.2*i,2.005,'base')
+ for xx,XX,yy,YY in a['modulos'][3:5]:
+    e=min(XX,10.615);s.box(xx,e,yy,YY,'fv','d6e2e7')
+    for i in range(1,6):
+        u=xx+.18833*i
+        if u<e:s.line(u,yy,u,YY,'fv')
+    for i in range(1,13):s.line(xx,yy+i*.1697,e,yy+i*.1697,'fv')
+ s.box(4.05,7.6,-.75,2.005,'r',wood);s.box(4.20,7.45,-.60,2.005,'n',white)
+ s.box(6.35,7.38,-.75,-.595,'d',white)
+ s.line(7.324,-.662,7.324,.267,'d');s.path([(7.324-.929*cos(i*pi/36),-.662+.929*sin(i*pi/36)) for i in range(19)],'d',dash=True)
+ s.circ(5.82,.87,.606,'b',water);s.circ(5.82,.87,.521,'b')
+ s.text(5.82,.87,'1.000 L',.31,'b',False);s.text(5.82,1.728,'TORRE   /   BOILER ABAIXO',.257)
+ s.box(x,X,y,Y,'pt','e3efeb')
+ for j in range(1,55):s.line(x+.1*j,y,x+.1*j,Y,'base')
+ s.box(g,G,Y,2.005,'pt','b5ded0')
+ for j in range(32):s.line(g,-.68+j*.084,G,-.68+j*.084,'base')
+ for u,v,w,k in [(x,y,5.126,y),(5.895,y,X,y),(x,y,x,Y),(X,y,X,Y),(7.62,Y,g,Y),(G,Y,X,Y)]:s.line(u,v,w,k,'w')
+ s.line(5.15,y,5.87,y,'po');s.box(5.21,5.81,-2.515,y,'w',wood)
+ s.text(5.51,-2.383,'ESCADA',.234)
+ s.text(5.51,-1.99,'01',.294)
+ s.text(6.88,-.381,'02   /   PORTA',.233)
+ s.text(7.307,-1.877,'PATAMAR   +7,59 m',.295)
+ s.box(g-.04,G+.034,Y-.15,Y-.098,'po','d17f36')
+ s.box(g-1.036,g-.067,Y-.15,Y-.098,'po',None,True)
+ s.text(8.401,-1.048,'RECOLHIMENTO',.213,'a')
+ s.text(9.432,-1.062,'03   /   PORTÃO',.24,'po')
+ s.path([(5.51,-1.87),(5.51,-1.44),(9.43,-1.44),(9.43,-1.23)],'pt')
+ s.path([(6.87,-1.44),(6.87,-.86)],'pt')
+ for u,v in [(6.87,-.873),(9.43,-1.235)]:s.path([(u-.05,v-.1),(u,v),(u+.05,v-.1)],'pt',True,'127363')
+ s.line(9.43,-.59,9.43,.02,'pt');s.path([(9.38,-.08),(9.43,.02),(9.48,-.08)],'pt',True,'127363')
+ s.dim(g,G,.11,.34,lab='0,90 m')
+ s.text(9.43,.842,'PISO VAZADO',.238);s.text(9.43,1.067,'10°  /  NORTE',.235,'a')
+ s.text(9.43,1.772,'SEGUE P/ T1',.23)
+ s.text(8.365,.82,'FV 04',.279,'fv');s.text(10.268,.82,'FV 05',.253,'fv')
+ s.dim(x,X,-2.56,-2.829,lab='5,50 m   /   EXTENSÃO TOTAL')
+ s.dim(y,Y,x,4.288,True,lab='1,49 m')
+ s.text(7.34,2.221,'Trecho de chegada    /    Para a cobertura completa, ver folha 05    /    Norte para baixo',.23,'a')
+ s.write([('01   /   Chegada',['A escada técnica permanece no eixo original.','Portinhola na frente do patamar e guarda-corpo','nos lados expostos. A posição dos consoles','é indicativa. Ver elevação na folha 11.']),('02   /   Torre',['A porta abre para dentro. A extensão lateral','separa a circulação do acesso à caixa.','Cota do patamar em relação ao térreo.','Desnível até o terreno de 7,74 m.']),('03   /   Cobertura',['Portão de correr com trava. A linha tracejada','indica o recolhimento ao lado da torre.','Transição sem degrau no estudo. Confirmar','vão livre, soleira, drenagem e arremates.','Não usar o guarda-corpo como ancoragem.']),('04   /   Antes de executar',['Projetar apoios, proteção coletiva e resgate.','Prever proteção contínua desde a subida,','incluindo transição, laterais e fins de curso.','Planejar o içamento de peças separadamente.','Ver cenas 31, 32 e vistas F54 e F55.'])])
+
 if __name__=='__main__':
- site();basement();ground('C');upper('I');roof();ground('A');upper('D');site(True);rede11();corte11();acesso11();interno11(False);interno11(True);banho11();ground('B');interno11(2);q3();detalhe();chuva();perf();frente();bomba();book.save()
+ site();basement();ground('C');upper('I');roof();ground('A');upper('D');site(True);rede11();corte11();acesso11();interno11(False);interno11(True);banho11();ground('B');interno11(2);q3();detalhe();chuva();perf();frente();bomba();patamar();book.save()
  (D/'pranchas.json').write_text(json.dumps(index,indent=2,ensure_ascii=False))
  print('PDF, DXF e SVG:',len(index))
 
